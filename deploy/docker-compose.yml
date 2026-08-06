@@ -64,7 +64,10 @@ services:
       - "443:443"
       - "443:443/udp"
     environment:
-      TIKETY_DOMAIN: ${TIKETY_DOMAIN}
+      # Defaults matter: an empty value would render an empty site address and
+      # make Caddy refuse to start, so never let these reach the Caddyfile blank.
+      TIKETY_DOMAIN: ${TIKETY_DOMAIN:-tikety.co.tz}
+      TIKETY_ALT_DOMAIN: ${TIKETY_ALT_DOMAIN:-tikety.kodirafiki.cloud}
       TLS_EMAIL: ${TLS_EMAIL}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro

@@ -5,7 +5,8 @@
 	}
 }
 
-{$TIKETY_DOMAIN} {
+# Shared behaviour for every hostname Tikety answers on.
+(tikety_site) {
 	encode zstd gzip
 
 	header {
@@ -25,4 +26,24 @@
 		output stdout
 		format console
 	}
+}
+
+# Canonical domain. Deliberately a SEPARATE site block from the alt domain:
+# each block gets its own certificate, so while tikety.co.tz has no nameserver
+# delegation and its ACME challenge fails, the alt domain keeps serving on its
+# already-valid cert. One shared block would put both names on one certificate
+# and a single failing name would take TLS down for both.
+{$TIKETY_DOMAIN:tikety.co.tz} {
+	import tikety_site
+}
+
+# www -> apex. Also its own block, for the same isolation reason.
+www.{$TIKETY_DOMAIN:tikety.co.tz} {
+	redir https://{$TIKETY_DOMAIN:tikety.co.tz}{uri} permanent
+}
+
+# Fallback / legacy hostname. Keep this serving until the canonical domain
+# resolves and has a certificate; see SWITCH-DOMAIN.md.
+{$TIKETY_ALT_DOMAIN:tikety.kodirafiki.cloud} {
+	import tikety_site
 }
