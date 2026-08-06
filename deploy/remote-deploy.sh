@@ -117,18 +117,34 @@ export TIKETY_IMAGE="${IMAGE_REPO}:${IMAGE_TAG}"
 export TIKETY_NONINTERACTIVE=1
 
 say "Starting the stack on $TIKETY_IMAGE"
-bash "$COMPOSE_DIR/bootstrap.sh"
+# Deliberately not fatal. bootstrap.sh exits non-zero when the app never turns
+# healthy, and an unhealthy app is exactly when the report below is worth having -
+# letting `set -e` abort here is how the first failed run threw away its own evidence.
+BOOTSTRAP_RC=0
+bash "$COMPOSE_DIR/bootstrap.sh" || BOOTSTRAP_RC=$?
 
 # ---------------------------------------------------------------------------
 # 6. Report. Runs whether or not the app came up healthy.
 # ---------------------------------------------------------------------------
 say "Post-deploy state"
 (cd "$COMPOSE_DIR" && docker compose ps) || true
+
+echo "--- which listener is missing? healthcheck wants nginx:80, php-fpm:9000, SSR:5678 ---"
+(cd "$COMPOSE_DIR" && docker compose exec -T app sh -c '
+  for p in 80 9000 5678; do
+    if nc -z 127.0.0.1 "$p" 2>/dev/null; then echo "  port $p UP"; else echo "  port $p DOWN"; fi
+  done
+  echo "--- supervisord ---"
+  supervisorctl -c /etc/supervisord.conf status 2>&1 || true
+  echo "--- in-container listeners ---"
+  (netstat -tln 2>/dev/null || ss -tln 2>/dev/null) | tail -20
+') || true
+
+echo "--- app logs (last 250, supervisord output lives past the migrations) ---"
+(cd "$COMPOSE_DIR" && docker compose logs --tail 250 app) || true
 echo "--- caddy (certificate issuance) ---"
 (cd "$COMPOSE_DIR" && docker compose logs --tail 60 caddy) || true
-echo "--- migrations ---"
-(cd "$COMPOSE_DIR" && docker compose exec -T app php /app/backend/artisan migrate:status 2>&1 | tail -15) || true
-echo "--- listeners: 8123 must be loopback-only, never 0.0.0.0 ---"
+echo "--- host listeners: 8123 must be loopback-only, never 0.0.0.0 ---"
 ss -tlnp 2>/dev/null | grep -E ':(80|443|8123)\b' || true
 
 HEALTH="$(docker inspect -f '{{.State.Health.Status}}' tikety-app 2>/dev/null || echo missing)"

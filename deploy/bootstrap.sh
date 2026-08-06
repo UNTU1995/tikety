@@ -56,12 +56,24 @@ DEFAULT_ALT_DOMAIN="tikety.kodirafiki.cloud"
 
 if [ -f "$ENV_FILE" ]; then
   say "Existing .env found — keeping it (delete it to reconfigure)"
-  # Never rewrite what is already there. Only append TIKETY_ALT_DOMAIN if this
-  # .env predates it, otherwise Caddy would render an empty second site block.
-  if ! grep -qE '^TIKETY_ALT_DOMAIN=' "$ENV_FILE"; then
-    printf 'TIKETY_ALT_DOMAIN=%s\n' "$DEFAULT_ALT_DOMAIN" >> "$ENV_FILE"
-    say "Added missing TIKETY_ALT_DOMAIN=$DEFAULT_ALT_DOMAIN to $ENV_FILE"
-  fi
+  # Never rewrite what is already there: it holds generated secrets, and clobbering
+  # POSTGRES_PASSWORD would orphan the database. But a key that is absent entirely is
+  # a different case - it breaks the boot - so backfill just those, with the value
+  # that a fresh install would have written.
+  #
+  # Each of these has taken the site down when missing:
+  #   TIKETY_ALT_DOMAIN            -> Caddy renders an empty site address and refuses to start
+  #   VITE_STRIPE_PUBLISHABLE_KEY  -> supervisord cannot expand it, SSR dies, every page 502s
+  for pair in \
+    "TIKETY_ALT_DOMAIN=$DEFAULT_ALT_DOMAIN" \
+    "VITE_STRIPE_PUBLISHABLE_KEY="
+  do
+    key="${pair%%=*}"
+    if ! grep -qE "^${key}=" "$ENV_FILE"; then
+      printf '%s\n' "$pair" >> "$ENV_FILE"
+      say "Backfilled missing ${key} in $ENV_FILE"
+    fi
+  done
 else
   say "Configuring Tikety"
 
@@ -136,6 +148,13 @@ SELCOM_WEBHOOK_SECRET=${SELCOM_WEBHOOK_SECRET}
 STRIPE_PUBLIC_KEY=
 STRIPE_SECRET_KEY=
 STRIPE_WEBHOOK_SECRET=
+# MUST be present, even empty. supervisord starts the SSR process with
+# VITE_STRIPE_PUBLISHABLE_KEY="%(ENV_VITE_STRIPE_PUBLISHABLE_KEY)s"
+# (docker/all-in-one/supervisor/supervisord.conf). An undefined name there is not
+# substituted with a blank - supervisord fails the whole program, nothing listens on
+# 5678, and nginx returns 502 for every page because `location /` proxies to it
+# (docker/all-in-one/nginx/nginx.conf). That is exactly how this deployment 502'd twice.
+VITE_STRIPE_PUBLISHABLE_KEY=
 
 # Mail: 'log' writes to the container log. Switch to smtp/ses before going live.
 MAIL_MAILER=log

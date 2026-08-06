@@ -10,7 +10,12 @@ on:
   push:
     branches: [tikety]
     paths-ignore:
+      # Nothing here reaches the image: Dockerfile.all-in-one copies only frontend/,
+      # backend/, docker/ and VERSION. Rebuilding for a deploy-script edit would just
+      # mint a new tag identical to the last one.
       - '**.md'
+      - 'deploy/**'
+      - '.github/**'
   workflow_dispatch:
 
 concurrency:
