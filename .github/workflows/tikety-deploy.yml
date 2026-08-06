@@ -82,10 +82,29 @@ jobs:
 
       - name: External verification
         if: always()
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
         run: |
           # Checked from GitHub's network, not the box's own loopback - a service can
           # answer on 127.0.0.1 while being unreachable or uncertificated in public.
+          echo "== as the public resolves it =="
           for url in https://tikety.co.tz/ https://www.tikety.co.tz/ https://tikety.kodirafiki.cloud/; do
-            code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 25 "$url" || echo 000)"
-            printf '%-42s %s\n' "$url" "$code"
+            code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 25 "$url" 2>/dev/null || echo 000)"
+            printf '  %-34s %s\n' "$url" "$code"
           done
+
+          # The same names pinned to the real IP. This is the check that means
+          # something while third-party resolvers still hold a stale record: it proves
+          # the server answers for this hostname, on a certificate valid for it,
+          # independently of what any cache currently says.
+          echo "== pinned to $VPS_HOST, bypassing DNS =="
+          for host in tikety.co.tz www.tikety.co.tz; do
+            code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 25 \
+                     --resolve "${host}:443:${VPS_HOST}" "https://${host}/" 2>/dev/null || echo 000)"
+            printf '  %-34s %s\n' "https://${host}/" "$code"
+          done
+
+          echo "== certificate actually served for tikety.co.tz =="
+          echo | openssl s_client -connect "${VPS_HOST}:443" -servername tikety.co.tz 2>/dev/null \
+            | openssl x509 -noout -subject -issuer -dates 2>/dev/null \
+            || echo "  no certificate served for this SNI yet"
