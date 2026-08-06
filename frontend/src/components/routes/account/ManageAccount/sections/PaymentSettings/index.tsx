@@ -21,6 +21,7 @@ import {VatNotice, getVatInfo} from './VatNotice';
 import {useGetAccountVatSetting} from '../../../../../../queries/useGetAccountVatSetting.ts';
 import {trackEvent, AnalyticsEvents} from "../../../../../../utilites/analytics.ts";
 
+import {BRAND_APP_NAME} from "../../../../../../constants/brand.ts";
 interface FeePlanDisplayProps {
     configuration?: {
         name: string;
@@ -248,7 +249,7 @@ const FeePlanDisplay = ({configuration, stripeCountry}: FeePlanDisplayProps) => 
             <Title mb={10} order={3}>{t`Platform Fees`}</Title>
 
             <Text size="sm" c="dimmed" mb="lg">
-                {getConfig("VITE_APP_NAME", "Hi.Events")} charges platform fees to maintain and improve our services.
+                {getConfig("VITE_APP_NAME", BRAND_APP_NAME)} charges platform fees to maintain and improve our services.
                 These fees are automatically deducted from each transaction.
             </Text>
 

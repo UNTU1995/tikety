@@ -22,6 +22,13 @@ import {StartupChecks} from "./StartupChecks.tsx";
 import {ThirdPartyScripts} from "./components/common/ThirdPartyScripts";
 import {getConfig} from "./utilites/config.ts";
 import {CookieConsentBanner} from "./components/common/CookieConsentBanner";
+import {
+    BRAND_APP_NAME,
+    BRAND_FAVICON,
+    BRAND_FONT_FAMILY,
+    BRAND_PRIMARY_SHADES,
+    BRAND_SECONDARY_SHADES,
+} from "./constants/brand.ts";
 import {isConsentPending, setConsentState, updateGoogleConsentMode} from "./utilites/trackingPixels/consent";
 import "./utilites/dateLocales.ts";
 
@@ -40,6 +47,8 @@ export const App: FC<
     }>
 > = (props) => {
     const [isLoadedOnBrowser, setIsLoadedOnBrowser] = React.useState(false);
+    const primaryColorOverride = getConfig("VITE_APP_PRIMARY_COLOR");
+    const secondaryColorOverride = getConfig("VITE_APP_SECONDARY_COLOR");
     const showGlobalConsentBanner = getConfig('VITE_COOKIE_CONSENT_ENABLED') === 'true'
         && !isSsr() && isConsentPending();
 
@@ -75,11 +84,16 @@ export const App: FC<
             <MantineProvider
                 theme={{
                     colors: {
-                        primary: generateColors(getConfig("VITE_APP_PRIMARY_COLOR", "#40296C") as string),
-                        secondary: generateColors(getConfig("VITE_APP_SECONDARY_COLOR", "#3d0b44") as string),
+                        primary: primaryColorOverride
+                            ? generateColors(primaryColorOverride)
+                            : BRAND_PRIMARY_SHADES,
+                        secondary: secondaryColorOverride
+                            ? generateColors(secondaryColorOverride)
+                            : BRAND_SECONDARY_SHADES,
                     },
                     primaryColor: "primary",
-                    fontFamily: "Outfit, sans-serif",
+                    fontFamily: BRAND_FONT_FAMILY,
+                    headings: {fontFamily: BRAND_FONT_FAMILY},
                     primaryShade: 8,
                 }}
             >
@@ -92,10 +106,10 @@ export const App: FC<
                                 <ThirdPartyScripts/>
                                 <ModalsProvider>
                                     <Helmet>
-                                        <title>{getConfig("VITE_APP_NAME", "Hi.Events")}</title>
+                                        <title>{getConfig("VITE_APP_NAME", BRAND_APP_NAME)}</title>
                                         <link rel="icon"
                                               type="image/svg+xml"
-                                              href={getConfig("VITE_APP_FAVICON", "/favicon.svg")}
+                                              href={getConfig("VITE_APP_FAVICON", BRAND_FAVICON)}
                                         />
                                     </Helmet>
                                     {props.children}

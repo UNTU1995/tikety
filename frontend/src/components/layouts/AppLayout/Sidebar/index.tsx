@@ -9,6 +9,7 @@ import classNames from "classnames";
 import {useMediaQuery} from "@mantine/hooks";
 import {getConfig} from "../../../../utilites/config.ts";
 
+import {BRAND_APP_NAME, BRAND_LOGO_LIGHT} from "../../../../constants/brand.ts";
 interface SidebarProps {
     sidebarOpen: boolean;
     setSidebarOpen: (open: boolean) => void;
@@ -77,8 +78,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 <NavLink to={`/manage/events`}>
                     <img
                         style={{maxWidth: '160px', margin: "10px auto"}}
-                        src={getConfig("VITE_APP_LOGO_LIGHT", "/logos/hi-events-text-dark.svg")}
-                        alt={t`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`}
+                        src={getConfig("VITE_APP_LOGO_LIGHT", BRAND_LOGO_LIGHT)}
+                        alt={t`${getConfig("VITE_APP_NAME", BRAND_APP_NAME)} logo`}
                     />
                 </NavLink>
             </div>

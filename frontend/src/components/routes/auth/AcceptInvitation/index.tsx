@@ -12,6 +12,7 @@ import {AcceptInvitationRequest} from "../../../../types.ts";
 import {getConfig} from "../../../../utilites/config.ts";
 import classes from "./AcceptInvitation.module.scss";
 
+import {BRAND_APP_NAME} from "../../../../constants/brand.ts";
 const AcceptInvitation = () => {
     const navigate = useNavigate();
     const {token} = useParams();
@@ -154,7 +155,7 @@ const AcceptInvitation = () => {
                         <Checkbox
                             mb="md"
                             {...form.getInputProps('marketing_opt_in', {type: 'checkbox'})}
-                            label={<Trans>Receive product updates from {getConfig("VITE_APP_NAME", "Hi.Events")}.</Trans>}
+                            label={<Trans>Receive product updates from {getConfig("VITE_APP_NAME", BRAND_APP_NAME)}.</Trans>}
                         />
 
                         <Button

@@ -6,6 +6,7 @@ import {BreadcrumbItem} from "../types";
 import {GlobalMenu} from "../../../common/GlobalMenu";
 import { getConfig } from "../../../../utilites/config";
 
+import {BRAND_APP_NAME, BRAND_LOGO_LIGHT} from "../../../../constants/brand.ts";
 interface TopbarProps {
     sidebarOpen: boolean;
     setSidebarOpen: (open: boolean) => void;
@@ -38,7 +39,7 @@ export const Topbar: React.FC<TopbarProps> = ({
                 </div>
                 <div className={classes.logo}>
                     <NavLink to={ `/manage/events` }>
-                        <img src={getConfig("VITE_APP_LOGO_LIGHT", "/logos/hi-events-text-dark.svg")} alt={`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`} className={classes.logo}/>
+                        <img src={getConfig("VITE_APP_LOGO_LIGHT", BRAND_LOGO_LIGHT)} alt={`${getConfig("VITE_APP_NAME", BRAND_APP_NAME)} logo`} className={classes.logo}/>
                     </NavLink>
                 </div>
 

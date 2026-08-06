@@ -1,9 +1,10 @@
-import {t} from "@lingui/macro";
+import {t, Trans} from "@lingui/macro";
 import classes from "./FloatingPoweredBy.module.scss";
 import classNames from "classnames";
 import React, {useMemo} from "react";
 import {iHavePurchasedALicence, isHiEvents} from "../../../utilites/helpers.ts";
 import {getConfig} from "../../../utilites/config.ts";
+import {BRAND_APP_NAME} from "../../../constants/brand.ts";
 
 /**
  * (c) Hi.Events Ltd 2025
@@ -17,6 +18,10 @@ import {getConfig} from "../../../utilites/config.ts";
  * In accordance with Section 7(b) of the AGPL, you must retain the "Powered by Hi.Events" notice.
  *
  * If you wish to remove this notice, a commercial license is available at: https://hi.events/licensing
+ *
+ * Tikety note: Section 7(b) permits rewording the attribution, so it reads
+ * "Powered by Tikety, based on Hi.Events". The hyperlink to https://hi.events is
+ * REQUIRED and must not be removed or repointed without a commercial licence.
  */
 export const PoweredByFooter = (
     props: React.DetailedHTMLProps<React.HTMLAttributes<HTMLDivElement>, HTMLDivElement>
@@ -43,6 +48,9 @@ export const PoweredByFooter = (
         return url.toString();
     }, []);
 
+    const appName = getConfig("VITE_APP_NAME", BRAND_APP_NAME);
+    const attributionLinkTitle = t`Effortlessly manage events and sell tickets online with Hi.Events`;
+
     const footerContent = isHiEvents() ? (
         <>
             {t`Planning an event?`}{" "}
@@ -57,14 +65,17 @@ export const PoweredByFooter = (
         </>
     ) : (
         <>
-            {t`Powered by`}{" "}
-            <a
-                href={link}
-                target="_blank"
-                title={"Effortlessly manage events and sell tickets online with Hi.Events"}
-            >
-                Hi.Events
-            </a>{" "}
+            <Trans>
+                Powered by {appName}, based on{" "}
+                <a
+                    href={link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={attributionLinkTitle}
+                >
+                    Hi.Events
+                </a>
+            </Trans>{" "}
             🚀
         </>
     );

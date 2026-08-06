@@ -56,7 +56,7 @@ msgstr ""
 msgid "{0} Active Webhooks"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:476
+#: src/components/routes/product-widget/SelectProducts/index.tsx:490
 msgid "{0} available"
 msgstr ""
 
@@ -68,16 +68,16 @@ msgstr ""
 msgid "{0} left"
 msgstr ""
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:81
-#: src/components/layouts/AuthLayout/index.tsx:137
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:82
+#: src/components/layouts/AuthLayout/index.tsx:138
 msgid "{0} logo"
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:141
+#: src/components/routes/events/Dashboard/index.tsx:142
 msgid "{0} organizers"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:597
+#: src/components/routes/product-widget/CollectInformation/index.tsx:625
 msgid "{0} tickets"
 msgstr ""
 
@@ -110,7 +110,7 @@ msgstr ""
 msgid "{minutes} minutes and {seconds} seconds"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:270
+#: src/components/routes/welcome/index.tsx:271
 msgid "{organizerName}'s first event"
 msgstr ""
 
@@ -200,7 +200,7 @@ msgstr "За 1 день до мероприятия"
 msgid "1 hour before event"
 msgstr "За 1 час до мероприятия"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:596
+#: src/components/routes/product-widget/CollectInformation/index.tsx:624
 msgid "1 ticket"
 msgstr ""
 
@@ -263,7 +263,7 @@ msgstr ""
 msgid "A multi line text input"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:117
+#: src/components/routes/welcome/index.tsx:118
 msgid "A new verification code has been sent to your email"
 msgstr ""
 
@@ -312,9 +312,9 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:434
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:463
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:681
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:435
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:464
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:682
 msgid "About Stripe Connect"
 msgstr ""
 
@@ -335,24 +335,28 @@ msgstr ""
 msgid "Accept"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:91
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Accept bank transfers, checks, or other offline payment methods"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:86
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:87
 msgid "Accept credit card payments with Stripe"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:87
+#: src/components/routes/auth/AcceptInvitation/index.tsx:88
 msgid "Accept invitation"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:166
+#: src/components/routes/auth/AcceptInvitation/index.tsx:167
 msgid "Accept Invitation"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:358
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:609
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
+msgid "Accept mobile money (M-Pesa, Mixx by Yas, Airtel Money, HaloPesa) and card payments with Selcom"
+msgstr ""
+
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:359
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:610
 msgid "Access Denied"
 msgstr ""
 
@@ -366,7 +370,7 @@ msgstr ""
 msgid "Account"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:343
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:344
 msgid "Account already connected!"
 msgstr "Аккаунт уже подключен!"
 
@@ -402,7 +406,7 @@ msgstr ""
 msgid "Accounts"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:71
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:72
 msgid "Action Required: Reconnect Your Stripe Account"
 msgstr "Требуется действие: Переподключите ваш аккаунт Stripe"
 
@@ -478,7 +482,7 @@ msgstr ""
 msgid "Add event details and manage event settings."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:153
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:159
 msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 msgstr ""
 
@@ -565,8 +569,8 @@ msgstr ""
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:122
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:80
-#: src/components/routes/product-widget/CollectInformation/index.tsx:520
-#: src/components/routes/product-widget/CollectInformation/index.tsx:521
+#: src/components/routes/product-widget/CollectInformation/index.tsx:548
+#: src/components/routes/product-widget/CollectInformation/index.tsx:549
 msgid "Address Line 1"
 msgstr ""
 
@@ -576,8 +580,8 @@ msgstr ""
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:127
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:85
-#: src/components/routes/product-widget/CollectInformation/index.tsx:525
-#: src/components/routes/product-widget/CollectInformation/index.tsx:526
+#: src/components/routes/product-widget/CollectInformation/index.tsx:553
+#: src/components/routes/product-widget/CollectInformation/index.tsx:554
 msgid "Address Line 2"
 msgstr ""
 
@@ -646,12 +650,16 @@ msgstr ""
 msgid "Affiliates help you track sales generated by partners and influencers. Create affiliate codes and share them to monitor performance."
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:77
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:47
+msgid "Airtel Money"
+msgstr ""
+
+#: src/components/routes/events/Dashboard/index.tsx:78
 msgid "All Archived Events"
 msgstr ""
 
 #: src/components/common/MessageList/index.tsx:29
-#: src/components/routes/product-widget/CollectInformation/index.tsx:502
+#: src/components/routes/product-widget/CollectInformation/index.tsx:530
 msgid "All attendees"
 msgstr ""
 
@@ -663,11 +671,11 @@ msgstr ""
 msgid "All Currencies"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:185
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:186
 msgid "All done! You're now using our upgraded payment system."
 msgstr "Готово! Теперь вы используете нашу обновленную платежную систему."
 
-#: src/components/routes/events/Dashboard/index.tsx:75
+#: src/components/routes/events/Dashboard/index.tsx:76
 msgid "All Ended Events"
 msgstr ""
 
@@ -691,11 +699,11 @@ msgstr ""
 msgid "All Statuses"
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:73
+#: src/components/routes/events/Dashboard/index.tsx:74
 msgid "All Upcoming Events"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:157
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr ""
 
@@ -721,16 +729,16 @@ msgstr ""
 msgid "Allow search engines to index this event"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:205
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:417
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:206
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:418
 msgid "Almost there! Finish connecting your Stripe account to start accepting payments."
 msgstr "Почти готово! Завершите подключение аккаунта Stripe для начала приема платежей."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:90
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:96
 msgid "Almost there! We're just waiting for your payment to be processed. This should only take a few seconds."
 msgstr ""
 
-#: src/components/routes/auth/Register/index.tsx:75
+#: src/components/routes/auth/Register/index.tsx:76
 msgid "Already have an account? <0>{0}</0>"
 msgstr ""
 
@@ -777,7 +785,7 @@ msgstr ""
 msgid "An error occurred while checking export status."
 msgstr ""
 
-#: src/components/common/ErrorDisplay/index.tsx:19
+#: src/components/common/ErrorDisplay/index.tsx:20
 msgid "An error occurred while loading the page"
 msgstr ""
 
@@ -813,7 +821,7 @@ msgstr ""
 msgid "Application Fees Configuration"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:564
+#: src/components/routes/product-widget/SelectProducts/index.tsx:578
 msgid "applied"
 msgstr ""
 
@@ -829,7 +837,7 @@ msgstr ""
 msgid "Apply"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:592
+#: src/components/routes/product-widget/SelectProducts/index.tsx:606
 msgid "Apply Promo Code"
 msgstr ""
 
@@ -968,11 +976,11 @@ msgstr ""
 msgid "Are you sure you want to remove this entry from the waitlist?"
 msgstr "Вы уверены, что хотите удалить эту запись из списка ожидания?"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:515
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:523
 msgid "Are you sure you want to resend the order confirmation to {0}?"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:490
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:498
 msgid "Are you sure you want to resend the ticket to {0}?"
 msgstr ""
 
@@ -1055,10 +1063,8 @@ msgid "Attendance and check-in rates across all events"
 msgstr ""
 
 #: src/components/common/AttendeeTicket/index.tsx:114
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
 #: src/components/common/QuestionsTable/index.tsx:461
-#: src/components/routes/product-widget/CollectInformation/index.tsx:628
+#: src/components/routes/product-widget/CollectInformation/index.tsx:656
 msgid "Attendee"
 msgstr ""
 
@@ -1084,8 +1090,8 @@ msgid "Attendee details copied from order"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
-msgid "Attendee Email"
-msgstr ""
+#~ msgid "Attendee Email"
+#~ msgstr ""
 
 #: src/components/common/QuestionsTable/index.tsx:416
 msgid "Attendee Information"
@@ -1096,8 +1102,8 @@ msgid "Attendee information collection"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-msgid "Attendee Name"
-msgstr ""
+#~ msgid "Attendee Name"
+#~ msgstr ""
 
 #: src/components/layouts/CheckIn/index.tsx:228
 msgid "Attendee not found"
@@ -1121,7 +1127,7 @@ msgstr ""
 msgid "Attendee Updated"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:438
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:446
 msgid "Attendee updated successfully"
 msgstr "Участник успешно обновлен"
 
@@ -1205,7 +1211,7 @@ msgstr ""
 msgid "Available to Refund"
 msgstr "Доступно для возврата"
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:49
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:52
 msgid "Available Tokens"
 msgstr ""
 
@@ -1250,9 +1256,9 @@ msgid "Back to Accounts"
 msgstr ""
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:108
-#: src/components/routes/product-widget/CollectInformation/index.tsx:331
-#: src/components/routes/product-widget/CollectInformation/index.tsx:361
-#: src/components/routes/product-widget/CollectInformation/index.tsx:390
+#: src/components/routes/product-widget/CollectInformation/index.tsx:355
+#: src/components/routes/product-widget/CollectInformation/index.tsx:385
+#: src/components/routes/product-widget/CollectInformation/index.tsx:414
 msgid "Back to Event"
 msgstr ""
 
@@ -1289,7 +1295,7 @@ msgstr ""
 msgid "Basic Information"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:52
+#: src/components/layouts/AuthLayout/index.tsx:53
 msgid "Beautiful checkout experience on any device"
 msgstr ""
 
@@ -1297,12 +1303,12 @@ msgstr ""
 msgid "Before your event can go live, there are a few things you need to do. Complete all the steps below to get started."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:514
+#: src/components/routes/product-widget/CollectInformation/index.tsx:542
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:288
 msgid "Billing Address"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Billing Settings"
 msgstr ""
 
@@ -1359,12 +1365,12 @@ msgstr ""
 msgid "By adding tracking pixels, you acknowledge that you and this platform are joint controllers of the data collected. You are responsible for ensuring you have a lawful basis for this processing under applicable privacy laws (GDPR, CCPA, etc.)."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:717
-#: src/components/routes/product-widget/Payment/index.tsx:152
+#: src/components/routes/product-widget/CollectInformation/index.tsx:749
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr ""
 
-#: src/components/routes/auth/Register/index.tsx:141
+#: src/components/routes/auth/Register/index.tsx:142
 msgid "By registering you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr ""
 
@@ -1419,7 +1425,7 @@ msgstr ""
 msgid "Cancel all products and release them back to the pool"
 msgstr "Отменить все продукты и вернуть их в общий пул"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:136
+#: src/components/routes/profile/ManageProfile/index.tsx:137
 msgid "Cancel email change"
 msgstr ""
 
@@ -1486,6 +1492,10 @@ msgstr ""
 msgid "Capacity Management"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/index.tsx:48
+msgid "Card"
+msgstr ""
+
 #: src/components/modals/CreateProductCategoryModal/index.tsx:56
 msgid "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 msgstr ""
@@ -1507,7 +1517,7 @@ msgstr ""
 msgid "Category Created Successfully"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:238
+#: src/components/routes/profile/ManageProfile/index.tsx:239
 msgid "Change password"
 msgstr ""
 
@@ -1544,7 +1554,7 @@ msgid "Check out this event!"
 msgstr ""
 
 #: src/components/routes/auth/ForgotPassword/index.tsx:42
-#: src/components/routes/welcome/index.tsx:143
+#: src/components/routes/welcome/index.tsx:144
 msgid "Check your email"
 msgstr ""
 
@@ -1661,7 +1671,7 @@ msgstr ""
 msgid "Choose an account"
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:233
+#: src/components/routes/events/Dashboard/index.tsx:234
 msgid "Choose an Organizer"
 msgstr ""
 
@@ -1684,8 +1694,8 @@ msgstr ""
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:134
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:92
-#: src/components/routes/product-widget/CollectInformation/index.tsx:534
-#: src/components/routes/product-widget/CollectInformation/index.tsx:535
+#: src/components/routes/product-widget/CollectInformation/index.tsx:562
+#: src/components/routes/product-widget/CollectInformation/index.tsx:563
 msgid "City"
 msgstr ""
 
@@ -1701,7 +1711,7 @@ msgstr ""
 msgid "Click to view notes"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:597
+#: src/components/routes/product-widget/SelectProducts/index.tsx:611
 msgid "close"
 msgstr ""
 
@@ -1710,7 +1720,7 @@ msgstr ""
 #: src/components/modals/JoinWaitlistModal/index.tsx:103
 #: src/components/modals/JoinWaitlistModal/index.tsx:130
 #: src/components/modals/RefundOrderModal/index.tsx:169
-#: src/components/routes/product-widget/SelectProducts/index.tsx:598
+#: src/components/routes/product-widget/SelectProducts/index.tsx:612
 msgid "Close"
 msgstr ""
 
@@ -1718,7 +1728,7 @@ msgstr ""
 msgid "Close modal"
 msgstr ""
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:98
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:99
 msgid "Close sidebar"
 msgstr ""
 
@@ -1797,7 +1807,7 @@ msgstr ""
 msgid "Comedy"
 msgstr ""
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:68
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:69
 msgid "Coming Soon"
 msgstr ""
 
@@ -1806,16 +1816,16 @@ msgstr ""
 msgid "Comma seperated keywords that describe the event. These will be used by search engines to help categorize and index the event"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:204
+#: src/components/routes/profile/ManageProfile/index.tsx:205
 msgid "Communication Preferences"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:713
+#: src/components/routes/product-widget/CollectInformation/index.tsx:745
 msgid "Complete Order"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:341
-#: src/components/routes/product-widget/Payment/index.tsx:148
+#: src/components/routes/product-widget/CollectInformation/index.tsx:365
+#: src/components/routes/product-widget/Payment/index.tsx:170
 msgid "Complete Payment"
 msgstr ""
 
@@ -1824,7 +1834,7 @@ msgstr ""
 msgid "Complete Stripe Setup"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:115
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:116
 msgid "Complete the setup below to continue"
 msgstr "Завершите настройку ниже для продолжения"
 
@@ -1832,15 +1842,15 @@ msgstr "Завершите настройку ниже для продолжен
 msgid "Complete these steps to start selling tickets for your event."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:414
+#: src/components/routes/product-widget/CollectInformation/index.tsx:438
 msgid "Complete your order to secure your tickets. This offer is time-limited, so don't wait too long."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:339
+#: src/components/routes/product-widget/CollectInformation/index.tsx:363
 msgid "Complete your payment to secure your tickets."
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:88
+#: src/components/routes/auth/AcceptInvitation/index.tsx:89
 msgid "Complete your profile to join the team."
 msgstr ""
 
@@ -1920,10 +1930,10 @@ msgstr ""
 msgid "Confirm"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:459
-#: src/components/routes/product-widget/CollectInformation/index.tsx:460
-#: src/components/routes/product-widget/CollectInformation/index.tsx:672
-#: src/components/routes/product-widget/CollectInformation/index.tsx:673
+#: src/components/routes/product-widget/CollectInformation/index.tsx:486
+#: src/components/routes/product-widget/CollectInformation/index.tsx:487
+#: src/components/routes/product-widget/CollectInformation/index.tsx:703
+#: src/components/routes/product-widget/CollectInformation/index.tsx:704
 msgid "Confirm Email Address"
 msgstr ""
 
@@ -1936,17 +1946,17 @@ msgstr ""
 msgid "Confirm new password"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:236
+#: src/components/routes/profile/ManageProfile/index.tsx:237
 msgid "Confirm New Password"
+msgstr ""
+
+#: src/components/routes/auth/AcceptInvitation/index.tsx:135
+#: src/components/routes/auth/Register/index.tsx:120
+msgid "Confirm password"
 msgstr ""
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:134
 #: src/components/routes/auth/Register/index.tsx:119
-msgid "Confirm password"
-msgstr ""
-
-#: src/components/routes/auth/AcceptInvitation/index.tsx:133
-#: src/components/routes/auth/Register/index.tsx:118
 #: src/components/routes/auth/ResetPassword/index.tsx:70
 msgid "Confirm Password"
 msgstr ""
@@ -1975,11 +1985,11 @@ msgstr ""
 msgid "Congratulations! Your event is now visible to the public."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:235
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:236
 msgid "Connect & Upgrade"
 msgstr "Подключить и обновить"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:653
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:654
 msgid "Connect Documentation"
 msgstr ""
 
@@ -2005,9 +2015,9 @@ msgid "Connect to Stripe"
 msgstr ""
 
 #: src/components/common/StripeConnectButton/index.tsx:85
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:235
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:454
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:671
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:236
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:455
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:672
 #: src/components/routes/event/GettingStarted/index.tsx:159
 msgid "Connect with Stripe"
 msgstr ""
@@ -2016,15 +2026,15 @@ msgstr ""
 msgid "Connect your Stripe account to accept payments for tickets and products."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:223
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:224
 msgid "Connect your Stripe account to accept payments."
 msgstr "Подключите ваш аккаунт Stripe для приема платежей."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:446
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:447
 msgid "Connect your Stripe account to start accepting payments for your events."
 msgstr "Подключите ваш аккаунт Stripe для начала приема платежей за ваши мероприятия."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:221
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:222
 msgid "Connect your Stripe account to start accepting payments."
 msgstr "Подключите ваш аккаунт Stripe для начала приема платежей."
 
@@ -2032,8 +2042,8 @@ msgstr "Подключите ваш аккаунт Stripe для начала п
 msgid "Connect your Stripe account to start receiving payments."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:392
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:629
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:393
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:630
 msgid "Connected to Stripe"
 msgstr ""
 
@@ -2057,12 +2067,12 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-msgid "Contact email for support"
-msgstr ""
+#~ msgid "Contact email for support"
+#~ msgstr ""
 
 #: src/components/common/WidgetEditor/index.tsx:29
 #: src/components/common/WidgetEditor/index.tsx:222
-#: src/components/routes/product-widget/SelectProducts/index.tsx:550
+#: src/components/routes/product-widget/SelectProducts/index.tsx:564
 msgid "Continue"
 msgstr ""
 
@@ -2077,11 +2087,11 @@ msgstr ""
 
 #: src/components/forms/OrganizerForm/index.tsx:125
 #: src/components/modals/CreateEventModal/index.tsx:265
-#: src/components/routes/welcome/index.tsx:411
+#: src/components/routes/welcome/index.tsx:412
 msgid "Continue Setup"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:386
+#: src/components/routes/product-widget/SelectProducts/index.tsx:400
 msgid "Continue to Checkout"
 msgstr ""
 
@@ -2089,11 +2099,11 @@ msgstr ""
 msgid "Continue to event creation"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:409
+#: src/components/routes/welcome/index.tsx:410
 msgid "Continue to next step"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:713
+#: src/components/routes/product-widget/CollectInformation/index.tsx:745
 msgid "Continue to Payment"
 msgstr ""
 
@@ -2109,7 +2119,7 @@ msgstr ""
 msgid "Copied"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:637
+#: src/components/routes/product-widget/CollectInformation/index.tsx:665
 msgid "Copied from above"
 msgstr ""
 
@@ -2149,7 +2159,7 @@ msgstr ""
 msgid "Copy customer link"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:478
+#: src/components/routes/product-widget/CollectInformation/index.tsx:506
 msgid "Copy details to first attendee"
 msgstr ""
 
@@ -2167,7 +2177,7 @@ msgstr ""
 msgid "Copy Link"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:488
+#: src/components/routes/product-widget/CollectInformation/index.tsx:516
 msgid "Copy my details to:"
 msgstr ""
 
@@ -2187,7 +2197,7 @@ msgstr ""
 #: src/components/common/CheckoutQuestion/index.tsx:174
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:110
-#: src/components/routes/product-widget/CollectInformation/index.tsx:555
+#: src/components/routes/product-widget/CollectInformation/index.tsx:583
 msgid "Country"
 msgstr ""
 
@@ -2225,7 +2235,7 @@ msgstr ""
 msgid "Create a custom widget to sell tickets on your site."
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:128
+#: src/components/routes/auth/AcceptInvitation/index.tsx:129
 msgid "Create a password"
 msgstr ""
 
@@ -2313,7 +2323,7 @@ msgstr ""
 msgid "Create Event"
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:172
+#: src/components/routes/events/Dashboard/index.tsx:173
 msgid "Create new"
 msgstr ""
 
@@ -2370,7 +2380,7 @@ msgstr ""
 msgid "Create Your Event"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:303
+#: src/components/routes/welcome/index.tsx:304
 msgid "Create your first event"
 msgstr ""
 
@@ -2389,7 +2399,7 @@ msgstr ""
 msgid "Created"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:411
+#: src/components/routes/welcome/index.tsx:412
 msgid "Creating Event..."
 msgstr ""
 
@@ -2397,7 +2407,7 @@ msgstr ""
 msgid "Creating Organizer..."
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:409
+#: src/components/routes/welcome/index.tsx:410
 msgid "Creating your event, please wait"
 msgstr ""
 
@@ -2421,11 +2431,11 @@ msgstr ""
 msgid "Currency"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:228
+#: src/components/routes/profile/ManageProfile/index.tsx:229
 msgid "Current Password"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:164
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:165
 msgid "Current payment processor"
 msgstr "Текущий платежный процессор"
 
@@ -2441,7 +2451,7 @@ msgstr ""
 msgid "Currently available for purchase"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:46
+#: src/components/layouts/AuthLayout/index.tsx:47
 msgid "Custom Branding"
 msgstr ""
 
@@ -2455,8 +2465,8 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
-msgid "Custom message after checkout"
-msgstr ""
+#~ msgid "Custom message after checkout"
+#~ msgstr ""
 
 #: src/components/common/QuestionsTable/index.tsx:432
 msgid "Custom Questions"
@@ -2485,16 +2495,16 @@ msgid "Customer will receive an email confirming the refund"
 msgstr "Клиент получит email с подтверждением возврата"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-msgid "Customer's email address"
-msgstr ""
+#~ msgid "Customer's email address"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-msgid "Customer's first name"
-msgstr ""
+#~ msgid "Customer's first name"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-msgid "Customer's last name"
-msgstr ""
+#~ msgid "Customer's last name"
+#~ msgstr ""
 
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:108
 msgid "Customers"
@@ -2588,7 +2598,7 @@ msgstr ""
 msgid "Dashboard"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:61
+#: src/components/layouts/AuthLayout/index.tsx:62
 msgid "Data Ownership"
 msgstr ""
 
@@ -2606,12 +2616,12 @@ msgstr "Дата и время"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
-msgid "Date of the event"
-msgstr ""
+#~ msgid "Date of the event"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
-msgid "Date order was placed"
-msgstr "Дата размещения заказа"
+#~ msgid "Date order was placed"
+#~ msgstr "Дата размещения заказа"
 
 #: src/components/forms/CapaciyAssigmentForm/index.tsx:38
 msgid "Day one capacity"
@@ -2732,7 +2742,7 @@ msgstr ""
 msgid "Details"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:194
+#: src/components/routes/welcome/index.tsx:195
 msgid "Didn't receive the code?"
 msgstr ""
 
@@ -2760,7 +2770,7 @@ msgstr ""
 msgid "Discount Type"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:403
+#: src/components/routes/product-widget/SelectProducts/index.tsx:417
 msgid "Dismiss this message"
 msgstr ""
 
@@ -2768,11 +2778,11 @@ msgstr ""
 msgid "Display a checkbox allowing customers to opt-in to receive marketing communications from this event organizer."
 msgstr "Отображать флажок, позволяющий клиентам подписаться на маркетинговые сообщения от этого организатора мероприятий."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:190
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Document Label"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:692
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:693
 msgid "Documentation"
 msgstr ""
 
@@ -3027,6 +3037,10 @@ msgstr ""
 msgid "Education"
 msgstr ""
 
+#: src/components/common/PoweredByFooter/index.tsx:52
+msgid "Effortlessly manage events and sell tickets online with Hi.Events"
+msgstr ""
+
 #: src/components/forms/TaxAndFeeForm/index.tsx:74
 msgid "eg. 2.50 for $2.50"
 msgstr ""
@@ -3052,15 +3066,15 @@ msgstr ""
 #: src/components/modals/JoinWaitlistModal/index.tsx:171
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:128
 #: src/components/routes/admin/Dashboard/index.tsx:401
-#: src/components/routes/auth/AcceptInvitation/index.tsx:112
+#: src/components/routes/auth/AcceptInvitation/index.tsx:113
 #: src/components/routes/auth/ForgotPassword/index.tsx:65
 #: src/components/routes/auth/Login/index.tsx:93
-#: src/components/routes/auth/Register/index.tsx:104
+#: src/components/routes/auth/Register/index.tsx:105
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:78
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:68
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:68
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:252
-#: src/components/routes/profile/ManageProfile/index.tsx:156
+#: src/components/routes/profile/ManageProfile/index.tsx:157
 msgid "Email"
 msgstr ""
 
@@ -3078,10 +3092,10 @@ msgstr ""
 msgid "Email address"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:451
-#: src/components/routes/product-widget/CollectInformation/index.tsx:452
-#: src/components/routes/product-widget/CollectInformation/index.tsx:663
-#: src/components/routes/product-widget/CollectInformation/index.tsx:664
+#: src/components/routes/product-widget/CollectInformation/index.tsx:477
+#: src/components/routes/product-widget/CollectInformation/index.tsx:478
+#: src/components/routes/product-widget/CollectInformation/index.tsx:693
+#: src/components/routes/product-widget/CollectInformation/index.tsx:694
 msgid "Email Address"
 msgstr ""
 
@@ -3090,8 +3104,8 @@ msgstr ""
 msgid "Email address copied to clipboard"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:112
-#: src/components/routes/product-widget/CollectInformation/index.tsx:119
+#: src/components/routes/product-widget/CollectInformation/index.tsx:116
+#: src/components/routes/product-widget/CollectInformation/index.tsx:123
 msgid "Email addresses do not match"
 msgstr ""
 
@@ -3099,21 +3113,21 @@ msgstr ""
 msgid "Email Body"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:87
+#: src/components/routes/profile/ManageProfile/index.tsx:88
 msgid "Email change cancelled successfully"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:126
+#: src/components/routes/profile/ManageProfile/index.tsx:127
 msgid "Email change pending"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:169
+#: src/components/routes/profile/ManageProfile/index.tsx:170
 msgid "Email confirmation resent"
 msgstr ""
 
 #: src/components/layouts/Event/index.tsx:74
 #: src/components/layouts/OrganizerLayout/index.tsx:102
-#: src/components/routes/profile/ManageProfile/index.tsx:100
+#: src/components/routes/profile/ManageProfile/index.tsx:101
 msgid "Email confirmation resent successfully"
 msgstr ""
 
@@ -3127,7 +3141,7 @@ msgstr ""
 msgid "Email is required"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:159
+#: src/components/routes/profile/ManageProfile/index.tsx:160
 msgid "Email not verified"
 msgstr ""
 
@@ -3144,7 +3158,7 @@ msgstr ""
 msgid "Email Verification Required"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:98
+#: src/components/routes/welcome/index.tsx:99
 msgid "Email verified successfully!"
 msgstr ""
 
@@ -3169,7 +3183,7 @@ msgstr "Включить самообслуживание для участни�
 msgid "Enable attendee self-service by default"
 msgstr "Включить самообслуживание для участников по умолчанию"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "Enable Invoicing"
 msgstr ""
 
@@ -3200,11 +3214,11 @@ msgid "End Date & Time (optional)"
 msgstr ""
 
 #: src/components/modals/CreateEventModal/index.tsx:44
-#: src/components/routes/welcome/index.tsx:237
+#: src/components/routes/welcome/index.tsx:238
 msgid "End date must be after start date"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:386
+#: src/components/routes/welcome/index.tsx:387
 msgid "End time (optional)"
 msgstr ""
 
@@ -3269,6 +3283,10 @@ msgstr "Введите фамилию"
 msgid "Enter new password"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:118
+msgid "Enter the number you'll pay from, e.g. 0754 123 456 or 255754123456. You can also enter it on the Selcom checkout page."
+msgstr ""
+
 #: src/components/modals/EditAccountVatSettingsModal/index.tsx:124
 msgid "Enter the VAT number including country code"
 msgstr ""
@@ -3330,26 +3348,12 @@ msgid "EUR"
 msgstr ""
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
 #: src/components/routes/admin/Dashboard/index.tsx:256
 #: src/components/routes/admin/Dashboard/index.tsx:305
 #: src/components/routes/admin/Messages/index.tsx:163
 #: src/components/routes/admin/Messages/index.tsx:277
 #: src/components/routes/event/EventDashboard/index.tsx:299
-#: src/components/routes/events/Dashboard/index.tsx:184
+#: src/components/routes/events/Dashboard/index.tsx:185
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:19
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:41
 #: src/components/routes/organizer/Reports/PlatformFeesReport/index.tsx:43
@@ -3381,8 +3385,6 @@ msgstr ""
 msgid "Event custom template"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
 #: src/components/routes/my-tickets/index.tsx:62
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:29
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:307
@@ -3403,20 +3405,18 @@ msgstr ""
 msgid "Event deleted successfully"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
 #: src/components/modals/CreateEventModal/index.tsx:198
 msgid "Event Description"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
-msgid "Event details"
-msgstr ""
+#~ msgid "Event details"
+#~ msgstr ""
 
 #: src/components/routes/event/Settings/index.tsx:40
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:68
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:606
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:614
 msgid "Event Details"
 msgstr ""
 
@@ -3425,26 +3425,26 @@ msgid "Event duplicated successfully"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
-msgid "Event Full Address"
-msgstr ""
+#~ msgid "Event Full Address"
+#~ msgstr ""
 
 #: src/components/layouts/Checkout/index.tsx:205
 msgid "Event Homepage"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-msgid "Event Location"
-msgstr ""
+#~ msgid "Event Location"
+#~ msgstr ""
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:85
 msgid "Event location & venue details"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:84
+#: src/components/layouts/AuthLayout/index.tsx:85
 msgid "Event Management Platform"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:353
+#: src/components/routes/welcome/index.tsx:354
 msgid "Event name"
 msgstr ""
 
@@ -3452,7 +3452,7 @@ msgstr ""
 msgid "Event Name"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:233
+#: src/components/routes/welcome/index.tsx:234
 msgid "Event name is required"
 msgstr ""
 
@@ -3467,8 +3467,8 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:44
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
-msgid "Event organizer name"
-msgstr ""
+#~ msgid "Event organizer name"
+#~ msgstr ""
 
 #: src/components/layouts/Event/index.tsx:246
 msgid "Event Page"
@@ -3501,22 +3501,20 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-msgid "Event Time"
-msgstr ""
+#~ msgid "Event Time"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-msgid "Event timezone"
-msgstr ""
+#~ msgid "Event timezone"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-msgid "Event Timezone"
-msgstr ""
+#~ msgid "Event Timezone"
+#~ msgstr ""
 
 #: src/components/common/AdminEventsTable/index.tsx:84
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
 msgid "Event Title"
 msgstr ""
 
@@ -3536,8 +3534,8 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
-msgid "Event Venue"
-msgstr ""
+#~ msgid "Event Venue"
+#~ msgstr ""
 
 #: src/components/common/AdminAccountsTable/index.tsx:82
 #: src/components/layouts/Admin/index.tsx:16
@@ -3765,11 +3763,11 @@ msgstr ""
 msgid "Failed to reorder questions"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:531
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:539
 msgid "Failed to resend order confirmation"
 msgstr "Не удалось повторно отправить подтверждение заказа"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:507
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:515
 msgid "Failed to resend ticket"
 msgstr "Не удалось повторно отправить билет"
 
@@ -3777,7 +3775,7 @@ msgstr "Не удалось повторно отправить билет"
 msgid "Failed to resend ticket email"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:126
+#: src/components/routes/welcome/index.tsx:127
 msgid "Failed to resend verification code"
 msgstr ""
 
@@ -3834,7 +3832,7 @@ msgstr ""
 msgid "Failed to update answer."
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:447
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:455
 msgid "Failed to update attendee"
 msgstr "Не удалось обновить участника"
 
@@ -3850,7 +3848,7 @@ msgstr ""
 msgid "Failed to update messaging tier"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:482
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:490
 msgid "Failed to update order"
 msgstr "Не удалось обновить заказ"
 
@@ -3874,7 +3872,7 @@ msgstr ""
 msgid "Failed to upload image. Please try again."
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:103
+#: src/components/routes/welcome/index.tsx:104
 msgid "Failed to verify email"
 msgstr ""
 
@@ -3903,7 +3901,7 @@ msgstr ""
 msgid "Fees"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:291
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:292
 msgid "Fees are subject to change. You will be notified of any changes to your fee structure."
 msgstr ""
 
@@ -3919,8 +3917,8 @@ msgstr ""
 msgid "File is too large. Maximum size is 5MB."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:470
-#: src/components/routes/product-widget/CollectInformation/index.tsx:490
+#: src/components/routes/product-widget/CollectInformation/index.tsx:498
+#: src/components/routes/product-widget/CollectInformation/index.tsx:518
 msgid "Fill in your details above first"
 msgstr ""
 
@@ -3945,12 +3943,12 @@ msgstr ""
 msgid "Filters ({activeFilterCount})"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:214
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:215
 msgid "Finish Setup"
 msgstr "Завершить настройку"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:425
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:672
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:426
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:673
 msgid "Finish Stripe Setup"
 msgstr "Завершить настройку Stripe"
 
@@ -3966,19 +3964,19 @@ msgstr "Первые 7 дней с начала мероприятия"
 msgid "First 90 days from event start"
 msgstr "Первые 90 дней с начала мероприятия"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:501
+#: src/components/routes/product-widget/CollectInformation/index.tsx:529
 msgid "First attendee"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
 msgid "First Invoice Number"
 msgstr ""
 
 #: src/components/modals/CreateAttendeeModal/index.tsx:129
 #: src/components/modals/ManageAttendeeModal/index.tsx:110
 #: src/components/modals/ManageOrderModal/index.tsx:144
-#: src/components/routes/product-widget/CollectInformation/index.tsx:436
-#: src/components/routes/product-widget/CollectInformation/index.tsx:648
+#: src/components/routes/product-widget/CollectInformation/index.tsx:460
+#: src/components/routes/product-widget/CollectInformation/index.tsx:676
 msgid "First name"
 msgstr ""
 
@@ -3986,13 +3984,13 @@ msgstr ""
 #: src/components/modals/EditUserModal/index.tsx:71
 #: src/components/modals/InviteUserModal/index.tsx:57
 #: src/components/modals/JoinWaitlistModal/index.tsx:161
-#: src/components/routes/auth/AcceptInvitation/index.tsx:97
-#: src/components/routes/auth/Register/index.tsx:90
-#: src/components/routes/product-widget/CollectInformation/index.tsx:435
-#: src/components/routes/product-widget/CollectInformation/index.tsx:647
+#: src/components/routes/auth/AcceptInvitation/index.tsx:98
+#: src/components/routes/auth/Register/index.tsx:91
+#: src/components/routes/product-widget/CollectInformation/index.tsx:459
+#: src/components/routes/product-widget/CollectInformation/index.tsx:675
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:53
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:53
-#: src/components/routes/profile/ManageProfile/index.tsx:152
+#: src/components/routes/profile/ManageProfile/index.tsx:153
 msgid "First Name"
 msgstr ""
 
@@ -4002,7 +4000,7 @@ msgstr ""
 msgid "First name is required"
 msgstr "Имя обязательно"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:30
+#: src/components/routes/auth/AcceptInvitation/index.tsx:31
 msgid "First name must be between 1 and 50 characters"
 msgstr ""
 
@@ -4038,7 +4036,7 @@ msgstr ""
 msgid "Fixed fee must be 0 or greater"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:276
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:277
 msgid "Fixed Fee:"
 msgstr ""
 
@@ -4046,7 +4044,7 @@ msgstr ""
 msgid "Flash is not available on this device"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:26
+#: src/components/layouts/AuthLayout/index.tsx:27
 msgid "Flexible Ticketing"
 msgstr ""
 
@@ -4130,11 +4128,11 @@ msgstr ""
 msgid "Get Directions"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:37
+#: src/components/layouts/AuthLayout/index.tsx:38
 msgid "Get paid immediately via Stripe Connect"
 msgstr ""
 
-#: src/components/routes/auth/Register/index.tsx:73
+#: src/components/routes/auth/Register/index.tsx:74
 msgid "Get started"
 msgstr ""
 
@@ -4159,11 +4157,11 @@ msgstr ""
 msgid "Go back to profile"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:378
+#: src/components/routes/product-widget/CollectInformation/index.tsx:402
 msgid "Go to Event Page"
 msgstr ""
 
-#: src/components/common/ErrorDisplay/index.tsx:67
+#: src/components/common/ErrorDisplay/index.tsx:68
 msgid "Go to home page"
 msgstr ""
 
@@ -4202,11 +4200,15 @@ msgstr ""
 msgid "Guest Management"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:617
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:625
 msgid "Guests"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:559
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:48
+msgid "HaloPesa"
+msgstr ""
+
+#: src/components/routes/product-widget/SelectProducts/index.tsx:573
 msgid "Have a promo code?"
 msgstr ""
 
@@ -4235,7 +4237,7 @@ msgstr ""
 msgid "Here is your affiliate link"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:84
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:85
 msgid "Here's what to expect:"
 msgstr "Вот что ожидать:"
 
@@ -4269,8 +4271,8 @@ msgstr ""
 msgid "Hidden questions are only visible to the event organizer and not to the customer."
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:424
-#: src/components/routes/product-widget/SelectProducts/index.tsx:524
+#: src/components/routes/product-widget/SelectProducts/index.tsx:438
+#: src/components/routes/product-widget/SelectProducts/index.tsx:538
 msgid "Hide"
 msgstr ""
 
@@ -4385,8 +4387,8 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-msgid "How to pay offline"
-msgstr ""
+#~ msgid "How to pay offline"
+#~ msgstr ""
 
 #: src/components/common/Editor/index.tsx:92
 msgid "HTML character limit exceeded: {htmlLength}/{maxLength}"
@@ -4416,7 +4418,7 @@ msgstr ""
 msgid "I agree to receive email notifications related to this event"
 msgstr "Я согласен получать уведомления по электронной почте, связанные с этим мероприятием"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:142
+#: src/components/routes/auth/AcceptInvitation/index.tsx:143
 msgid "I agree to the <0>terms and conditions</0>"
 msgstr ""
 
@@ -4424,7 +4426,7 @@ msgstr ""
 msgid "I confirm this is a transactional message related to this event"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:363
+#: src/components/routes/product-widget/SelectProducts/index.tsx:377
 msgid "If a new tab did not open automatically, please click the button below to continue to checkout."
 msgstr ""
 
@@ -4436,7 +4438,7 @@ msgstr ""
 msgid "If checked, this category will be hidden from the public."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:173
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr ""
 
@@ -4448,8 +4450,12 @@ msgstr ""
 msgid "If registered, provide your VAT number for validation"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:132
+#: src/components/routes/profile/ManageProfile/index.tsx:133
 msgid "If you did not request this change, please immediately change your password."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:89
+msgid "If you have already paid, your order will be updated automatically. Otherwise, please try again or contact support."
 msgstr ""
 
 #: src/components/routes/auth/ForgotPassword/index.tsx:44
@@ -4557,21 +4563,21 @@ msgstr ""
 msgid "Insert Image"
 msgstr ""
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:40
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:41
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:43
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:44
 msgid "Insert Liquid Token"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:110
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:111
-msgid "Insert Variable"
-msgstr ""
+#~ msgid "Insert Variable"
+#~ msgstr ""
 
 #: src/components/routes/organizer/Settings/Sections/SocialLinks/index.tsx:53
 msgid "Instagram"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:36
+#: src/components/layouts/AuthLayout/index.tsx:37
 msgid "Instant Payouts"
 msgstr ""
 
@@ -4628,7 +4634,7 @@ msgstr ""
 msgid "Invite Team Members"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:57
+#: src/components/layouts/AuthLayout/index.tsx:58
 msgid "Invite unlimited team members with custom roles"
 msgstr ""
 
@@ -4653,15 +4659,15 @@ msgstr ""
 msgid "Invoice downloaded successfully"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
 msgid "Invoice Notes"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:197
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:212
 msgid "Invoice Numbering"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:177
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:192
 msgid "Invoice Settings"
 msgstr ""
 
@@ -4677,7 +4683,7 @@ msgstr ""
 msgid "Italian"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:628
+#: src/components/routes/product-widget/CollectInformation/index.tsx:656
 msgid "Item"
 msgstr ""
 
@@ -4709,8 +4715,8 @@ msgstr ""
 msgid "Job queued for retry"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:98
-#: src/components/routes/auth/Register/index.tsx:91
+#: src/components/routes/auth/AcceptInvitation/index.tsx:99
+#: src/components/routes/auth/Register/index.tsx:92
 msgid "John"
 msgstr ""
 
@@ -4736,7 +4742,7 @@ msgstr ""
 msgid "Joined"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:120
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:121
 msgid "Just click the button below to reconnect your Stripe account."
 msgstr "Просто нажмите кнопку ниже для переподключения вашего аккаунта Stripe."
 
@@ -4744,7 +4750,7 @@ msgstr "Просто нажмите кнопку ниже для перепод�
 msgid "Just looking for your tickets?"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:568
+#: src/components/routes/product-widget/CollectInformation/index.tsx:596
 msgid "Keep me updated on news and events from {0}"
 msgstr ""
 
@@ -4754,7 +4760,7 @@ msgstr ""
 
 #: src/components/common/AttendeeDetails/index.tsx:38
 #: src/components/modals/CreateAttendeeModal/index.tsx:155
-#: src/components/routes/profile/ManageProfile/index.tsx:196
+#: src/components/routes/profile/ManageProfile/index.tsx:197
 msgid "Language"
 msgstr ""
 
@@ -4817,15 +4823,15 @@ msgstr ""
 #: src/components/modals/EditUserModal/index.tsx:72
 #: src/components/modals/InviteUserModal/index.tsx:58
 #: src/components/modals/JoinWaitlistModal/index.tsx:166
-#: src/components/routes/auth/AcceptInvitation/index.tsx:102
-#: src/components/routes/auth/Register/index.tsx:96
-#: src/components/routes/product-widget/CollectInformation/index.tsx:441
-#: src/components/routes/product-widget/CollectInformation/index.tsx:442
-#: src/components/routes/product-widget/CollectInformation/index.tsx:653
-#: src/components/routes/product-widget/CollectInformation/index.tsx:654
+#: src/components/routes/auth/AcceptInvitation/index.tsx:103
+#: src/components/routes/auth/Register/index.tsx:97
+#: src/components/routes/product-widget/CollectInformation/index.tsx:466
+#: src/components/routes/product-widget/CollectInformation/index.tsx:467
+#: src/components/routes/product-widget/CollectInformation/index.tsx:682
+#: src/components/routes/product-widget/CollectInformation/index.tsx:683
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:60
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:60
-#: src/components/routes/profile/ManageProfile/index.tsx:154
+#: src/components/routes/profile/ManageProfile/index.tsx:155
 msgid "Last Name"
 msgstr ""
 
@@ -4848,7 +4854,7 @@ msgstr ""
 msgid "Last Used"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr ""
 
@@ -4865,12 +4871,12 @@ msgid "Link Expired or Invalid"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-msgid "Link to order details"
-msgstr ""
+#~ msgid "Link to order details"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
-msgid "Link to ticket"
-msgstr ""
+#~ msgid "Link to ticket"
+#~ msgstr ""
 
 #: src/components/routes/event/EventDashboard/index.tsx:238
 msgid "Link your Stripe account to receive funds from ticket sales."
@@ -4903,8 +4909,8 @@ msgstr ""
 msgid "Loading preview..."
 msgstr "Загрузка предпросмотра..."
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:25
 #: src/components/common/Editor/Controls/LiquidTokenControl.tsx:26
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:27
 msgid "Loading tokens..."
 msgstr ""
 
@@ -4934,7 +4940,7 @@ msgid "Location"
 msgstr ""
 
 #: src/components/routes/auth/Login/index.tsx:104
-#: src/components/routes/auth/Register/index.tsx:78
+#: src/components/routes/auth/Register/index.tsx:79
 msgid "Log in"
 msgstr ""
 
@@ -4976,7 +4982,11 @@ msgstr "Найти мои билеты"
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam placerat elementum..."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:45
+msgid "M-Pesa"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:185
 msgid "Make billing address mandatory during checkout"
 msgstr ""
 
@@ -5010,11 +5020,11 @@ msgstr ""
 msgid "Manage order"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:105
 msgid "Manage payment and invoicing settings for this event."
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:111
+#: src/components/routes/profile/ManageProfile/index.tsx:112
 msgid "Manage Profile"
 msgstr ""
 
@@ -5034,7 +5044,7 @@ msgstr ""
 msgid "Manage your event's waitlist, view stats, and offer tickets to attendees."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:817
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:818
 msgid "Manage your payment processing and view platform fees"
 msgstr ""
 
@@ -5177,11 +5187,23 @@ msgstr ""
 msgid "Miscellaneous Settings"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:51
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:46
+msgid "Mixx by Yas (Tigo Pesa)"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:49
+msgid "Mobile Money"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:117
+msgid "Mobile money number (optional)"
+msgstr ""
+
+#: src/components/layouts/AuthLayout/index.tsx:52
 msgid "Mobile Optimized"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:32
+#: src/components/layouts/AuthLayout/index.tsx:33
 msgid "Mobile scanner with offline support and real-time tracking"
 msgstr ""
 
@@ -5269,8 +5291,8 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
-msgid "Name of the event"
-msgstr ""
+#~ msgid "Name of the event"
+#~ msgstr ""
 
 #: src/components/common/QuestionAndAnswerList/index.tsx:181
 #: src/components/common/QuestionAndAnswerList/index.tsx:289
@@ -5290,7 +5312,7 @@ msgid "Never"
 msgstr ""
 
 #: src/components/routes/auth/ResetPassword/index.tsx:64
-#: src/components/routes/profile/ManageProfile/index.tsx:232
+#: src/components/routes/profile/ManageProfile/index.tsx:233
 msgid "New Password"
 msgstr ""
 
@@ -5420,7 +5442,7 @@ msgstr ""
 msgid "No filters available"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:86
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:87
 msgid "No impact on your current or past transactions"
 msgstr "Никакого влияния на ваши текущие или прошлые транзакции"
 
@@ -5477,7 +5499,7 @@ msgstr ""
 msgid "No past events"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:87
+#: src/components/routes/product-widget/Payment/index.tsx:108
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr ""
 
@@ -5608,7 +5630,7 @@ msgid "Non-VAT registered businesses or individuals: Irish VAT at 23% applies"
 msgstr ""
 
 #: src/components/common/PromoCodeTable/index.tsx:82
-#: src/components/routes/product-widget/CollectInformation/index.tsx:500
+#: src/components/routes/product-widget/CollectInformation/index.tsx:528
 msgid "None"
 msgstr ""
 
@@ -5643,11 +5665,11 @@ msgstr ""
 msgid "Notify organizer of new orders"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:217
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:232
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:199
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
 msgid "Number Prefix"
 msgstr ""
 
@@ -5691,38 +5713,36 @@ msgid "Office or venue name"
 msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:389
-#: src/components/routes/product-widget/Payment/index.tsx:131
+#: src/components/routes/product-widget/Payment/index.tsx:50
 msgid "Offline"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
-msgid "Offline Payment"
-msgstr ""
+#~ msgid "Offline Payment"
+#~ msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:77
+#: src/components/routes/product-widget/Payment/index.tsx:98
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:157
 msgid "Offline Payment Instructions"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:90
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:96
 msgid "Offline Payments"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:139
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
 msgid "Offline Payments Information"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:134
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:140
 msgid "Offline Payments Settings"
 msgstr ""
 
@@ -5736,7 +5756,7 @@ msgstr ""
 msgid "On sale {0}"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:553
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:554
 msgid "Once you complete the upgrade, your old account will only be used for refunds."
 msgstr "После завершения обновления ваш старый аккаунт будет использоваться только для возвратов."
 
@@ -5758,7 +5778,6 @@ msgid "Ongoing"
 msgstr ""
 
 #: src/components/common/EventCard/index.tsx:93
-#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "Online"
 msgstr ""
 
@@ -5800,9 +5819,9 @@ msgstr ""
 msgid "Open sidebar"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:196
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:405
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:642
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:197
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:406
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:643
 msgid "Open Stripe Dashboard"
 msgstr "Открыть панель Stripe"
 
@@ -5810,11 +5829,11 @@ msgstr "Открыть панель Stripe"
 msgid "Option {i}"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:253
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:200
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr ""
 
@@ -5834,20 +5853,6 @@ msgstr ""
 msgid "or"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
 #: src/components/common/QuestionsTable/index.tsx:294
 #: src/components/common/QuestionsTable/index.tsx:447
 #: src/components/routes/my-tickets/index.tsx:53
@@ -5858,7 +5863,7 @@ msgstr ""
 msgid "Order & Ticket"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:358
+#: src/components/routes/product-widget/CollectInformation/index.tsx:382
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:354
 msgid "Order cancelled"
 msgstr ""
@@ -5867,7 +5872,7 @@ msgstr ""
 msgid "Order Cancelled"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:348
+#: src/components/routes/product-widget/CollectInformation/index.tsx:372
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:364
 msgid "Order complete"
 msgstr ""
@@ -5877,7 +5882,7 @@ msgstr ""
 msgid "Order Confirmation"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:525
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:533
 msgid "Order confirmation resent successfully"
 msgstr "Подтверждение заказа успешно отправлено повторно"
 
@@ -5886,10 +5891,9 @@ msgid "Order Created"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-msgid "Order Currency"
-msgstr ""
+#~ msgid "Order Currency"
+#~ msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:268
 msgid "Order Date"
 msgstr ""
@@ -5897,17 +5901,17 @@ msgstr ""
 #: src/components/common/OrdersTable/index.tsx:277
 #: src/components/modals/ManageAttendeeModal/index.tsx:166
 #: src/components/modals/ManageOrderModal/index.tsx:86
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:592
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:600
 msgid "Order Details"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-msgid "Order Email"
-msgstr ""
+#~ msgid "Order Email"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-msgid "Order First Name"
-msgstr ""
+#~ msgid "Order First Name"
+#~ msgstr ""
 
 #: src/components/modals/CancelOrderModal/index.tsx:40
 msgid "Order has been canceled and refunded. The order owner has been notified."
@@ -5927,12 +5931,12 @@ msgid "Order ID"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
-msgid "Order Is Awaiting Offline Payment"
-msgstr ""
+#~ msgid "Order Is Awaiting Offline Payment"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-msgid "Order Last Name"
-msgstr ""
+#~ msgid "Order Last Name"
+#~ msgstr ""
 
 #: src/components/forms/ProductForm/index.tsx:436
 msgid "Order Limits"
@@ -5943,8 +5947,8 @@ msgid "Order limits set"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-msgid "Order Locale"
-msgstr ""
+#~ msgid "Order Locale"
+#~ msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:78
 msgid "Order marked as paid"
@@ -5954,11 +5958,11 @@ msgstr ""
 msgid "Order Marked as Paid"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:373
+#: src/components/routes/product-widget/CollectInformation/index.tsx:397
 msgid "Order not found"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:542
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:550
 msgid "Order Not Found"
 msgstr ""
 
@@ -5967,8 +5971,8 @@ msgid "Order Notes"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-msgid "Order Number"
-msgstr ""
+#~ msgid "Order Number"
+#~ msgstr ""
 
 #: src/components/common/MessageList/index.tsx:31
 msgid "Order owner"
@@ -5983,8 +5987,8 @@ msgid "Order owners with products"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-msgid "Order Payment Pending"
-msgstr ""
+#~ msgid "Order Payment Pending"
+#~ msgstr ""
 
 #: src/components/routes/organizer/Reports/PlatformFeesReport/index.tsx:59
 msgid "Order Ref"
@@ -5998,8 +6002,6 @@ msgstr ""
 msgid "Order Refunded"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
 #: src/components/routes/event/orders.tsx:45
 msgid "Order Status"
 msgstr ""
@@ -6017,7 +6019,6 @@ msgstr ""
 msgid "Order timeout"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
 #: src/components/modals/RefundOrderModal/index.tsx:78
 msgid "Order Total"
 msgstr ""
@@ -6026,15 +6027,15 @@ msgstr ""
 msgid "Order Updated"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:464
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:472
 msgid "Order updated successfully"
 msgstr "Заказ успешно обновлен"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-msgid "Order URL"
-msgstr ""
+#~ msgid "Order URL"
+#~ msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:328
+#: src/components/routes/product-widget/CollectInformation/index.tsx:352
 msgid "Order was cancelled"
 msgstr ""
 
@@ -6073,19 +6074,19 @@ msgstr ""
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organization"
-msgstr ""
+#~ msgid "Organization"
+#~ msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
 msgid "Organization Address"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:226
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
 msgid "Organization Details"
 msgstr ""
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:243
 msgid "Organization Name"
 msgstr ""
 
@@ -6098,7 +6099,7 @@ msgstr ""
 #: src/components/routes/admin/Dashboard/index.tsx:257
 #: src/components/routes/admin/Dashboard/index.tsx:306
 #: src/components/routes/admin/Dashboard/index.tsx:352
-#: src/components/routes/events/Dashboard/index.tsx:194
+#: src/components/routes/events/Dashboard/index.tsx:195
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:332
 msgid "Organizer"
 msgstr ""
@@ -6119,20 +6120,18 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organizer Email"
-msgstr "Email организатора"
+#~ msgid "Organizer Email"
+#~ msgstr "Email организатора"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organizer email address"
-msgstr "Адрес электронной почты организатора"
+#~ msgid "Organizer email address"
+#~ msgstr "Адрес электронной почты организатора"
 
 #: src/components/modals/CreateEventModal/index.tsx:49
 msgid "Organizer is required"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:44
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:72
 msgid "Organizer Name"
 msgstr ""
@@ -6173,7 +6172,6 @@ msgstr ""
 msgid "Organizers can only manage events and products. They cannot manage users, account settings or billing information."
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:98
 #: src/components/common/OrdersTable/index.tsx:394
 #: src/constants/eventCategories.ts:22
 msgid "Other"
@@ -6203,7 +6201,7 @@ msgstr ""
 msgid "Page no longer available"
 msgstr ""
 
-#: src/components/common/ErrorDisplay/index.tsx:14
+#: src/components/common/ErrorDisplay/index.tsx:15
 msgid "Page not found"
 msgstr ""
 
@@ -6231,7 +6229,7 @@ msgstr ""
 msgid "Paid Product"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:27
+#: src/components/layouts/AuthLayout/index.tsx:28
 msgid "Paid, free, tiered pricing, and donation-based tickets"
 msgstr ""
 
@@ -6257,18 +6255,18 @@ msgstr ""
 msgid "Pass to Buyer"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:127
+#: src/components/routes/auth/AcceptInvitation/index.tsx:128
 #: src/components/routes/auth/Login/index.tsx:98
-#: src/components/routes/auth/Register/index.tsx:112
-#: src/components/routes/profile/ManageProfile/index.tsx:119
+#: src/components/routes/auth/Register/index.tsx:113
+#: src/components/routes/profile/ManageProfile/index.tsx:120
 msgid "Password"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:31
+#: src/components/routes/auth/AcceptInvitation/index.tsx:32
 msgid "Password must be a minimum  of 8 characters"
 msgstr ""
 
-#: src/components/routes/auth/Register/index.tsx:36
+#: src/components/routes/auth/Register/index.tsx:37
 msgid "Password must be at least 8 characters"
 msgstr ""
 
@@ -6276,8 +6274,8 @@ msgstr ""
 msgid "Password reset successfully. Please login with your new password."
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:32
-#: src/components/routes/auth/Register/index.tsx:37
+#: src/components/routes/auth/AcceptInvitation/index.tsx:33
+#: src/components/routes/auth/Register/index.tsx:38
 msgid "Passwords are not the same"
 msgstr ""
 
@@ -6311,12 +6309,16 @@ msgstr ""
 msgid "Paused"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:168
 msgid "Pay"
 msgstr ""
 
 #: src/components/common/AttendeeTicket/index.tsx:155
 msgid "Pay to unlock"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:93
+msgid "Pay with Selcom"
 msgstr ""
 
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
@@ -6334,7 +6336,7 @@ msgstr ""
 msgid "Payment & Invoicing"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:104
 msgid "Payment & Invoicing Settings"
 msgstr ""
 
@@ -6346,7 +6348,7 @@ msgstr ""
 msgid "Payment Date"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:216
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
 msgid "Payment Due Period"
 msgstr ""
 
@@ -6360,17 +6362,17 @@ msgstr ""
 msgid "Payment Instructions"
 msgstr ""
 
-#: src/components/routes/product-widget/Payment/index.tsx:114
+#: src/components/routes/product-widget/Payment/index.tsx:141
 msgid "Payment method"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:105
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:111
 msgid "Payment Methods"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:474
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:486
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:620
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:475
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:487
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:621
 msgid "Payment Processing"
 msgstr ""
 
@@ -6387,7 +6389,7 @@ msgstr ""
 msgid "Payment Received"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:816
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:817
 msgid "Payment Settings"
 msgstr ""
 
@@ -6399,7 +6401,7 @@ msgstr ""
 msgid "Payment succeeded!"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Payment Terms"
 msgstr ""
 
@@ -6407,7 +6409,7 @@ msgstr ""
 msgid "Payments not available"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:87
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:88
 msgid "Payments will continue to flow without interruption"
 msgstr "Платежи будут продолжаться без перерыва"
 
@@ -6473,7 +6475,7 @@ msgstr ""
 msgid "Permanently delete this organizer and all its events."
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:147
+#: src/components/routes/profile/ManageProfile/index.tsx:148
 msgid "Personal Information"
 msgstr ""
 
@@ -6489,7 +6491,7 @@ msgstr ""
 msgid "Place this in the <head> of your website."
 msgstr ""
 
-#: src/components/common/PoweredByFooter/index.tsx:48
+#: src/components/common/PoweredByFooter/index.tsx:56
 msgid "Planning an event?"
 msgstr ""
 
@@ -6502,7 +6504,7 @@ msgstr ""
 msgid "Platform fee of {0} deducted from your payout"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:248
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:249
 #: src/components/routes/event/Settings/index.tsx:98
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:46
 #: src/components/routes/organizer/Reports/index.tsx:41
@@ -6531,16 +6533,16 @@ msgstr ""
 msgid "Please check your email and password and try again"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:33
-#: src/components/routes/auth/Register/index.tsx:38
+#: src/components/routes/auth/AcceptInvitation/index.tsx:34
+#: src/components/routes/auth/Register/index.tsx:39
 msgid "Please check your email is valid"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:170
+#: src/components/routes/profile/ManageProfile/index.tsx:171
 msgid "Please check your email to confirm your email address"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:354
+#: src/components/routes/product-widget/SelectProducts/index.tsx:368
 msgid "Please continue in the new tab"
 msgstr ""
 
@@ -6552,6 +6554,10 @@ msgstr ""
 msgid "Please create a ticket"
 msgstr ""
 
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:81
+msgid "Please don't close this page."
+msgstr ""
+
 #: src/components/modals/JoinWaitlistModal/index.tsx:47
 msgid "Please enter a valid email address"
 msgstr ""
@@ -6560,12 +6566,16 @@ msgstr ""
 msgid "Please enter a valid image URL that points to an image."
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:39
+msgid "Please enter a valid Tanzanian mobile number, e.g. 0754 123 456 or 255754123456"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:34
 #: src/components/modals/CreateWebhookModal/index.tsx:34
 msgid "Please enter a valid URL"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:70
+#: src/components/routes/welcome/index.tsx:71
 msgid "Please enter the 5-digit code"
 msgstr ""
 
@@ -6597,7 +6607,7 @@ msgstr ""
 msgid "Please select an image."
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:285
+#: src/components/routes/product-widget/SelectProducts/index.tsx:299
 msgid "Please select at least one product"
 msgstr ""
 
@@ -6607,11 +6617,11 @@ msgstr ""
 msgid "Please try again."
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:160
+#: src/components/routes/profile/ManageProfile/index.tsx:161
 msgid "Please verify your email address to access all features"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:124
+#: src/components/routes/welcome/index.tsx:125
 msgid "Please wait before requesting another code"
 msgstr ""
 
@@ -6650,11 +6660,15 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
-msgid "Post Checkout Message"
-msgstr ""
+#~ msgid "Post Checkout Message"
+#~ msgstr ""
 
 #: src/components/common/PoweredByFooter/index.tsx:60
-msgid "Powered by"
+#~ msgid "Powered by"
+#~ msgstr ""
+
+#: src/components/common/PoweredByFooter/index.tsx:68
+msgid "Powered by {appName}, based on <0>Hi.Events</0>"
 msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:90
@@ -6694,8 +6708,8 @@ msgid "Price not set"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-msgid "Price of the ticket"
-msgstr ""
+#~ msgid "Price of the ticket"
+#~ msgstr ""
 
 #: src/components/forms/ProductForm/index.tsx:343
 msgid "Price Tiers"
@@ -6713,7 +6727,7 @@ msgstr ""
 msgid "Primary Text Color"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:626
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:634
 msgid "Print All Tickets"
 msgstr ""
 
@@ -6828,15 +6842,15 @@ msgstr ""
 msgid "Products sorted successfully"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:116
+#: src/components/routes/profile/ManageProfile/index.tsx:117
 msgid "Profile"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:69
+#: src/components/routes/profile/ManageProfile/index.tsx:70
 msgid "Profile updated successfully"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:226
+#: src/components/routes/product-widget/SelectProducts/index.tsx:240
 msgid "Promo {promo_code} code applied"
 msgstr ""
 
@@ -6904,7 +6918,7 @@ msgstr ""
 msgid "QR Code"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:31
+#: src/components/layouts/AuthLayout/index.tsx:32
 msgid "QR Code Check-in"
 msgstr ""
 
@@ -6959,10 +6973,10 @@ msgstr ""
 msgid "Rate"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:445
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:480
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:505
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:529
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:453
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:488
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:513
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:537
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Превышен лимит запросов. Пожалуйста, попробуйте позже."
 
@@ -6970,17 +6984,17 @@ msgstr "Превышен лимит запросов. Пожалуйста, по
 msgid "Re-offer Spot"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:224
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:225
 msgid "Ready to upgrade? This takes only a few minutes."
 msgstr "Готовы к обновлению? Это займет всего несколько минут."
 
-#: src/components/layouts/AuthLayout/index.tsx:41
+#: src/components/layouts/AuthLayout/index.tsx:42
 msgid "Real-Time Analytics"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:157
-#: src/components/routes/auth/Register/index.tsx:133
-#: src/components/routes/profile/ManageProfile/index.tsx:209
+#: src/components/routes/auth/AcceptInvitation/index.tsx:158
+#: src/components/routes/auth/Register/index.tsx:134
+#: src/components/routes/profile/ManageProfile/index.tsx:210
 msgid "Receive product updates from {0}."
 msgstr ""
 
@@ -7029,11 +7043,15 @@ msgstr ""
 
 #: src/components/common/StripeConnectButton/index.tsx:59
 #: src/components/common/StripeConnectButton/index.tsx:74
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:326
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:339
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:579
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:597
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:327
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:340
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:580
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:598
 msgid "Redirecting to Stripe..."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:126
+msgid "Redirecting you to Selcom's secure checkout..."
 msgstr ""
 
 #: src/components/routes/admin/Attribution/index.tsx:73
@@ -7095,11 +7113,11 @@ msgstr ""
 msgid "Refunds"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:178
+#: src/components/routes/profile/ManageProfile/index.tsx:179
 msgid "Regional Settings"
 msgstr ""
 
-#: src/components/routes/auth/Register/index.tsx:137
+#: src/components/routes/auth/Register/index.tsx:138
 msgid "Register"
 msgstr ""
 
@@ -7112,14 +7130,14 @@ msgstr ""
 msgid "Remaining Uses"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:568
+#: src/components/routes/product-widget/SelectProducts/index.tsx:582
 msgid "remove"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertImageControl/index.tsx:146
 #: src/components/common/WaitlistTable/index.tsx:78
 #: src/components/common/WaitlistTable/index.tsx:111
-#: src/components/routes/product-widget/SelectProducts/index.tsx:569
+#: src/components/routes/product-widget/SelectProducts/index.tsx:583
 msgid "Remove"
 msgstr ""
 
@@ -7138,7 +7156,7 @@ msgstr ""
 msgid "Request a new link"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:169
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:184
 msgid "Require Billing Address"
 msgstr ""
 
@@ -7146,7 +7164,7 @@ msgstr ""
 msgid "Required"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:206
+#: src/components/routes/welcome/index.tsx:207
 msgid "Resend code"
 msgstr ""
 
@@ -7162,11 +7180,11 @@ msgstr ""
 msgid "Resend email"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:162
+#: src/components/routes/profile/ManageProfile/index.tsx:163
 msgid "Resend email confirmation"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:205
+#: src/components/routes/welcome/index.tsx:206
 msgid "Resend in {resendCooldown}s"
 msgstr ""
 
@@ -7186,7 +7204,7 @@ msgstr "Отправить билет повторно"
 msgid "Resend ticket email"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:162
+#: src/components/routes/profile/ManageProfile/index.tsx:163
 msgid "Resending..."
 msgstr ""
 
@@ -7375,7 +7393,7 @@ msgstr ""
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:166
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:102
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:265
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:280
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:85
 #: src/components/routes/event/Settings/Sections/WaitlistSettings/index.tsx:76
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:116
@@ -7460,7 +7478,7 @@ msgstr ""
 msgid "Search by attendee name, email or order #..."
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:150
+#: src/components/routes/events/Dashboard/index.tsx:151
 #: src/components/routes/organizer/Events/index.tsx:47
 msgid "Search by event name..."
 msgstr ""
@@ -7533,6 +7551,10 @@ msgstr ""
 msgid "Secure Checkout"
 msgstr ""
 
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:91
+msgid "Selcom"
+msgstr ""
+
 #: src/components/common/FilterModal/index.tsx:162
 #: src/components/common/FilterModal/index.tsx:181
 msgid "Select {0}"
@@ -7591,11 +7613,11 @@ msgstr ""
 msgid "Select end date and time"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:387
+#: src/components/routes/welcome/index.tsx:388
 msgid "Select end time"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:341
+#: src/components/routes/welcome/index.tsx:342
 msgid "Select event category"
 msgstr ""
 
@@ -7628,7 +7650,7 @@ msgstr ""
 msgid "Select start date and time"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:366
+#: src/components/routes/welcome/index.tsx:367
 msgid "Select start time"
 msgstr ""
 
@@ -7659,7 +7681,7 @@ msgid "Select time period"
 msgstr ""
 
 #: src/components/forms/OrganizerForm/index.tsx:60
-#: src/components/routes/auth/AcceptInvitation/index.tsx:120
+#: src/components/routes/auth/AcceptInvitation/index.tsx:121
 msgid "Select timezone"
 msgstr ""
 
@@ -7804,7 +7826,7 @@ msgstr ""
 msgid "Set default settings for new events created under this organizer."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:222
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr ""
 
@@ -7816,7 +7838,7 @@ msgstr ""
 msgid "Set up your event"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:42
+#: src/components/routes/welcome/index.tsx:43
 msgid "Set up your organization"
 msgstr ""
 
@@ -7828,12 +7850,6 @@ msgstr ""
 msgid "Setting updated"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
 #: src/components/layouts/OrganizerLayout/index.tsx:88
 #: src/components/modals/DuplicateEventModal/index.tsx:26
 msgid "Settings"
@@ -7897,8 +7913,8 @@ msgstr "Показать флажок подписки на маркетинг"
 msgid "Show marketing opt-in checkbox by default"
 msgstr "Показывать флажок подписки на маркетинг по умолчанию"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:424
-#: src/components/routes/product-widget/SelectProducts/index.tsx:523
+#: src/components/routes/product-widget/SelectProducts/index.tsx:438
+#: src/components/routes/product-widget/SelectProducts/index.tsx:537
 msgid "Show more"
 msgstr ""
 
@@ -7939,7 +7955,7 @@ msgstr ""
 msgid "Single line text box"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:498
+#: src/components/routes/welcome/index.tsx:499
 msgid "Skip this step"
 msgstr ""
 
@@ -7947,8 +7963,8 @@ msgstr ""
 msgid "Slovak"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:103
-#: src/components/routes/auth/Register/index.tsx:97
+#: src/components/routes/auth/AcceptInvitation/index.tsx:104
+#: src/components/routes/auth/Register/index.tsx:98
 msgid "Smith"
 msgstr ""
 
@@ -7983,9 +7999,9 @@ msgstr ""
 msgid "Sold Out"
 msgstr ""
 
-#: src/components/common/ErrorDisplay/index.tsx:15
-#: src/components/routes/auth/AcceptInvitation/index.tsx:48
-#: src/components/routes/product-widget/CollectInformation/index.tsx:387
+#: src/components/common/ErrorDisplay/index.tsx:16
+#: src/components/routes/auth/AcceptInvitation/index.tsx:49
+#: src/components/routes/product-widget/CollectInformation/index.tsx:411
 #: src/components/routes/product-widget/Payment/PaymentMethods/Stripe/index.tsx:64
 msgid "Something went wrong"
 msgstr ""
@@ -8015,8 +8031,8 @@ msgstr ""
 #: src/components/layouts/OrganizerLayout/index.tsx:106
 #: src/components/routes/auth/Login/index.tsx:72
 #: src/components/routes/my-tickets/index.tsx:145
-#: src/components/routes/profile/ManageProfile/index.tsx:90
-#: src/components/routes/profile/ManageProfile/index.tsx:104
+#: src/components/routes/profile/ManageProfile/index.tsx:91
+#: src/components/routes/profile/ManageProfile/index.tsx:105
 msgid "Something went wrong. Please try again."
 msgstr ""
 
@@ -8024,7 +8040,7 @@ msgstr ""
 msgid "Sorry for the inconvenience."
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:294
+#: src/components/routes/product-widget/SelectProducts/index.tsx:308
 msgid "Sorry, this promo code is not recognized"
 msgstr ""
 
@@ -8050,7 +8066,7 @@ msgstr ""
 msgid "Start Date"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:365
+#: src/components/routes/welcome/index.tsx:366
 msgid "Start date & time"
 msgstr ""
 
@@ -8058,20 +8074,20 @@ msgstr ""
 msgid "Start Date & Time"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:234
+#: src/components/routes/welcome/index.tsx:235
 msgid "Start date is required"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-msgid "Start time of the event"
-msgstr ""
+#~ msgid "Start time of the event"
+#~ msgstr ""
 
 #: src/components/common/CheckoutQuestion/index.tsx:165
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:139
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:97
-#: src/components/routes/product-widget/CollectInformation/index.tsx:540
-#: src/components/routes/product-widget/CollectInformation/index.tsx:541
+#: src/components/routes/product-widget/CollectInformation/index.tsx:568
+#: src/components/routes/product-widget/CollectInformation/index.tsx:569
 msgid "State or Region"
 msgstr ""
 
@@ -8106,7 +8122,7 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:183
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:184
 msgid "Still handling refunds for your older transactions."
 msgstr "По-прежнему обрабатываем возвраты для ваших старых транзакций."
 
@@ -8116,11 +8132,11 @@ msgstr ""
 
 #: src/components/common/OrdersTable/index.tsx:384
 #: src/components/routes/admin/Dashboard/index.tsx:424
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:85
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:86
 msgid "Stripe"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:162
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:163
 msgid "Stripe Connect"
 msgstr "Stripe Connect"
 
@@ -8281,7 +8297,7 @@ msgstr ""
 msgid "Successfully Updated Organizer"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:74
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:75
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr ""
 
@@ -8342,12 +8358,10 @@ msgstr ""
 msgid "Summer Music Festival {0}"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:354
+#: src/components/routes/welcome/index.tsx:355
 msgid "Summer Music Festival 2025"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
 #: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:63
 msgid "Support Email"
 msgstr ""
@@ -8369,7 +8383,7 @@ msgstr ""
 msgid "T-shirt"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:85
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:86
 msgid "Takes just a few minutes"
 msgstr "Займет всего несколько минут"
 
@@ -8394,11 +8408,11 @@ msgstr ""
 msgid "Tax collected grouped by tax type and event"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:243
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:258
 msgid "Tax Details"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr ""
 
@@ -8438,7 +8452,7 @@ msgstr ""
 msgid "Taxes, Fees, Visibility, Sale Period, Product Highlight & Order Limits"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:56
+#: src/components/layouts/AuthLayout/index.tsx:57
 msgid "Team Management"
 msgstr ""
 
@@ -8458,7 +8472,7 @@ msgstr ""
 msgid "Tell us about your event"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:45
+#: src/components/routes/welcome/index.tsx:46
 msgid "Tell us about your organization. This information will be displayed on your event pages."
 msgstr ""
 
@@ -8491,12 +8505,12 @@ msgstr ""
 msgid "Thank you for attending!"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:91
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:92
 msgid "Thanks for your support as we continue to grow and improve Hi.Events!"
 msgstr "Спасибо за вашу поддержку, пока мы продолжаем расти и улучшать Hi.Events!"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:186
-#: src/components/routes/product-widget/SelectProducts/index.tsx:234
+#: src/components/routes/product-widget/SelectProducts/index.tsx:200
+#: src/components/routes/product-widget/SelectProducts/index.tsx:248
 msgid "That promo code is invalid"
 msgstr ""
 
@@ -8508,7 +8522,7 @@ msgstr ""
 msgid "The check-in list you are looking for does not exist."
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:212
+#: src/components/routes/welcome/index.tsx:213
 msgid "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 msgstr ""
 
@@ -8517,8 +8531,8 @@ msgid "The currency in which the fixed fee is defined. It will be converted to t
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-msgid "The currency of the order"
-msgstr ""
+#~ msgid "The currency of the order"
+#~ msgstr ""
 
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:75
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:118
@@ -8536,8 +8550,8 @@ msgstr "Адрес электронной почты был изменен. Уч
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
-msgid "The event venue"
-msgstr ""
+#~ msgid "The event venue"
+#~ msgstr ""
 
 #: src/components/layouts/EventHomepage/EventNotAvailable/index.tsx:10
 #: src/components/layouts/EventHomepage/EventNotAvailable/index.tsx:12
@@ -8546,8 +8560,8 @@ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-msgid "The full event address"
-msgstr ""
+#~ msgid "The full event address"
+#~ msgstr ""
 
 #: src/components/modals/CancelOrderModal/index.tsx:77
 msgid "The full order amount will be refunded to the customer's original payment method."
@@ -8566,10 +8580,10 @@ msgid "The link you clicked is invalid."
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-msgid "The locale of the customer"
-msgstr ""
+#~ msgid "The locale of the customer"
+#~ msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:508
+#: src/components/routes/product-widget/SelectProducts/index.tsx:522
 msgid "The maximum number of products for {0}is {1}"
 msgstr ""
 
@@ -8578,7 +8592,7 @@ msgstr ""
 msgid "The organizer you're looking for could not be found. The page may have been moved, deleted, or the URL might be incorrect."
 msgstr ""
 
-#: src/components/common/ErrorDisplay/index.tsx:18
+#: src/components/common/ErrorDisplay/index.tsx:19
 msgid "The page you are looking for does not exist"
 msgstr ""
 
@@ -8633,11 +8647,11 @@ msgstr ""
 msgid "Theme & Colors"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:320
+#: src/components/routes/product-widget/SelectProducts/index.tsx:334
 msgid "There are no products available for this event"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:433
+#: src/components/routes/product-widget/SelectProducts/index.tsx:447
 msgid "There are no products available in this category"
 msgstr ""
 
@@ -8721,7 +8735,7 @@ msgstr "Это мероприятие закончилось"
 msgid "This event is not published yet"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:152
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr ""
 
@@ -8778,7 +8792,7 @@ msgstr ""
 msgid "This order has been cancelled."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:316
+#: src/components/routes/product-widget/CollectInformation/index.tsx:340
 msgid "This order has expired. Please start again."
 msgstr ""
 
@@ -8794,11 +8808,11 @@ msgstr ""
 msgid "This order page is no longer available."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:329
+#: src/components/routes/product-widget/CollectInformation/index.tsx:353
 msgid "This order was abandoned. You can start a new order anytime."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:359
+#: src/components/routes/product-widget/CollectInformation/index.tsx:383
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr ""
 
@@ -8859,9 +8873,6 @@ msgstr ""
 msgid "ticket"
 msgstr ""
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:276
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:482
 #: src/components/forms/ProductForm/index.tsx:139
@@ -8894,12 +8905,12 @@ msgid "Ticket for"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
-msgid "Ticket holder's email"
-msgstr ""
+#~ msgid "Ticket holder's email"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-msgid "Ticket holder's name"
-msgstr ""
+#~ msgid "Ticket holder's name"
+#~ msgstr ""
 
 #: src/components/common/MessageList/index.tsx:30
 msgid "Ticket holders"
@@ -8919,8 +8930,8 @@ msgid "Ticket Logo"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-msgid "Ticket Name"
-msgstr ""
+#~ msgid "Ticket Name"
+#~ msgstr ""
 
 #: src/components/routes/product-widget/AttendeeProductAndInformation/index.tsx:22
 msgid "Ticket Not Found"
@@ -8939,10 +8950,10 @@ msgid "Ticket price"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-msgid "Ticket Price"
-msgstr ""
+#~ msgid "Ticket Price"
+#~ msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:501
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:509
 msgid "Ticket resent successfully"
 msgstr "Билет успешно отправлен повторно"
 
@@ -8952,8 +8963,8 @@ msgid "Ticket Type"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
-msgid "Ticket URL"
-msgstr ""
+#~ msgid "Ticket URL"
+#~ msgstr ""
 
 #: src/components/layouts/Event/index.tsx:110
 msgid "Ticketing & Sales"
@@ -9019,11 +9030,11 @@ msgstr ""
 #: src/components/forms/OrganizerForm/index.tsx:59
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:82
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:140
-#: src/components/routes/auth/AcceptInvitation/index.tsx:119
+#: src/components/routes/auth/AcceptInvitation/index.tsx:120
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:124
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:125
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:327
-#: src/components/routes/profile/ManageProfile/index.tsx:187
+#: src/components/routes/profile/ManageProfile/index.tsx:188
 msgid "Timezone"
 msgstr ""
 
@@ -9043,7 +9054,7 @@ msgstr ""
 msgid "To increase your limits, contact us at"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:662
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:663
 msgid "To receive credit card payments, you need to connect your Stripe account. Stripe is our payment processing partner that ensures secure transactions and timely payouts."
 msgstr ""
 
@@ -9070,8 +9081,8 @@ msgid "Total Accounts"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
-msgid "Total amount paid"
-msgstr ""
+#~ msgid "Total amount paid"
+#~ msgstr ""
 
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:35
 msgid "Total Attendees"
@@ -9141,7 +9152,7 @@ msgstr ""
 msgid "Track account growth and performance by attribution source"
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:42
+#: src/components/layouts/AuthLayout/index.tsx:43
 msgid "Track sales, revenue, and attendance with detailed reports"
 msgstr ""
 
@@ -9150,18 +9161,22 @@ msgstr ""
 msgid "Tracking & Analytics"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:264
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:265
 msgid "Transaction Fee:"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
-msgid "True if offline payment"
-msgstr ""
+#~ msgid "True if offline payment"
+#~ msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-msgid "True if payment pending"
+#~ msgid "True if payment pending"
+#~ msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:91
+msgid "Try again"
 msgstr ""
 
 #: src/components/routes/auth/Login/index.tsx:141
@@ -9169,7 +9184,7 @@ msgstr ""
 msgid "Try another email"
 msgstr ""
 
-#: src/components/common/PoweredByFooter/index.tsx:55
+#: src/components/common/PoweredByFooter/index.tsx:63
 msgid "Try Hi.Events Free"
 msgstr ""
 
@@ -9203,8 +9218,8 @@ msgid "Type \"delete\" to confirm"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-msgid "Type of ticket"
-msgstr ""
+#~ msgid "Type of ticket"
+#~ msgstr ""
 
 #: src/components/routes/event/HomepageDesigner/index.tsx:248
 #: src/components/routes/organizer/OrganizerHomepageDesigner/index.tsx:280
@@ -9224,7 +9239,7 @@ msgstr ""
 msgid "Unable to create product. Please check the your details"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:171
+#: src/components/routes/product-widget/SelectProducts/index.tsx:185
 msgid "Unable to create product. Please check your details"
 msgstr ""
 
@@ -9257,8 +9272,8 @@ msgid "Unique Customers"
 msgstr ""
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-msgid "Unique order reference"
-msgstr ""
+#~ msgid "Unique order reference"
+#~ msgstr ""
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:153
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:111
@@ -9288,7 +9303,7 @@ msgstr ""
 msgid "Unlimited"
 msgstr ""
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:471
+#: src/components/routes/product-widget/SelectProducts/index.tsx:485
 msgid "Unlimited available"
 msgstr ""
 
@@ -9332,11 +9347,11 @@ msgstr ""
 msgid "Update event name, description and dates"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:214
+#: src/components/routes/profile/ManageProfile/index.tsx:215
 msgid "Update profile"
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:170
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:171
 msgid "Upgrade Available"
 msgstr "Доступно обновление"
 
@@ -9449,7 +9464,7 @@ msgstr ""
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:83
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:125
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:126
-#: src/components/routes/profile/ManageProfile/index.tsx:188
+#: src/components/routes/profile/ManageProfile/index.tsx:189
 msgid "UTC"
 msgstr ""
 
@@ -9568,7 +9583,7 @@ msgstr ""
 msgid "Venue Name"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:160
+#: src/components/routes/welcome/index.tsx:161
 msgid "Verification code"
 msgstr ""
 
@@ -9577,7 +9592,7 @@ msgstr ""
 msgid "Verified"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:188
+#: src/components/routes/welcome/index.tsx:189
 msgid "Verify Email"
 msgstr ""
 
@@ -9585,7 +9600,7 @@ msgstr ""
 msgid "Verify your email"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:188
+#: src/components/routes/welcome/index.tsx:189
 msgid "Verifying..."
 msgstr ""
 
@@ -9658,7 +9673,7 @@ msgid "View Order"
 msgstr ""
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:96
-#: src/components/routes/product-widget/CollectInformation/index.tsx:351
+#: src/components/routes/product-widget/CollectInformation/index.tsx:375
 msgid "View Order Details"
 msgstr ""
 
@@ -9693,6 +9708,10 @@ msgstr ""
 msgid "VIP Ticket"
 msgstr ""
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:111
+msgid "Visa & Mastercard"
+msgstr ""
+
 #: src/components/forms/ProductForm/index.tsx:464
 msgid "Visibility"
 msgstr ""
@@ -9712,7 +9731,7 @@ msgstr ""
 msgid "Waiting"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:338
+#: src/components/routes/product-widget/CollectInformation/index.tsx:362
 msgid "Waiting for payment"
 msgstr ""
 
@@ -9727,7 +9746,7 @@ msgstr "Список ожидания"
 msgid "Waitlist Enabled"
 msgstr "Список ожидания включён"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:373
+#: src/components/routes/product-widget/CollectInformation/index.tsx:397
 msgid "Waitlist offer expired"
 msgstr ""
 
@@ -9735,8 +9754,13 @@ msgstr ""
 msgid "Warning: This is the system default configuration. Changes will affect all accounts that don't have a specific configuration assigned."
 msgstr ""
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:89
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:95
 msgid "We could not process your payment. Please try again or contact support."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:68
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:81
+msgid "We could not start your Selcom payment. Please try again."
 msgstr ""
 
 #: src/components/common/ProductsTable/SortableCategory/index.tsx:53
@@ -9751,7 +9775,7 @@ msgstr ""
 msgid "We couldn't find any tickets matching {0}"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:543
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:551
 msgid "We couldn't find the order you're looking for. The link may have expired or the order details may have changed."
 msgstr ""
 
@@ -9759,7 +9783,7 @@ msgstr ""
 msgid "We couldn't find the ticket you're looking for. The link may have expired or the ticket details may have changed."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:376
+#: src/components/routes/product-widget/CollectInformation/index.tsx:400
 msgid "We couldn't find this order. It may have been removed."
 msgstr ""
 
@@ -9771,7 +9795,7 @@ msgstr ""
 msgid "We couldn't reorder the categories. Please try again."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:388
+#: src/components/routes/product-widget/CollectInformation/index.tsx:412
 msgid "We hit a snag loading this page. Please try again."
 msgstr ""
 
@@ -9792,7 +9816,11 @@ msgstr ""
 msgid "We use cookies to help us understand how the site is used and to improve your experience."
 msgstr ""
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:100
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:88
+msgid "We were unable to confirm your payment."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:106
 msgid "We were unable to confirm your payment. Please try again or contact support."
 msgstr ""
 
@@ -9804,7 +9832,7 @@ msgstr ""
 msgid "We'll notify you by email if a spot becomes available for {productDisplayName}."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:428
+#: src/components/routes/product-widget/CollectInformation/index.tsx:452
 msgid "We'll send your tickets to this email"
 msgstr ""
 
@@ -9812,11 +9840,15 @@ msgstr ""
 msgid "We'll validate your VAT number in the background. If there are any issues, we'll let you know."
 msgstr ""
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:91
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:80
+msgid "We're confirming your payment with Selcom. This should only take a few moments..."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:97
 msgid "We're processing your order. Please wait..."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:74
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:75
 msgid "We've officially moved our headquarters to Ireland 🇮🇪. As part of this transition, we're now using Stripe Ireland instead of Stripe Canada. To keep your payouts running smoothly, you'll need to reconnect your Stripe account."
 msgstr "Мы официально переместили наш главный офис в Ирландию 🇮🇪. В рамках этого перехода мы теперь используем Stripe Ирландия вместо Stripe Канада. Чтобы ваши выплаты проходили гладко, вам нужно переподключить ваш аккаунт Stripe."
 
@@ -9824,7 +9856,7 @@ msgstr "Мы официально переместили наш главный �
 msgid "We've relocated our headquarters to Ireland. As a result, we need you to reconnect your Stripe account. This quick process takes just a few minutes. Your sales and existing data remain completely unaffected."
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:146
+#: src/components/routes/welcome/index.tsx:147
 msgid "We've sent a 5-digit verification code to:"
 msgstr ""
 
@@ -9880,7 +9912,7 @@ msgstr "Неделя"
 msgid "Weibo"
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:77
+#: src/components/routes/auth/AcceptInvitation/index.tsx:78
 msgid "Welcome aboard! Please login to continue."
 msgstr ""
 
@@ -9892,11 +9924,11 @@ msgstr ""
 msgid "Welcome back{0} 👋"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:474
+#: src/components/routes/welcome/index.tsx:475
 msgid "Welcome to {0}, {1} 👋"
 msgstr ""
 
-#: src/components/routes/events/Dashboard/index.tsx:87
+#: src/components/routes/events/Dashboard/index.tsx:88
 msgid "Welcome to {0}, here's a listing of all your events"
 msgstr ""
 
@@ -9924,7 +9956,7 @@ msgstr ""
 msgid "What time will you be arriving?"
 msgstr ""
 
-#: src/components/routes/welcome/index.tsx:312
+#: src/components/routes/welcome/index.tsx:313
 msgid "What type of event?"
 msgstr ""
 
@@ -10024,7 +10056,7 @@ msgstr ""
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:197
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr ""
 
@@ -10040,7 +10072,7 @@ msgstr "При включении новые мероприятия будут �
 msgid "When enabled, no application fees will be charged on Stripe Connect transactions. Use this for countries where application fees are not supported."
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:141
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:147
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr ""
 
@@ -10085,7 +10117,7 @@ msgstr ""
 #: src/components/modals/JoinWaitlistModal/index.tsx:188
 #: src/components/modals/ManageAttendeeModal/index.tsx:231
 #: src/components/modals/ManageOrderModal/index.tsx:175
-#: src/components/routes/auth/Register/index.tsx:137
+#: src/components/routes/auth/Register/index.tsx:138
 msgid "Working..."
 msgstr ""
 
@@ -10189,7 +10221,7 @@ msgstr ""
 msgid "You have access to multiple accounts. Please choose one to continue."
 msgstr ""
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:58
+#: src/components/routes/auth/AcceptInvitation/index.tsx:59
 msgid "You have already accepted this invitation. Please login to continue."
 msgstr ""
 
@@ -10221,7 +10253,7 @@ msgstr ""
 msgid "You must agree to receive messages"
 msgstr "Вы должны согласиться на получение сообщений"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:34
+#: src/components/routes/auth/AcceptInvitation/index.tsx:35
 msgid "You must agree to the terms and conditions"
 msgstr ""
 
@@ -10245,7 +10277,7 @@ msgstr ""
 msgid "You need to verify your account email before you can send messages."
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:62
+#: src/components/layouts/AuthLayout/index.tsx:63
 msgid "You own 100% of your attendee data, always"
 msgstr ""
 
@@ -10253,8 +10285,12 @@ msgstr ""
 msgid "You receive"
 msgstr ""
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:143
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:96
+msgid "You'll be taken to Selcom's secure checkout to complete your payment with mobile money or a debit/credit card. Once payment is confirmed you'll be brought back to your order."
 msgstr ""
 
 #: src/components/modals/CreateCheckInListModal/index.tsx:56
@@ -10269,7 +10305,7 @@ msgstr ""
 msgid "You'll need at least one product to get started. Free, paid or let the user decide what to pay."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:182
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:183
 msgid "You're all set! Your payments are being processed smoothly."
 msgstr "Все готово! Ваши платежи обрабатываются без проблем."
 
@@ -10281,7 +10317,7 @@ msgstr ""
 msgid "You're on the waitlist!"
 msgstr "Вы в списке ожидания!"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:411
+#: src/components/routes/product-widget/CollectInformation/index.tsx:435
 msgid "You've been offered a spot!"
 msgstr ""
 
@@ -10317,7 +10353,7 @@ msgstr ""
 msgid "Your current order will be lost."
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:425
+#: src/components/routes/product-widget/CollectInformation/index.tsx:449
 msgid "Your Details"
 msgstr ""
 
@@ -10325,7 +10361,7 @@ msgstr ""
 msgid "Your Email"
 msgstr ""
 
-#: src/components/routes/profile/ManageProfile/index.tsx:128
+#: src/components/routes/profile/ManageProfile/index.tsx:129
 msgid "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 msgstr ""
 
@@ -10337,7 +10373,7 @@ msgstr ""
 msgid "Your event must be live before you can sell tickets to attendees."
 msgstr ""
 
-#: src/components/layouts/AuthLayout/index.tsx:47
+#: src/components/layouts/AuthLayout/index.tsx:48
 msgid "Your logo, colors, and style on every page"
 msgstr ""
 
@@ -10365,7 +10401,7 @@ msgstr ""
 msgid "Your Order"
 msgstr ""
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:578
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:586
 msgid "Your order details have been updated. A confirmation email has been sent to the new email address."
 msgstr ""
 
@@ -10394,7 +10430,7 @@ msgid "Your organizer address"
 msgstr ""
 
 #: src/components/routes/auth/Login/index.tsx:99
-#: src/components/routes/auth/Register/index.tsx:113
+#: src/components/routes/auth/Register/index.tsx:114
 msgid "Your password"
 msgstr ""
 
@@ -10404,6 +10440,10 @@ msgstr ""
 
 #: src/components/common/InlineOrderSummary/index.tsx:217
 msgid "Your payment is protected with bank-level encryption"
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:69
+msgid "Your payment was cancelled or could not be completed. Please try again."
 msgstr ""
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:66
@@ -10422,12 +10462,12 @@ msgstr ""
 msgid "Your refund is processing."
 msgstr ""
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:179
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:180
 msgid "Your Stripe account is connected and processing payments."
 msgstr "Ваш аккаунт Stripe подключен и обрабатывает платежи."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:396
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:633
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:397
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:634
 msgid "Your Stripe account is connected and ready to process payments."
 msgstr ""
 
@@ -10435,7 +10475,7 @@ msgstr ""
 msgid "Your ticket for"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:349
+#: src/components/routes/product-widget/CollectInformation/index.tsx:373
 msgid "Your tickets have been confirmed."
 msgstr ""
 
@@ -10447,7 +10487,7 @@ msgstr ""
 msgid "Your VAT number will be validated when you save"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:375
+#: src/components/routes/product-widget/CollectInformation/index.tsx:399
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr ""
 
@@ -10455,7 +10495,7 @@ msgstr ""
 msgid "YouTube"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:549
+#: src/components/routes/product-widget/CollectInformation/index.tsx:577
 msgid "ZIP / Postal Code"
 msgstr ""
 
@@ -10465,6 +10505,6 @@ msgstr ""
 msgid "Zip or Postal Code"
 msgstr ""
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:550
+#: src/components/routes/product-widget/CollectInformation/index.tsx:578
 msgid "ZIP or Postal Code"
 msgstr ""

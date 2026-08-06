@@ -52,4 +52,12 @@ return [
     'open_exchange_rates' => [
         'app_id' => env('OPEN_EXCHANGE_RATES_APP_ID'),
     ],
+
+    'selcom' => [
+        'vendor' => env('SELCOM_VENDOR'),
+        'proxy_url' => env('SELCOM_PROXY_URL'),
+        'proxy_secret' => env('SELCOM_PROXY_SECRET'),
+        'webhook_secret' => env('SELCOM_WEBHOOK_SECRET'),
+        'webhook_url' => env('SELCOM_WEBHOOK_URL'),
+    ],
 ];

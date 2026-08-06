@@ -56,7 +56,7 @@ msgstr "{0} úspešne <0>odhlásený</0>"
 msgid "{0} Active Webhooks"
 msgstr "{0} aktívnych webhookov"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:476
+#: src/components/routes/product-widget/SelectProducts/index.tsx:490
 msgid "{0} available"
 msgstr "{0} dostupných"
 
@@ -68,16 +68,16 @@ msgstr "{0} úspešne vytvorené"
 msgid "{0} left"
 msgstr "{0} zostáva"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:81
-#: src/components/layouts/AuthLayout/index.tsx:137
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:82
+#: src/components/layouts/AuthLayout/index.tsx:138
 msgid "{0} logo"
 msgstr "logo {0}"
 
-#: src/components/routes/events/Dashboard/index.tsx:141
+#: src/components/routes/events/Dashboard/index.tsx:142
 msgid "{0} organizers"
 msgstr "{0} organizátorov"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:597
+#: src/components/routes/product-widget/CollectInformation/index.tsx:625
 msgid "{0} tickets"
 msgstr "{0} lístkov"
 
@@ -110,7 +110,7 @@ msgstr "{hours} hodín, {minutes} minút a {seconds} sekúnd"
 msgid "{minutes} minutes and {seconds} seconds"
 msgstr "{minutes} minút a {seconds} sekúnd"
 
-#: src/components/routes/welcome/index.tsx:270
+#: src/components/routes/welcome/index.tsx:271
 msgid "{organizerName}'s first event"
 msgstr "Prvá udalosť organizátora {organizerName}"
 
@@ -200,7 +200,7 @@ msgstr "1 deň pred udalosťou"
 msgid "1 hour before event"
 msgstr "1 hodinu pred udalosťou"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:596
+#: src/components/routes/product-widget/CollectInformation/index.tsx:624
 msgid "1 ticket"
 msgstr "1 lístok"
 
@@ -263,7 +263,7 @@ msgstr "Správa, ktorá sa zobrazí, keď v tejto kategórii nie sú žiadne pro
 msgid "A multi line text input"
 msgstr "Viacriadkový textový vstup"
 
-#: src/components/routes/welcome/index.tsx:117
+#: src/components/routes/welcome/index.tsx:118
 msgid "A new verification code has been sent to your email"
 msgstr "Na váš e-mail bol odoslaný nový overovací kód"
 
@@ -312,9 +312,9 @@ msgstr "Opustené"
 msgid "About"
 msgstr "O udalosti"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:434
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:463
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:681
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:435
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:464
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:682
 msgid "About Stripe Connect"
 msgstr "O Stripe Connect"
 
@@ -335,24 +335,28 @@ msgstr "Zvýraznená farba"
 msgid "Accept"
 msgstr "Prijať"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:91
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Accept bank transfers, checks, or other offline payment methods"
 msgstr "Prijímajte bankové prevody, šeky alebo iné offline platobné metódy"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:86
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:87
 msgid "Accept credit card payments with Stripe"
 msgstr "Prijímajte platby kreditnou kartou cez Stripe"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:87
+#: src/components/routes/auth/AcceptInvitation/index.tsx:88
 msgid "Accept invitation"
 msgstr "Prijať pozvánku"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:166
+#: src/components/routes/auth/AcceptInvitation/index.tsx:167
 msgid "Accept Invitation"
 msgstr "Prijať pozvánku"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:358
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:609
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
+msgid "Accept mobile money (M-Pesa, Mixx by Yas, Airtel Money, HaloPesa) and card payments with Selcom"
+msgstr ""
+
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:359
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:610
 msgid "Access Denied"
 msgstr "Prístup zamietnutý"
 
@@ -366,7 +370,7 @@ msgstr "Prístup zamietnutý"
 msgid "Account"
 msgstr "Účet"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:343
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:344
 msgid "Account already connected!"
 msgstr "Účet je už prepojený!"
 
@@ -402,7 +406,7 @@ msgstr "Účet bol úspešne aktualizovaný"
 msgid "Accounts"
 msgstr "Účty"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:71
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:72
 msgid "Action Required: Reconnect Your Stripe Account"
 msgstr "Vyžaduje sa akcia: Znovu prepojte váš Stripe účet"
 
@@ -478,7 +482,7 @@ msgstr "Pridať popis"
 msgid "Add event details and manage event settings."
 msgstr "Pridajte podrobnosti udalosti a spravujte nastavenia udalosti."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:153
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:159
 msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 msgstr "Pridajte pokyny pre offline platby (napr. údaje bankového prevodu, kam posielať šeky, termíny platby)"
 
@@ -565,8 +569,8 @@ msgstr "Adresa riadok 1"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:122
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:80
-#: src/components/routes/product-widget/CollectInformation/index.tsx:520
-#: src/components/routes/product-widget/CollectInformation/index.tsx:521
+#: src/components/routes/product-widget/CollectInformation/index.tsx:548
+#: src/components/routes/product-widget/CollectInformation/index.tsx:549
 msgid "Address Line 1"
 msgstr "Adresa riadok 1"
 
@@ -576,8 +580,8 @@ msgstr "Adresa riadok 2"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:127
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:85
-#: src/components/routes/product-widget/CollectInformation/index.tsx:525
-#: src/components/routes/product-widget/CollectInformation/index.tsx:526
+#: src/components/routes/product-widget/CollectInformation/index.tsx:553
+#: src/components/routes/product-widget/CollectInformation/index.tsx:554
 msgid "Address Line 2"
 msgstr "Adresa riadok 2"
 
@@ -646,12 +650,16 @@ msgstr "Partneri exportovaní"
 msgid "Affiliates help you track sales generated by partners and influencers. Create affiliate codes and share them to monitor performance."
 msgstr "Partneri vám pomáhajú sledovať predaje generované partnermi a influencermi. Vytvorte partnerské kódy a zdieľajte ich na sledovanie výkonu."
 
-#: src/components/routes/events/Dashboard/index.tsx:77
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:47
+msgid "Airtel Money"
+msgstr ""
+
+#: src/components/routes/events/Dashboard/index.tsx:78
 msgid "All Archived Events"
 msgstr "Všetky archivované udalosti"
 
 #: src/components/common/MessageList/index.tsx:29
-#: src/components/routes/product-widget/CollectInformation/index.tsx:502
+#: src/components/routes/product-widget/CollectInformation/index.tsx:530
 msgid "All attendees"
 msgstr "Všetci účastníci"
 
@@ -663,11 +671,11 @@ msgstr "Všetci účastníci tejto udalosti"
 msgid "All Currencies"
 msgstr "Všetky meny"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:185
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:186
 msgid "All done! You're now using our upgraded payment system."
 msgstr "Hotovo! Teraz používate náš vylepšený platobný systém."
 
-#: src/components/routes/events/Dashboard/index.tsx:75
+#: src/components/routes/events/Dashboard/index.tsx:76
 msgid "All Ended Events"
 msgstr "Všetky ukončené udalosti"
 
@@ -691,11 +699,11 @@ msgstr "Všetky produkty"
 msgid "All Statuses"
 msgstr "Všetky stavy"
 
-#: src/components/routes/events/Dashboard/index.tsx:73
+#: src/components/routes/events/Dashboard/index.tsx:74
 msgid "All Upcoming Events"
 msgstr "Všetky nadchádzajúce udalosti"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:157
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr "Povoliť odbavenie účastníkov s nezaplatenými objednávkami"
 
@@ -721,16 +729,16 @@ msgstr "Povoliť indexovanie vyhľadávačmi"
 msgid "Allow search engines to index this event"
 msgstr "Umožniť vyhľadávačom indexovať túto udalosť"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:205
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:417
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:206
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:418
 msgid "Almost there! Finish connecting your Stripe account to start accepting payments."
 msgstr "Takmer hotovo! Dokončite prepojenie Stripe účtu a začnite prijímať platby."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:90
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:96
 msgid "Almost there! We're just waiting for your payment to be processed. This should only take a few seconds."
 msgstr "Takmer hotovo! Čakáme na spracovanie vašej platby. Malo by to trvať len niekoľko sekúnd."
 
-#: src/components/routes/auth/Register/index.tsx:75
+#: src/components/routes/auth/Register/index.tsx:76
 msgid "Already have an account? <0>{0}</0>"
 msgstr "Už máte účet? <0>{0}</0>"
 
@@ -777,7 +785,7 @@ msgstr "E-mail na priradenie k tomuto partnerovi. Partner nebude upozornený."
 msgid "An error occurred while checking export status."
 msgstr "Pri kontrole stavu exportu nastala chyba."
 
-#: src/components/common/ErrorDisplay/index.tsx:19
+#: src/components/common/ErrorDisplay/index.tsx:20
 msgid "An error occurred while loading the page"
 msgstr "Pri načítaní stránky nastala chyba"
 
@@ -813,7 +821,7 @@ msgstr "Vzhľad"
 msgid "Application Fees Configuration"
 msgstr "Konfigurácia poplatkov aplikácie"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:564
+#: src/components/routes/product-widget/SelectProducts/index.tsx:578
 msgid "applied"
 msgstr "použité"
 
@@ -829,7 +837,7 @@ msgstr "Platí pre 1 produkt"
 msgid "Apply"
 msgstr "Použiť"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:592
+#: src/components/routes/product-widget/SelectProducts/index.tsx:606
 msgid "Apply Promo Code"
 msgstr "Použiť promo kód"
 
@@ -968,11 +976,11 @@ msgstr "Naozaj chcete zverejniť profil tohto organizátora? Po zverejnení bude
 msgid "Are you sure you want to remove this entry from the waitlist?"
 msgstr "Naozaj chcete odstrániť tento záznam zo zoznamu čakateľov?"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:515
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:523
 msgid "Are you sure you want to resend the order confirmation to {0}?"
 msgstr "Naozaj chcete znovu odoslať potvrdenie objednávky na adresu {0}?"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:490
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:498
 msgid "Are you sure you want to resend the ticket to {0}?"
 msgstr "Naozaj chcete znovu odoslať lístok na adresu {0}?"
 
@@ -1055,10 +1063,8 @@ msgid "Attendance and check-in rates across all events"
 msgstr "Miera účasti a odbavenia naprieč všetkými udalosťami"
 
 #: src/components/common/AttendeeTicket/index.tsx:114
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
 #: src/components/common/QuestionsTable/index.tsx:461
-#: src/components/routes/product-widget/CollectInformation/index.tsx:628
+#: src/components/routes/product-widget/CollectInformation/index.tsx:656
 msgid "Attendee"
 msgstr "Účastník"
 
@@ -1084,8 +1090,8 @@ msgid "Attendee details copied from order"
 msgstr "Údaje účastníka skopírované z objednávky"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
-msgid "Attendee Email"
-msgstr "E-mail účastníka"
+#~ msgid "Attendee Email"
+#~ msgstr "E-mail účastníka"
 
 #: src/components/common/QuestionsTable/index.tsx:416
 msgid "Attendee Information"
@@ -1096,8 +1102,8 @@ msgid "Attendee information collection"
 msgstr "Zber informácií o účastníkoch"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-msgid "Attendee Name"
-msgstr "Meno účastníka"
+#~ msgid "Attendee Name"
+#~ msgstr "Meno účastníka"
 
 #: src/components/layouts/CheckIn/index.tsx:228
 msgid "Attendee not found"
@@ -1121,7 +1127,7 @@ msgstr "Lístok účastníka"
 msgid "Attendee Updated"
 msgstr "Účastník aktualizovaný"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:438
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:446
 msgid "Attendee updated successfully"
 msgstr "Účastník bol úspešne aktualizovaný"
 
@@ -1205,7 +1211,7 @@ msgstr "Dostupné"
 msgid "Available to Refund"
 msgstr "Dostupné na vrátenie"
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:49
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:52
 msgid "Available Tokens"
 msgstr "Dostupné tokeny"
 
@@ -1250,9 +1256,9 @@ msgid "Back to Accounts"
 msgstr "Späť na účty"
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:108
-#: src/components/routes/product-widget/CollectInformation/index.tsx:331
-#: src/components/routes/product-widget/CollectInformation/index.tsx:361
-#: src/components/routes/product-widget/CollectInformation/index.tsx:390
+#: src/components/routes/product-widget/CollectInformation/index.tsx:355
+#: src/components/routes/product-widget/CollectInformation/index.tsx:385
+#: src/components/routes/product-widget/CollectInformation/index.tsx:414
 msgid "Back to Event"
 msgstr "Späť na udalosť"
 
@@ -1289,7 +1295,7 @@ msgstr "Typ pozadia"
 msgid "Basic Information"
 msgstr "Základné informácie"
 
-#: src/components/layouts/AuthLayout/index.tsx:52
+#: src/components/layouts/AuthLayout/index.tsx:53
 msgid "Beautiful checkout experience on any device"
 msgstr "Krásny zážitok z pokladne na akomkoľvek zariadení"
 
@@ -1297,12 +1303,12 @@ msgstr "Krásny zážitok z pokladne na akomkoľvek zariadení"
 msgid "Before your event can go live, there are a few things you need to do. Complete all the steps below to get started."
 msgstr "Pred zverejnením udalosti je potrebné dokončiť niekoľko krokov. Dokončite všetky kroky nižšie."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:514
+#: src/components/routes/product-widget/CollectInformation/index.tsx:542
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:288
 msgid "Billing Address"
 msgstr "Fakturačná adresa"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Billing Settings"
 msgstr "Nastavenia fakturácie"
 
@@ -1359,12 +1365,12 @@ msgstr "Kupujúci vidia čistú cenu. Poplatok platformy sa odpočíta z vašej 
 msgid "By adding tracking pixels, you acknowledge that you and this platform are joint controllers of the data collected. You are responsible for ensuring you have a lawful basis for this processing under applicable privacy laws (GDPR, CCPA, etc.)."
 msgstr "Pridaním sledovacích pixelov potvrdzujete, že vy a táto platforma ste spoločnými správcami zhromaždených údajov. Ste zodpovední za zabezpečenie zákonného základu pre toto spracovanie podľa platných zákonov o ochrane súkromia (GDPR, CCPA atď.)."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:717
-#: src/components/routes/product-widget/Payment/index.tsx:152
+#: src/components/routes/product-widget/CollectInformation/index.tsx:749
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr "Pokračovaním súhlasíte s <0>Podmienkami služby {0}</0>"
 
-#: src/components/routes/auth/Register/index.tsx:141
+#: src/components/routes/auth/Register/index.tsx:142
 msgid "By registering you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr "Registráciou súhlasíte s našimi <0>Podmienkami služby</0> a <1>Zásadami ochrany osobných údajov</1>."
 
@@ -1419,7 +1425,7 @@ msgstr "Zrušiť"
 msgid "Cancel all products and release them back to the pool"
 msgstr "Zrušiť všetky produkty a uvoľniť ich späť do zásoby"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:136
+#: src/components/routes/profile/ManageProfile/index.tsx:137
 msgid "Cancel email change"
 msgstr "Zrušiť zmenu e-mailu"
 
@@ -1486,6 +1492,10 @@ msgstr "Priradenia kapacity"
 msgid "Capacity Management"
 msgstr "Správa kapacity"
 
+#: src/components/routes/product-widget/Payment/index.tsx:48
+msgid "Card"
+msgstr ""
+
 #: src/components/modals/CreateProductCategoryModal/index.tsx:56
 msgid "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 msgstr "Kategórie umožňujú zoskupovať produkty. Napríklad môžete mať kategóriu pre \"Lístky\" a ďalšiu pre \"Tovar\"."
@@ -1507,7 +1517,7 @@ msgstr "Kategória"
 msgid "Category Created Successfully"
 msgstr "Kategória bola úspešne vytvorená"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:238
+#: src/components/routes/profile/ManageProfile/index.tsx:239
 msgid "Change password"
 msgstr "Zmeniť heslo"
 
@@ -1544,7 +1554,7 @@ msgid "Check out this event!"
 msgstr "Pozrite si túto udalosť!"
 
 #: src/components/routes/auth/ForgotPassword/index.tsx:42
-#: src/components/routes/welcome/index.tsx:143
+#: src/components/routes/welcome/index.tsx:144
 msgid "Check your email"
 msgstr "Skontrolujte svoj e-mail"
 
@@ -1661,7 +1671,7 @@ msgstr "Vyberte písmo, ktoré zodpovedá vašej značke. Písma sú hosťované
 msgid "Choose an account"
 msgstr "Vyberte účet"
 
-#: src/components/routes/events/Dashboard/index.tsx:233
+#: src/components/routes/events/Dashboard/index.tsx:234
 msgid "Choose an Organizer"
 msgstr "Vyberte organizátora"
 
@@ -1684,8 +1694,8 @@ msgstr "Vyberte, kto platí poplatok platformy. Toto neovplyvňuje ďalšie popl
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:134
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:92
-#: src/components/routes/product-widget/CollectInformation/index.tsx:534
-#: src/components/routes/product-widget/CollectInformation/index.tsx:535
+#: src/components/routes/product-widget/CollectInformation/index.tsx:562
+#: src/components/routes/product-widget/CollectInformation/index.tsx:563
 msgid "City"
 msgstr "Mesto"
 
@@ -1701,7 +1711,7 @@ msgstr "Kliknite na kopírovanie"
 msgid "Click to view notes"
 msgstr "Kliknite na zobrazenie poznámok"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:597
+#: src/components/routes/product-widget/SelectProducts/index.tsx:611
 msgid "close"
 msgstr "zavrieť"
 
@@ -1710,7 +1720,7 @@ msgstr "zavrieť"
 #: src/components/modals/JoinWaitlistModal/index.tsx:103
 #: src/components/modals/JoinWaitlistModal/index.tsx:130
 #: src/components/modals/RefundOrderModal/index.tsx:169
-#: src/components/routes/product-widget/SelectProducts/index.tsx:598
+#: src/components/routes/product-widget/SelectProducts/index.tsx:612
 msgid "Close"
 msgstr "Zavrieť"
 
@@ -1718,7 +1728,7 @@ msgstr "Zavrieť"
 msgid "Close modal"
 msgstr "Zavrieť modálne okno"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:98
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:99
 msgid "Close sidebar"
 msgstr "Zavrieť bočný panel"
 
@@ -1797,7 +1807,7 @@ msgstr "Stĺpce"
 msgid "Comedy"
 msgstr "Komédia"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:68
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:69
 msgid "Coming Soon"
 msgstr "Čoskoro"
 
@@ -1806,16 +1816,16 @@ msgstr "Čoskoro"
 msgid "Comma seperated keywords that describe the event. These will be used by search engines to help categorize and index the event"
 msgstr "Kľúčové slová oddelené čiarkou popisujúce udalosť. Tieto budú použité vyhľadávačmi na kategorizáciu a indexovanie udalosti"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:204
+#: src/components/routes/profile/ManageProfile/index.tsx:205
 msgid "Communication Preferences"
 msgstr "Preferencie komunikácie"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:713
+#: src/components/routes/product-widget/CollectInformation/index.tsx:745
 msgid "Complete Order"
 msgstr "Dokončiť objednávku"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:341
-#: src/components/routes/product-widget/Payment/index.tsx:148
+#: src/components/routes/product-widget/CollectInformation/index.tsx:365
+#: src/components/routes/product-widget/Payment/index.tsx:170
 msgid "Complete Payment"
 msgstr "Dokončiť platbu"
 
@@ -1824,7 +1834,7 @@ msgstr "Dokončiť platbu"
 msgid "Complete Stripe Setup"
 msgstr "Dokončiť nastavenie Stripe"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:115
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:116
 msgid "Complete the setup below to continue"
 msgstr "Dokončite nastavenie nižšie pre pokračovanie"
 
@@ -1832,15 +1842,15 @@ msgstr "Dokončite nastavenie nižšie pre pokračovanie"
 msgid "Complete these steps to start selling tickets for your event."
 msgstr "Dokončite tieto kroky a začnite predávať lístky na svoju udalosť."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:414
+#: src/components/routes/product-widget/CollectInformation/index.tsx:438
 msgid "Complete your order to secure your tickets. This offer is time-limited, so don't wait too long."
 msgstr "Dokončite objednávku a zabezpečte si lístky. Táto ponuka je časovo obmedzená, neotáľajte."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:339
+#: src/components/routes/product-widget/CollectInformation/index.tsx:363
 msgid "Complete your payment to secure your tickets."
 msgstr "Dokončite platbu a zabezpečte si lístky."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:88
+#: src/components/routes/auth/AcceptInvitation/index.tsx:89
 msgid "Complete your profile to join the team."
 msgstr "Dokončite svoj profil a pridajte sa k tímu."
 
@@ -1920,10 +1930,10 @@ msgstr "Nakonfigurovaná zľava"
 msgid "Confirm"
 msgstr "Potvrdiť"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:459
-#: src/components/routes/product-widget/CollectInformation/index.tsx:460
-#: src/components/routes/product-widget/CollectInformation/index.tsx:672
-#: src/components/routes/product-widget/CollectInformation/index.tsx:673
+#: src/components/routes/product-widget/CollectInformation/index.tsx:486
+#: src/components/routes/product-widget/CollectInformation/index.tsx:487
+#: src/components/routes/product-widget/CollectInformation/index.tsx:703
+#: src/components/routes/product-widget/CollectInformation/index.tsx:704
 msgid "Confirm Email Address"
 msgstr "Potvrdiť e-mailovú adresu"
 
@@ -1936,17 +1946,17 @@ msgstr "Potvrdiť zmenu e-mailu"
 msgid "Confirm new password"
 msgstr "Potvrdiť nové heslo"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:236
+#: src/components/routes/profile/ManageProfile/index.tsx:237
 msgid "Confirm New Password"
 msgstr "Potvrdiť nové heslo"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:134
-#: src/components/routes/auth/Register/index.tsx:119
+#: src/components/routes/auth/AcceptInvitation/index.tsx:135
+#: src/components/routes/auth/Register/index.tsx:120
 msgid "Confirm password"
 msgstr "Potvrdiť heslo"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:133
-#: src/components/routes/auth/Register/index.tsx:118
+#: src/components/routes/auth/AcceptInvitation/index.tsx:134
+#: src/components/routes/auth/Register/index.tsx:119
 #: src/components/routes/auth/ResetPassword/index.tsx:70
 msgid "Confirm Password"
 msgstr "Potvrdiť heslo"
@@ -1975,11 +1985,11 @@ msgstr "Gratulujeme k vytvoreniu udalosti!"
 msgid "Congratulations! Your event is now visible to the public."
 msgstr "Gratulujeme! Vaša udalosť je teraz viditeľná pre verejnosť."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:235
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:236
 msgid "Connect & Upgrade"
 msgstr "Pripojiť a upgradovať"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:653
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:654
 msgid "Connect Documentation"
 msgstr "Dokumentácia pripojenia"
 
@@ -2005,9 +2015,9 @@ msgid "Connect to Stripe"
 msgstr "Pripojiť sa k Stripe"
 
 #: src/components/common/StripeConnectButton/index.tsx:85
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:235
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:454
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:671
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:236
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:455
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:672
 #: src/components/routes/event/GettingStarted/index.tsx:159
 msgid "Connect with Stripe"
 msgstr "Pripojiť sa cez Stripe"
@@ -2016,15 +2026,15 @@ msgstr "Pripojiť sa cez Stripe"
 msgid "Connect your Stripe account to accept payments for tickets and products."
 msgstr "Pripojte svoj účet Stripe na prijímanie platieb za lístky a produkty."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:223
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:224
 msgid "Connect your Stripe account to accept payments."
 msgstr "Pripojte svoj účet Stripe na prijímanie platieb."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:446
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:447
 msgid "Connect your Stripe account to start accepting payments for your events."
 msgstr "Pripojte svoj účet Stripe a začnite prijímať platby za vaše udalosti."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:221
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:222
 msgid "Connect your Stripe account to start accepting payments."
 msgstr "Pripojte svoj účet Stripe a začnite prijímať platby."
 
@@ -2032,8 +2042,8 @@ msgstr "Pripojte svoj účet Stripe a začnite prijímať platby."
 msgid "Connect your Stripe account to start receiving payments."
 msgstr "Pripojte svoj účet Stripe a začnite prijímať platby."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:392
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:629
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:393
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:630
 msgid "Connected to Stripe"
 msgstr "Pripojený k Stripe"
 
@@ -2057,12 +2067,12 @@ msgstr "Kontaktný e-mail"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-msgid "Contact email for support"
-msgstr "Kontaktný e-mail pre podporu"
+#~ msgid "Contact email for support"
+#~ msgstr "Kontaktný e-mail pre podporu"
 
 #: src/components/common/WidgetEditor/index.tsx:29
 #: src/components/common/WidgetEditor/index.tsx:222
-#: src/components/routes/product-widget/SelectProducts/index.tsx:550
+#: src/components/routes/product-widget/SelectProducts/index.tsx:564
 msgid "Continue"
 msgstr "Pokračovať"
 
@@ -2077,11 +2087,11 @@ msgstr "Pokračovať v nastavení"
 
 #: src/components/forms/OrganizerForm/index.tsx:125
 #: src/components/modals/CreateEventModal/index.tsx:265
-#: src/components/routes/welcome/index.tsx:411
+#: src/components/routes/welcome/index.tsx:412
 msgid "Continue Setup"
 msgstr "Pokračovať v nastavení"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:386
+#: src/components/routes/product-widget/SelectProducts/index.tsx:400
 msgid "Continue to Checkout"
 msgstr "Pokračovať na pokladňu"
 
@@ -2089,11 +2099,11 @@ msgstr "Pokračovať na pokladňu"
 msgid "Continue to event creation"
 msgstr "Pokračovať k vytvoreniu udalosti"
 
-#: src/components/routes/welcome/index.tsx:409
+#: src/components/routes/welcome/index.tsx:410
 msgid "Continue to next step"
 msgstr "Pokračovať na ďalší krok"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:713
+#: src/components/routes/product-widget/CollectInformation/index.tsx:745
 msgid "Continue to Payment"
 msgstr "Pokračovať k platbe"
 
@@ -2109,7 +2119,7 @@ msgstr "Kontrolovať spôsob spracovania poplatkov platformy pre túto udalosť"
 msgid "Copied"
 msgstr "Skopírované"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:637
+#: src/components/routes/product-widget/CollectInformation/index.tsx:665
 msgid "Copied from above"
 msgstr "Skopírované zhora"
 
@@ -2149,7 +2159,7 @@ msgstr "Kopírovať kód"
 msgid "Copy customer link"
 msgstr "Kopírovať odkaz pre zákazníka"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:478
+#: src/components/routes/product-widget/CollectInformation/index.tsx:506
 msgid "Copy details to first attendee"
 msgstr "Kopírovať údaje k prvému účastníkovi"
 
@@ -2167,7 +2177,7 @@ msgstr "Kopírovať odkaz"
 msgid "Copy Link"
 msgstr "Kopírovať odkaz"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:488
+#: src/components/routes/product-widget/CollectInformation/index.tsx:516
 msgid "Copy my details to:"
 msgstr "Kopírovať moje údaje do:"
 
@@ -2187,7 +2197,7 @@ msgstr "Kopírovať URL"
 #: src/components/common/CheckoutQuestion/index.tsx:174
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:110
-#: src/components/routes/product-widget/CollectInformation/index.tsx:555
+#: src/components/routes/product-widget/CollectInformation/index.tsx:583
 msgid "Country"
 msgstr "Krajina"
 
@@ -2225,7 +2235,7 @@ msgstr "Vytvoriť šablónu {0}"
 msgid "Create a custom widget to sell tickets on your site."
 msgstr "Vytvorte vlastný widget na predaj lístkov na vašom webe."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:128
+#: src/components/routes/auth/AcceptInvitation/index.tsx:129
 msgid "Create a password"
 msgstr "Vytvoriť heslo"
 
@@ -2313,7 +2323,7 @@ msgstr "Vytvorte zľavy, prístupové kódy pre skryté lístky a špeciálne po
 msgid "Create Event"
 msgstr "Vytvoriť udalosť"
 
-#: src/components/routes/events/Dashboard/index.tsx:172
+#: src/components/routes/events/Dashboard/index.tsx:173
 msgid "Create new"
 msgstr "Vytvoriť nové"
 
@@ -2370,7 +2380,7 @@ msgstr "Vytvoriť webhook"
 msgid "Create Your Event"
 msgstr "Vytvorte svoju udalosť"
 
-#: src/components/routes/welcome/index.tsx:303
+#: src/components/routes/welcome/index.tsx:304
 msgid "Create your first event"
 msgstr "Vytvorte svoju prvú udalosť"
 
@@ -2389,7 +2399,7 @@ msgstr "Vytvorte vlastnú udalosť"
 msgid "Created"
 msgstr "Vytvorené"
 
-#: src/components/routes/welcome/index.tsx:411
+#: src/components/routes/welcome/index.tsx:412
 msgid "Creating Event..."
 msgstr "Vytváranie udalosti..."
 
@@ -2397,7 +2407,7 @@ msgstr "Vytváranie udalosti..."
 msgid "Creating Organizer..."
 msgstr "Vytváranie organizátora..."
 
-#: src/components/routes/welcome/index.tsx:409
+#: src/components/routes/welcome/index.tsx:410
 msgid "Creating your event, please wait"
 msgstr "Vytváranie vašej udalosti, čakajte prosím"
 
@@ -2421,11 +2431,11 @@ msgstr "Popis CTA je povinný"
 msgid "Currency"
 msgstr "Mena"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:228
+#: src/components/routes/profile/ManageProfile/index.tsx:229
 msgid "Current Password"
 msgstr "Aktuálne heslo"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:164
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:165
 msgid "Current payment processor"
 msgstr "Aktuálny platobný procesor"
 
@@ -2441,7 +2451,7 @@ msgstr "Overenie aktuálneho čísla DPH zlyhalo"
 msgid "Currently available for purchase"
 msgstr "Momentálne dostupné na nákup"
 
-#: src/components/layouts/AuthLayout/index.tsx:46
+#: src/components/layouts/AuthLayout/index.tsx:47
 msgid "Custom Branding"
 msgstr "Vlastná značka"
 
@@ -2455,8 +2465,8 @@ msgstr "Vlastná URL mapy"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
-msgid "Custom message after checkout"
-msgstr "Vlastná správa po pokladni"
+#~ msgid "Custom message after checkout"
+#~ msgstr "Vlastná správa po pokladni"
 
 #: src/components/common/QuestionsTable/index.tsx:432
 msgid "Custom Questions"
@@ -2485,16 +2495,16 @@ msgid "Customer will receive an email confirming the refund"
 msgstr "Zákazník dostane e-mail potvrdzujúci vrátenie platby"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-msgid "Customer's email address"
-msgstr "E-mailová adresa zákazníka"
+#~ msgid "Customer's email address"
+#~ msgstr "E-mailová adresa zákazníka"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-msgid "Customer's first name"
-msgstr "Meno zákazníka"
+#~ msgid "Customer's first name"
+#~ msgstr "Meno zákazníka"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-msgid "Customer's last name"
-msgstr "Priezvisko zákazníka"
+#~ msgid "Customer's last name"
+#~ msgstr "Priezvisko zákazníka"
 
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:108
 msgid "Customers"
@@ -2588,7 +2598,7 @@ msgstr "Tmavý"
 msgid "Dashboard"
 msgstr "Panel"
 
-#: src/components/layouts/AuthLayout/index.tsx:61
+#: src/components/layouts/AuthLayout/index.tsx:62
 msgid "Data Ownership"
 msgstr "Vlastníctvo dát"
 
@@ -2606,12 +2616,12 @@ msgstr "Dátum a čas"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
-msgid "Date of the event"
-msgstr "Dátum udalosti"
+#~ msgid "Date of the event"
+#~ msgstr "Dátum udalosti"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
-msgid "Date order was placed"
-msgstr "Dátum zadania objednávky"
+#~ msgid "Date order was placed"
+#~ msgstr "Dátum zadania objednávky"
 
 #: src/components/forms/CapaciyAssigmentForm/index.tsx:38
 msgid "Day one capacity"
@@ -2732,7 +2742,7 @@ msgstr "Dizajnové prvky"
 msgid "Details"
 msgstr "Podrobnosti"
 
-#: src/components/routes/welcome/index.tsx:194
+#: src/components/routes/welcome/index.tsx:195
 msgid "Didn't receive the code?"
 msgstr "Nedostali ste kód?"
 
@@ -2760,7 +2770,7 @@ msgstr "Zľava v {0}"
 msgid "Discount Type"
 msgstr "Typ zľavy"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:403
+#: src/components/routes/product-widget/SelectProducts/index.tsx:417
 msgid "Dismiss this message"
 msgstr "Zamietnuť túto správu"
 
@@ -2768,11 +2778,11 @@ msgstr "Zamietnuť túto správu"
 msgid "Display a checkbox allowing customers to opt-in to receive marketing communications from this event organizer."
 msgstr "Zobraziť zaškrtávacie políčko umožňujúce zákazníkom prihlásiť sa na marketingové komunikácie od tohto organizátora udalosti."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:190
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Document Label"
 msgstr "Popis dokumentu"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:692
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:693
 msgid "Documentation"
 msgstr "Dokumentácia"
 
@@ -3029,6 +3039,10 @@ msgstr "Editor"
 msgid "Education"
 msgstr "Vzdelávanie"
 
+#: src/components/common/PoweredByFooter/index.tsx:52
+msgid "Effortlessly manage events and sell tickets online with Hi.Events"
+msgstr ""
+
 #: src/components/forms/TaxAndFeeForm/index.tsx:74
 msgid "eg. 2.50 for $2.50"
 msgstr "napr. 2.50 pre $2.50"
@@ -3054,15 +3068,15 @@ msgstr "Oprávnené zoznamy odbavení"
 #: src/components/modals/JoinWaitlistModal/index.tsx:171
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:128
 #: src/components/routes/admin/Dashboard/index.tsx:401
-#: src/components/routes/auth/AcceptInvitation/index.tsx:112
+#: src/components/routes/auth/AcceptInvitation/index.tsx:113
 #: src/components/routes/auth/ForgotPassword/index.tsx:65
 #: src/components/routes/auth/Login/index.tsx:93
-#: src/components/routes/auth/Register/index.tsx:104
+#: src/components/routes/auth/Register/index.tsx:105
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:78
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:68
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:68
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:252
-#: src/components/routes/profile/ManageProfile/index.tsx:156
+#: src/components/routes/profile/ManageProfile/index.tsx:157
 msgid "Email"
 msgstr "E-mail"
 
@@ -3080,10 +3094,10 @@ msgstr "E-mail a šablóny"
 msgid "Email address"
 msgstr "E-mailová adresa"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:451
-#: src/components/routes/product-widget/CollectInformation/index.tsx:452
-#: src/components/routes/product-widget/CollectInformation/index.tsx:663
-#: src/components/routes/product-widget/CollectInformation/index.tsx:664
+#: src/components/routes/product-widget/CollectInformation/index.tsx:477
+#: src/components/routes/product-widget/CollectInformation/index.tsx:478
+#: src/components/routes/product-widget/CollectInformation/index.tsx:693
+#: src/components/routes/product-widget/CollectInformation/index.tsx:694
 msgid "Email Address"
 msgstr "E-mailová adresa"
 
@@ -3092,8 +3106,8 @@ msgstr "E-mailová adresa"
 msgid "Email address copied to clipboard"
 msgstr "E-mailová adresa skopírovaná do schránky"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:112
-#: src/components/routes/product-widget/CollectInformation/index.tsx:119
+#: src/components/routes/product-widget/CollectInformation/index.tsx:116
+#: src/components/routes/product-widget/CollectInformation/index.tsx:123
 msgid "Email addresses do not match"
 msgstr "E-mailové adresy sa nezhodujú"
 
@@ -3101,21 +3115,21 @@ msgstr "E-mailové adresy sa nezhodujú"
 msgid "Email Body"
 msgstr "Telo e-mailu"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:87
+#: src/components/routes/profile/ManageProfile/index.tsx:88
 msgid "Email change cancelled successfully"
 msgstr "Zmena e-mailu bola úspešne zrušená"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:126
+#: src/components/routes/profile/ManageProfile/index.tsx:127
 msgid "Email change pending"
 msgstr "Zmena e-mailu čaká na potvrdenie"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:169
+#: src/components/routes/profile/ManageProfile/index.tsx:170
 msgid "Email confirmation resent"
 msgstr "Potvrdenie e-mailu znovu odoslané"
 
 #: src/components/layouts/Event/index.tsx:74
 #: src/components/layouts/OrganizerLayout/index.tsx:102
-#: src/components/routes/profile/ManageProfile/index.tsx:100
+#: src/components/routes/profile/ManageProfile/index.tsx:101
 msgid "Email confirmation resent successfully"
 msgstr "Potvrdenie e-mailu bolo úspešne znovu odoslané"
 
@@ -3129,7 +3143,7 @@ msgstr "Správa v päte e-mailu"
 msgid "Email is required"
 msgstr "E-mail je povinný"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:159
+#: src/components/routes/profile/ManageProfile/index.tsx:160
 msgid "Email not verified"
 msgstr "E-mail nie je overený"
 
@@ -3146,7 +3160,7 @@ msgstr "E-mailové šablóny"
 msgid "Email Verification Required"
 msgstr "Vyžaduje sa overenie e-mailu"
 
-#: src/components/routes/welcome/index.tsx:98
+#: src/components/routes/welcome/index.tsx:99
 msgid "Email verified successfully!"
 msgstr "E-mail bol úspešne overený!"
 
@@ -3171,7 +3185,7 @@ msgstr "Povoliť samoobsluhu účastníka"
 msgid "Enable attendee self-service by default"
 msgstr "Predvolene povoliť samoobsluhu účastníka"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "Enable Invoicing"
 msgstr "Povoliť fakturáciu"
 
@@ -3202,11 +3216,11 @@ msgid "End Date & Time (optional)"
 msgstr "Dátum a čas ukončenia (voliteľné)"
 
 #: src/components/modals/CreateEventModal/index.tsx:44
-#: src/components/routes/welcome/index.tsx:237
+#: src/components/routes/welcome/index.tsx:238
 msgid "End date must be after start date"
 msgstr "Dátum ukončenia musí byť po dátume začiatku"
 
-#: src/components/routes/welcome/index.tsx:386
+#: src/components/routes/welcome/index.tsx:387
 msgid "End time (optional)"
 msgstr "Čas ukončenia (voliteľné)"
 
@@ -3271,6 +3285,10 @@ msgstr "Zadajte priezvisko"
 msgid "Enter new password"
 msgstr "Zadajte nové heslo"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:118
+msgid "Enter the number you'll pay from, e.g. 0754 123 456 or 255754123456. You can also enter it on the Selcom checkout page."
+msgstr ""
+
 #: src/components/modals/EditAccountVatSettingsModal/index.tsx:124
 msgid "Enter the VAT number including country code"
 msgstr "Zadajte číslo DPH vrátane kódu krajiny"
@@ -3332,26 +3350,12 @@ msgid "EUR"
 msgstr "EUR"
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
 #: src/components/routes/admin/Dashboard/index.tsx:256
 #: src/components/routes/admin/Dashboard/index.tsx:305
 #: src/components/routes/admin/Messages/index.tsx:163
 #: src/components/routes/admin/Messages/index.tsx:277
 #: src/components/routes/event/EventDashboard/index.tsx:299
-#: src/components/routes/events/Dashboard/index.tsx:184
+#: src/components/routes/events/Dashboard/index.tsx:185
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:19
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:41
 #: src/components/routes/organizer/Reports/PlatformFeesReport/index.tsx:43
@@ -3383,8 +3387,6 @@ msgstr "Udalosť vytvorená"
 msgid "Event custom template"
 msgstr "Vlastná šablóna udalosti"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
 #: src/components/routes/my-tickets/index.tsx:62
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:29
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:307
@@ -3405,20 +3407,18 @@ msgstr "Predvolené nastavenia udalosti"
 msgid "Event deleted successfully"
 msgstr "Udalosť bola úspešne odstránená"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
 #: src/components/modals/CreateEventModal/index.tsx:198
 msgid "Event Description"
 msgstr "Popis udalosti"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
-msgid "Event details"
-msgstr "Podrobnosti udalosti"
+#~ msgid "Event details"
+#~ msgstr "Podrobnosti udalosti"
 
 #: src/components/routes/event/Settings/index.tsx:40
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:68
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:606
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:614
 msgid "Event Details"
 msgstr "Podrobnosti udalosti"
 
@@ -3427,26 +3427,26 @@ msgid "Event duplicated successfully"
 msgstr "Udalosť bola úspešne duplikovaná"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
-msgid "Event Full Address"
-msgstr "Úplná adresa udalosti"
+#~ msgid "Event Full Address"
+#~ msgstr "Úplná adresa udalosti"
 
 #: src/components/layouts/Checkout/index.tsx:205
 msgid "Event Homepage"
 msgstr "Domovská stránka udalosti"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-msgid "Event Location"
-msgstr "Miesto udalosti"
+#~ msgid "Event Location"
+#~ msgstr "Miesto udalosti"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:85
 msgid "Event location & venue details"
 msgstr "Miesto udalosti a podrobnosti o mieste konania"
 
-#: src/components/layouts/AuthLayout/index.tsx:84
+#: src/components/layouts/AuthLayout/index.tsx:85
 msgid "Event Management Platform"
 msgstr "Platforma na správu udalostí"
 
-#: src/components/routes/welcome/index.tsx:353
+#: src/components/routes/welcome/index.tsx:354
 msgid "Event name"
 msgstr "Názov udalosti"
 
@@ -3454,7 +3454,7 @@ msgstr "Názov udalosti"
 msgid "Event Name"
 msgstr "Názov udalosti"
 
-#: src/components/routes/welcome/index.tsx:233
+#: src/components/routes/welcome/index.tsx:234
 msgid "Event name is required"
 msgstr "Názov udalosti je povinný"
 
@@ -3469,8 +3469,8 @@ msgstr "Udalosť nie je dostupná"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:44
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
-msgid "Event organizer name"
-msgstr "Meno organizátora udalosti"
+#~ msgid "Event organizer name"
+#~ msgstr "Meno organizátora udalosti"
 
 #: src/components/layouts/Event/index.tsx:246
 msgid "Event Page"
@@ -3503,22 +3503,20 @@ msgstr "Stav udalosti aktualizovaný"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-msgid "Event Time"
-msgstr "Čas udalosti"
+#~ msgid "Event Time"
+#~ msgstr "Čas udalosti"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-msgid "Event timezone"
-msgstr "Časové pásmo udalosti"
+#~ msgid "Event timezone"
+#~ msgstr "Časové pásmo udalosti"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-msgid "Event Timezone"
-msgstr "Časové pásmo udalosti"
+#~ msgid "Event Timezone"
+#~ msgstr "Časové pásmo udalosti"
 
 #: src/components/common/AdminEventsTable/index.tsx:84
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
 msgid "Event Title"
 msgstr "Názov udalosti"
 
@@ -3538,8 +3536,8 @@ msgstr "Udalosť aktualizovaná"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
-msgid "Event Venue"
-msgstr "Miesto konania udalosti"
+#~ msgid "Event Venue"
+#~ msgstr "Miesto konania udalosti"
 
 #: src/components/common/AdminAccountsTable/index.tsx:82
 #: src/components/layouts/Admin/index.tsx:16
@@ -3767,11 +3765,11 @@ msgstr "Nepodarilo sa odstrániť zo zoznamu čakateľov"
 msgid "Failed to reorder questions"
 msgstr "Nepodarilo sa preusporiadať otázky"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:531
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:539
 msgid "Failed to resend order confirmation"
 msgstr "Nepodarilo sa znovu odoslať potvrdenie objednávky"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:507
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:515
 msgid "Failed to resend ticket"
 msgstr "Nepodarilo sa znovu odoslať lístok"
 
@@ -3779,7 +3777,7 @@ msgstr "Nepodarilo sa znovu odoslať lístok"
 msgid "Failed to resend ticket email"
 msgstr "Nepodarilo sa znovu odoslať e-mail s lístkom"
 
-#: src/components/routes/welcome/index.tsx:126
+#: src/components/routes/welcome/index.tsx:127
 msgid "Failed to resend verification code"
 msgstr "Nepodarilo sa znovu odoslať overovací kód"
 
@@ -3836,7 +3834,7 @@ msgstr "Nepodarilo sa aktualizovať partnera"
 msgid "Failed to update answer."
 msgstr "Nepodarilo sa aktualizovať odpoveď."
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:447
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:455
 msgid "Failed to update attendee"
 msgstr "Nepodarilo sa aktualizovať účastníka"
 
@@ -3852,7 +3850,7 @@ msgstr "Nepodarilo sa aktualizovať stav udalosti"
 msgid "Failed to update messaging tier"
 msgstr "Nepodarilo sa aktualizovať úroveň správ"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:482
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:490
 msgid "Failed to update order"
 msgstr "Nepodarilo sa aktualizovať objednávku"
 
@@ -3876,7 +3874,7 @@ msgstr "Nepodarilo sa nahrať obrázok."
 msgid "Failed to upload image. Please try again."
 msgstr "Nepodarilo sa nahrať obrázok. Skúste to znovu."
 
-#: src/components/routes/welcome/index.tsx:103
+#: src/components/routes/welcome/index.tsx:104
 msgid "Failed to verify email"
 msgstr "Nepodarilo sa overiť e-mail"
 
@@ -3905,7 +3903,7 @@ msgstr "Spracovanie poplatkov"
 msgid "Fees"
 msgstr "Poplatky"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:291
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:292
 msgid "Fees are subject to change. You will be notified of any changes to your fee structure."
 msgstr "Poplatky sa môžu zmeniť. Budete informovaní o akýchkoľvek zmenách vašej štruktúry poplatkov."
 
@@ -3921,8 +3919,8 @@ msgstr "Festival"
 msgid "File is too large. Maximum size is 5MB."
 msgstr "Súbor je príliš veľký. Maximálna veľkosť je 5 MB."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:470
-#: src/components/routes/product-widget/CollectInformation/index.tsx:490
+#: src/components/routes/product-widget/CollectInformation/index.tsx:498
+#: src/components/routes/product-widget/CollectInformation/index.tsx:518
 msgid "Fill in your details above first"
 msgstr "Najprv vyplňte svoje údaje vyššie"
 
@@ -3947,12 +3945,12 @@ msgstr "Filtre"
 msgid "Filters ({activeFilterCount})"
 msgstr "Filtre ({activeFilterCount})"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:214
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:215
 msgid "Finish Setup"
 msgstr "Dokončiť nastavenie"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:425
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:672
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:426
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:673
 msgid "Finish Stripe Setup"
 msgstr "Dokončiť nastavenie Stripe"
 
@@ -3968,19 +3966,19 @@ msgstr "Prvých 7 dní od začiatku udalosti"
 msgid "First 90 days from event start"
 msgstr "Prvých 90 dní od začiatku udalosti"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:501
+#: src/components/routes/product-widget/CollectInformation/index.tsx:529
 msgid "First attendee"
 msgstr "Prvý účastník"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
 msgid "First Invoice Number"
 msgstr "Číslo prvej faktúry"
 
 #: src/components/modals/CreateAttendeeModal/index.tsx:129
 #: src/components/modals/ManageAttendeeModal/index.tsx:110
 #: src/components/modals/ManageOrderModal/index.tsx:144
-#: src/components/routes/product-widget/CollectInformation/index.tsx:436
-#: src/components/routes/product-widget/CollectInformation/index.tsx:648
+#: src/components/routes/product-widget/CollectInformation/index.tsx:460
+#: src/components/routes/product-widget/CollectInformation/index.tsx:676
 msgid "First name"
 msgstr "Meno"
 
@@ -3988,13 +3986,13 @@ msgstr "Meno"
 #: src/components/modals/EditUserModal/index.tsx:71
 #: src/components/modals/InviteUserModal/index.tsx:57
 #: src/components/modals/JoinWaitlistModal/index.tsx:161
-#: src/components/routes/auth/AcceptInvitation/index.tsx:97
-#: src/components/routes/auth/Register/index.tsx:90
-#: src/components/routes/product-widget/CollectInformation/index.tsx:435
-#: src/components/routes/product-widget/CollectInformation/index.tsx:647
+#: src/components/routes/auth/AcceptInvitation/index.tsx:98
+#: src/components/routes/auth/Register/index.tsx:91
+#: src/components/routes/product-widget/CollectInformation/index.tsx:459
+#: src/components/routes/product-widget/CollectInformation/index.tsx:675
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:53
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:53
-#: src/components/routes/profile/ManageProfile/index.tsx:152
+#: src/components/routes/profile/ManageProfile/index.tsx:153
 msgid "First Name"
 msgstr "Meno"
 
@@ -4004,7 +4002,7 @@ msgstr "Meno"
 msgid "First name is required"
 msgstr "Meno je povinné"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:30
+#: src/components/routes/auth/AcceptInvitation/index.tsx:31
 msgid "First name must be between 1 and 50 characters"
 msgstr "Meno musí mať 1 až 50 znakov"
 
@@ -4040,7 +4038,7 @@ msgstr "Pevný poplatok účtovaný za transakciu"
 msgid "Fixed fee must be 0 or greater"
 msgstr "Pevný poplatok musí byť 0 alebo väčší"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:276
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:277
 msgid "Fixed Fee:"
 msgstr "Pevný poplatok:"
 
@@ -4048,7 +4046,7 @@ msgstr "Pevný poplatok:"
 msgid "Flash is not available on this device"
 msgstr "Blesk nie je na tomto zariadení dostupný"
 
-#: src/components/layouts/AuthLayout/index.tsx:26
+#: src/components/layouts/AuthLayout/index.tsx:27
 msgid "Flexible Ticketing"
 msgstr "Flexibilné lístky"
 
@@ -4132,11 +4130,11 @@ msgstr "Nemčina"
 msgid "Get Directions"
 msgstr "Získať trasu"
 
-#: src/components/layouts/AuthLayout/index.tsx:37
+#: src/components/layouts/AuthLayout/index.tsx:38
 msgid "Get paid immediately via Stripe Connect"
 msgstr "Dostávajte platby okamžite cez Stripe Connect"
 
-#: src/components/routes/auth/Register/index.tsx:73
+#: src/components/routes/auth/Register/index.tsx:74
 msgid "Get started"
 msgstr "Začať"
 
@@ -4161,11 +4159,11 @@ msgstr "GitHub"
 msgid "Go back to profile"
 msgstr "Späť na profil"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:378
+#: src/components/routes/product-widget/CollectInformation/index.tsx:402
 msgid "Go to Event Page"
 msgstr "Prejsť na stránku udalosti"
 
-#: src/components/common/ErrorDisplay/index.tsx:67
+#: src/components/common/ErrorDisplay/index.tsx:68
 msgid "Go to home page"
 msgstr "Prejsť na domovskú stránku"
 
@@ -4204,11 +4202,15 @@ msgstr "Hrubý predaj"
 msgid "Guest Management"
 msgstr "Správa hostí"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:617
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:625
 msgid "Guests"
 msgstr "Hostia"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:559
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:48
+msgid "HaloPesa"
+msgstr ""
+
+#: src/components/routes/product-widget/SelectProducts/index.tsx:573
 msgid "Have a promo code?"
 msgstr "Máte promo kód?"
 
@@ -4237,7 +4239,7 @@ msgstr "Tu je React komponent, ktorý môžete použiť na vloženie widgetu do 
 msgid "Here is your affiliate link"
 msgstr "Tu je váš partnerský odkaz"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:84
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:85
 msgid "Here's what to expect:"
 msgstr "Čo môžete očakávať:"
 
@@ -4271,8 +4273,8 @@ msgstr "Skryté pred verejnosťou"
 msgid "Hidden questions are only visible to the event organizer and not to the customer."
 msgstr "Skryté otázky sú viditeľné iba pre organizátora udalosti, nie pre zákazníka."
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:424
-#: src/components/routes/product-widget/SelectProducts/index.tsx:524
+#: src/components/routes/product-widget/SelectProducts/index.tsx:438
+#: src/components/routes/product-widget/SelectProducts/index.tsx:538
 msgid "Hide"
 msgstr "Skryť"
 
@@ -4387,8 +4389,8 @@ msgstr "Koľkokrát môže byť tento kód použitý?"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-msgid "How to pay offline"
-msgstr "Ako zaplatiť offline"
+#~ msgid "How to pay offline"
+#~ msgstr "Ako zaplatiť offline"
 
 #: src/components/common/Editor/index.tsx:92
 msgid "HTML character limit exceeded: {htmlLength}/{maxLength}"
@@ -4418,7 +4420,7 @@ msgstr "Beriem na vedomie svoje povinnosti ako správca údajov"
 msgid "I agree to receive email notifications related to this event"
 msgstr "Súhlasím s prijímaním e-mailových notifikácií súvisiacich s touto udalosťou"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:142
+#: src/components/routes/auth/AcceptInvitation/index.tsx:143
 msgid "I agree to the <0>terms and conditions</0>"
 msgstr "Súhlasím s <0>podmienkami a ustanoveniami</0>"
 
@@ -4426,7 +4428,7 @@ msgstr "Súhlasím s <0>podmienkami a ustanoveniami</0>"
 msgid "I confirm this is a transactional message related to this event"
 msgstr "Potvrdzujem, že toto je transakčná správa súvisiaca s touto udalosťou"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:363
+#: src/components/routes/product-widget/SelectProducts/index.tsx:377
 msgid "If a new tab did not open automatically, please click the button below to continue to checkout."
 msgstr "Ak sa nová karta neotvorila automaticky, kliknite na tlačidlo nižšie a pokračujte na pokladňu."
 
@@ -4438,7 +4440,7 @@ msgstr "Ak je prázdne, adresa sa použije na vygenerovanie odkazu Google Maps"
 msgid "If checked, this category will be hidden from the public."
 msgstr "Ak je zaškrtnuté, táto kategória bude skrytá pred verejnosťou."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:173
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "Ak je povolené, personál odbavenia môže označiť účastníkov ako odbavených alebo označiť objednávku ako zaplatenú a odbavenie. Ak je zakázané, účastníci spojení s nezaplatenými objednávkami nemôžu byť odbavení."
 
@@ -4450,9 +4452,13 @@ msgstr "Ak je povolené, organizátor dostane e-mailovú notifikáciu pri novej 
 msgid "If registered, provide your VAT number for validation"
 msgstr "Ak ste registrovaný, zadajte číslo DPH na overenie"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:132
+#: src/components/routes/profile/ManageProfile/index.tsx:133
 msgid "If you did not request this change, please immediately change your password."
 msgstr "Ak ste túto zmenu nepožadovali, okamžite zmeňte heslo."
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:89
+msgid "If you have already paid, your order will be updated automatically. Otherwise, please try again or contact support."
+msgstr ""
 
 #: src/components/routes/auth/ForgotPassword/index.tsx:44
 msgid "If you have an account with us, you will receive an email with instructions on how to reset your password."
@@ -4559,21 +4565,21 @@ msgstr "Jednotliví účastníci"
 msgid "Insert Image"
 msgstr "Vložiť obrázok"
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:40
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:41
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:43
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:44
 msgid "Insert Liquid Token"
 msgstr "Vložiť Liquid token"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:110
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:111
-msgid "Insert Variable"
-msgstr "Vložiť premennú"
+#~ msgid "Insert Variable"
+#~ msgstr "Vložiť premennú"
 
 #: src/components/routes/organizer/Settings/Sections/SocialLinks/index.tsx:53
 msgid "Instagram"
 msgstr "Instagram"
 
-#: src/components/layouts/AuthLayout/index.tsx:36
+#: src/components/layouts/AuthLayout/index.tsx:37
 msgid "Instant Payouts"
 msgstr "Okamžité výplaty"
 
@@ -4630,7 +4636,7 @@ msgstr "Pozvať člena tímu"
 msgid "Invite Team Members"
 msgstr "Pozvať členov tímu"
 
-#: src/components/layouts/AuthLayout/index.tsx:57
+#: src/components/layouts/AuthLayout/index.tsx:58
 msgid "Invite unlimited team members with custom roles"
 msgstr "Pozvať neobmedzený počet členov tímu s vlastnými rolami"
 
@@ -4655,15 +4661,15 @@ msgstr "Faktúra"
 msgid "Invoice downloaded successfully"
 msgstr "Faktúra bola úspešne stiahnutá"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
 msgid "Invoice Notes"
 msgstr "Poznámky k faktúre"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:197
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:212
 msgid "Invoice Numbering"
 msgstr "Číslovanie faktúr"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:177
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:192
 msgid "Invoice Settings"
 msgstr "Nastavenia faktúry"
 
@@ -4679,7 +4685,7 @@ msgstr "Je tento účet registrovaný pre DPH v EÚ?"
 msgid "Italian"
 msgstr "Taliančina"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:628
+#: src/components/routes/product-widget/CollectInformation/index.tsx:656
 msgid "Item"
 msgstr "Položka"
 
@@ -4711,8 +4717,8 @@ msgstr "Názov úlohy"
 msgid "Job queued for retry"
 msgstr "Úloha zaradená do frontu na opakovanie"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:98
-#: src/components/routes/auth/Register/index.tsx:91
+#: src/components/routes/auth/AcceptInvitation/index.tsx:99
+#: src/components/routes/auth/Register/index.tsx:92
 msgid "John"
 msgstr "Ján"
 
@@ -4738,7 +4744,7 @@ msgstr "Pridať sa do zoznamu čakateľov pre {productDisplayName}"
 msgid "Joined"
 msgstr "Pripojený"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:120
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:121
 msgid "Just click the button below to reconnect your Stripe account."
 msgstr "Kliknite na tlačidlo nižšie a znovu pripojte svoj účet Stripe."
 
@@ -4746,7 +4752,7 @@ msgstr "Kliknite na tlačidlo nižšie a znovu pripojte svoj účet Stripe."
 msgid "Just looking for your tickets?"
 msgstr "Hľadáte len svoje lístky?"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:568
+#: src/components/routes/product-widget/CollectInformation/index.tsx:596
 msgid "Keep me updated on news and events from {0}"
 msgstr "Informujte ma o novinkách a udalostiach od {0}"
 
@@ -4756,7 +4762,7 @@ msgstr "Popis"
 
 #: src/components/common/AttendeeDetails/index.tsx:38
 #: src/components/modals/CreateAttendeeModal/index.tsx:155
-#: src/components/routes/profile/ManageProfile/index.tsx:196
+#: src/components/routes/profile/ManageProfile/index.tsx:197
 msgid "Language"
 msgstr "Jazyk"
 
@@ -4819,15 +4825,15 @@ msgstr "Priezvisko"
 #: src/components/modals/EditUserModal/index.tsx:72
 #: src/components/modals/InviteUserModal/index.tsx:58
 #: src/components/modals/JoinWaitlistModal/index.tsx:166
-#: src/components/routes/auth/AcceptInvitation/index.tsx:102
-#: src/components/routes/auth/Register/index.tsx:96
-#: src/components/routes/product-widget/CollectInformation/index.tsx:441
-#: src/components/routes/product-widget/CollectInformation/index.tsx:442
-#: src/components/routes/product-widget/CollectInformation/index.tsx:653
-#: src/components/routes/product-widget/CollectInformation/index.tsx:654
+#: src/components/routes/auth/AcceptInvitation/index.tsx:103
+#: src/components/routes/auth/Register/index.tsx:97
+#: src/components/routes/product-widget/CollectInformation/index.tsx:466
+#: src/components/routes/product-widget/CollectInformation/index.tsx:467
+#: src/components/routes/product-widget/CollectInformation/index.tsx:682
+#: src/components/routes/product-widget/CollectInformation/index.tsx:683
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:60
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:60
-#: src/components/routes/profile/ManageProfile/index.tsx:154
+#: src/components/routes/profile/ManageProfile/index.tsx:155
 msgid "Last Name"
 msgstr "Priezvisko"
 
@@ -4850,7 +4856,7 @@ msgstr "Naposledy spustené"
 msgid "Last Used"
 msgstr "Naposledy použité"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr "Nechajte prázdne pre použitie predvoleného slova \"Faktúra\""
 
@@ -4867,12 +4873,12 @@ msgid "Link Expired or Invalid"
 msgstr "Odkaz vypršal alebo je neplatný"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-msgid "Link to order details"
-msgstr "Odkaz na podrobnosti objednávky"
+#~ msgid "Link to order details"
+#~ msgstr "Odkaz na podrobnosti objednávky"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
-msgid "Link to ticket"
-msgstr "Odkaz na lístok"
+#~ msgid "Link to ticket"
+#~ msgstr "Odkaz na lístok"
 
 #: src/components/routes/event/EventDashboard/index.tsx:238
 msgid "Link your Stripe account to receive funds from ticket sales."
@@ -4905,8 +4911,8 @@ msgstr "Živé udalosti"
 msgid "Loading preview..."
 msgstr "Načítavanie náhľadu..."
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:25
 #: src/components/common/Editor/Controls/LiquidTokenControl.tsx:26
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:27
 msgid "Loading tokens..."
 msgstr "Načítavanie tokenov..."
 
@@ -4936,7 +4942,7 @@ msgid "Location"
 msgstr "Miesto"
 
 #: src/components/routes/auth/Login/index.tsx:104
-#: src/components/routes/auth/Register/index.tsx:78
+#: src/components/routes/auth/Register/index.tsx:79
 msgid "Log in"
 msgstr "Prihlásiť sa"
 
@@ -4978,7 +4984,11 @@ msgstr "Vyhľadať moje lístky"
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam placerat elementum..."
 msgstr "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam placerat elementum..."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:45
+msgid "M-Pesa"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:185
 msgid "Make billing address mandatory during checkout"
 msgstr "Urobiť fakturačnú adresu povinnou počas pokladne"
 
@@ -5012,11 +5022,11 @@ msgstr "Spravovať udalosť"
 msgid "Manage order"
 msgstr "Spravovať objednávku"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:105
 msgid "Manage payment and invoicing settings for this event."
 msgstr "Spravovať nastavenia platby a fakturácie pre túto udalosť."
 
-#: src/components/routes/profile/ManageProfile/index.tsx:111
+#: src/components/routes/profile/ManageProfile/index.tsx:112
 msgid "Manage Profile"
 msgstr "Spravovať profil"
 
@@ -5036,7 +5046,7 @@ msgstr "Spravovať podrobnosti účtu a predvolené nastavenia"
 msgid "Manage your event's waitlist, view stats, and offer tickets to attendees."
 msgstr "Spravovať zoznam čakateľov udalosti, zobraziť štatistiky a ponúkať lístky účastníkom."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:817
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:818
 msgid "Manage your payment processing and view platform fees"
 msgstr "Spravovať spracovanie platieb a zobraziť poplatky platformy"
 
@@ -5179,11 +5189,23 @@ msgstr "Rôzne"
 msgid "Miscellaneous Settings"
 msgstr "Rôzne nastavenia"
 
-#: src/components/layouts/AuthLayout/index.tsx:51
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:46
+msgid "Mixx by Yas (Tigo Pesa)"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:49
+msgid "Mobile Money"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:117
+msgid "Mobile money number (optional)"
+msgstr ""
+
+#: src/components/layouts/AuthLayout/index.tsx:52
 msgid "Mobile Optimized"
 msgstr "Optimalizované pre mobil"
 
-#: src/components/layouts/AuthLayout/index.tsx:32
+#: src/components/layouts/AuthLayout/index.tsx:33
 msgid "Mobile scanner with offline support and real-time tracking"
 msgstr "Mobilný skener s podporou offline a sledovaním v reálnom čase"
 
@@ -5271,8 +5293,8 @@ msgstr "Meno musí mať menej ako 255 znakov"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
-msgid "Name of the event"
-msgstr "Názov udalosti"
+#~ msgid "Name of the event"
+#~ msgstr "Názov udalosti"
 
 #: src/components/common/QuestionAndAnswerList/index.tsx:181
 #: src/components/common/QuestionAndAnswerList/index.tsx:289
@@ -5292,7 +5314,7 @@ msgid "Never"
 msgstr "Nikdy"
 
 #: src/components/routes/auth/ResetPassword/index.tsx:64
-#: src/components/routes/profile/ManageProfile/index.tsx:232
+#: src/components/routes/profile/ManageProfile/index.tsx:233
 msgid "New Password"
 msgstr "Nové heslo"
 
@@ -5422,7 +5444,7 @@ msgstr "Žiadne neúspešné úlohy"
 msgid "No filters available"
 msgstr "Žiadne dostupné filtre"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:86
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:87
 msgid "No impact on your current or past transactions"
 msgstr "Žiadny vplyv na vaše súčasné alebo minulé transakcie"
 
@@ -5479,7 +5501,7 @@ msgstr "Žiadne zaplatené objednávky"
 msgid "No past events"
 msgstr "Žiadne minulé udalosti"
 
-#: src/components/routes/product-widget/Payment/index.tsx:87
+#: src/components/routes/product-widget/Payment/index.tsx:108
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr "Momentálne nie sú dostupné žiadne platobné metódy. Kontaktujte organizátora udalosti."
 
@@ -5610,7 +5632,7 @@ msgid "Non-VAT registered businesses or individuals: Irish VAT at 23% applies"
 msgstr "Firmy alebo fyzické osoby neregistrované pre DPH: uplatňuje sa írska DPH vo výške 23 %"
 
 #: src/components/common/PromoCodeTable/index.tsx:82
-#: src/components/routes/product-widget/CollectInformation/index.tsx:500
+#: src/components/routes/product-widget/CollectInformation/index.tsx:528
 msgid "None"
 msgstr "Žiadne"
 
@@ -5645,11 +5667,11 @@ msgstr "Nastavenia notifikácií"
 msgid "Notify organizer of new orders"
 msgstr "Notifikovať organizátora o nových objednávkach"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:217
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:232
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr "Počet dní povolených na platbu (nechajte prázdne pre vynechanie platobných podmienok z faktúr)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:199
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
 msgid "Number Prefix"
 msgstr "Predpona čísla"
 
@@ -5693,38 +5715,36 @@ msgid "Office or venue name"
 msgstr "Názov kancelárie alebo miesta konania"
 
 #: src/components/common/OrdersTable/index.tsx:389
-#: src/components/routes/product-widget/Payment/index.tsx:131
+#: src/components/routes/product-widget/Payment/index.tsx:50
 msgid "Offline"
 msgstr "Offline"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr "Offline objednávky sa neodrážajú v štatistikách udalosti, kým nie sú označené ako zaplatené."
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
-msgid "Offline Payment"
-msgstr "Offline platba"
+#~ msgid "Offline Payment"
+#~ msgstr "Offline platba"
 
-#: src/components/routes/product-widget/Payment/index.tsx:77
+#: src/components/routes/product-widget/Payment/index.tsx:98
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr "Offline platba zlyhala. Skúste to znovu alebo kontaktujte organizátora udalosti."
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:157
 msgid "Offline Payment Instructions"
 msgstr "Pokyny pre offline platbu"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:90
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:96
 msgid "Offline Payments"
 msgstr "Offline platby"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:139
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
 msgid "Offline Payments Information"
 msgstr "Informácie o offline platbách"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:134
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:140
 msgid "Offline Payments Settings"
 msgstr "Nastavenia offline platieb"
 
@@ -5738,7 +5758,7 @@ msgstr "V predaji"
 msgid "On sale {0}"
 msgstr "V predaji {0}"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:553
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:554
 msgid "Once you complete the upgrade, your old account will only be used for refunds."
 msgstr "Po dokončení upgradu bude váš starý účet používaný iba na vrátenia."
 
@@ -5760,7 +5780,6 @@ msgid "Ongoing"
 msgstr "Prebiehajúce"
 
 #: src/components/common/EventCard/index.tsx:93
-#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "Online"
 msgstr "Online"
 
@@ -5802,9 +5821,9 @@ msgstr "Otvoriť stránku odbavenia"
 msgid "Open sidebar"
 msgstr "Otvoriť bočný panel"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:196
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:405
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:642
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:197
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:406
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:643
 msgid "Open Stripe Dashboard"
 msgstr "Otvoriť Stripe Dashboard"
 
@@ -5812,11 +5831,11 @@ msgstr "Otvoriť Stripe Dashboard"
 msgid "Option {i}"
 msgstr "Možnosť {i}"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:253
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr "Voliteľné ďalšie informácie na všetkých faktúrach (napr. platobné podmienky, poplatky za oneskorenie, reklamačná politika)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:200
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr "Voliteľná predpona pre čísla faktúr (napr. INV-)"
 
@@ -5836,20 +5855,6 @@ msgstr "Možnosti"
 msgid "or"
 msgstr "alebo"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
 #: src/components/common/QuestionsTable/index.tsx:294
 #: src/components/common/QuestionsTable/index.tsx:447
 #: src/components/routes/my-tickets/index.tsx:53
@@ -5860,7 +5865,7 @@ msgstr "Objednávka"
 msgid "Order & Ticket"
 msgstr "Objednávka a lístok"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:358
+#: src/components/routes/product-widget/CollectInformation/index.tsx:382
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:354
 msgid "Order cancelled"
 msgstr "Objednávka zrušená"
@@ -5869,7 +5874,7 @@ msgstr "Objednávka zrušená"
 msgid "Order Cancelled"
 msgstr "Objednávka zrušená"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:348
+#: src/components/routes/product-widget/CollectInformation/index.tsx:372
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:364
 msgid "Order complete"
 msgstr "Objednávka dokončená"
@@ -5879,7 +5884,7 @@ msgstr "Objednávka dokončená"
 msgid "Order Confirmation"
 msgstr "Potvrdenie objednávky"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:525
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:533
 msgid "Order confirmation resent successfully"
 msgstr "Potvrdenie objednávky bolo úspešne znovu odoslané"
 
@@ -5888,10 +5893,9 @@ msgid "Order Created"
 msgstr "Objednávka vytvorená"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-msgid "Order Currency"
-msgstr "Mena objednávky"
+#~ msgid "Order Currency"
+#~ msgstr "Mena objednávky"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:268
 msgid "Order Date"
 msgstr "Dátum objednávky"
@@ -5899,17 +5903,17 @@ msgstr "Dátum objednávky"
 #: src/components/common/OrdersTable/index.tsx:277
 #: src/components/modals/ManageAttendeeModal/index.tsx:166
 #: src/components/modals/ManageOrderModal/index.tsx:86
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:592
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:600
 msgid "Order Details"
 msgstr "Podrobnosti objednávky"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-msgid "Order Email"
-msgstr "E-mail objednávky"
+#~ msgid "Order Email"
+#~ msgstr "E-mail objednávky"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-msgid "Order First Name"
-msgstr "Meno objednávky"
+#~ msgid "Order First Name"
+#~ msgstr "Meno objednávky"
 
 #: src/components/modals/CancelOrderModal/index.tsx:40
 msgid "Order has been canceled and refunded. The order owner has been notified."
@@ -5929,12 +5933,12 @@ msgid "Order ID"
 msgstr "ID objednávky"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
-msgid "Order Is Awaiting Offline Payment"
-msgstr "Objednávka čaká na offline platbu"
+#~ msgid "Order Is Awaiting Offline Payment"
+#~ msgstr "Objednávka čaká na offline platbu"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-msgid "Order Last Name"
-msgstr "Priezvisko objednávky"
+#~ msgid "Order Last Name"
+#~ msgstr "Priezvisko objednávky"
 
 #: src/components/forms/ProductForm/index.tsx:436
 msgid "Order Limits"
@@ -5945,8 +5949,8 @@ msgid "Order limits set"
 msgstr "Limity objednávky nastavené"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-msgid "Order Locale"
-msgstr "Miestne nastavenie objednávky"
+#~ msgid "Order Locale"
+#~ msgstr "Miestne nastavenie objednávky"
 
 #: src/components/common/OrdersTable/index.tsx:78
 msgid "Order marked as paid"
@@ -5956,11 +5960,11 @@ msgstr "Objednávka označená ako zaplatená"
 msgid "Order Marked as Paid"
 msgstr "Objednávka označená ako zaplatená"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:373
+#: src/components/routes/product-widget/CollectInformation/index.tsx:397
 msgid "Order not found"
 msgstr "Objednávka nenájdená"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:542
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:550
 msgid "Order Not Found"
 msgstr "Objednávka nenájdená"
 
@@ -5969,8 +5973,8 @@ msgid "Order Notes"
 msgstr "Poznámky k objednávke"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-msgid "Order Number"
-msgstr "Číslo objednávky"
+#~ msgid "Order Number"
+#~ msgstr "Číslo objednávky"
 
 #: src/components/common/MessageList/index.tsx:31
 msgid "Order owner"
@@ -5985,8 +5989,8 @@ msgid "Order owners with products"
 msgstr "Vlastníci objednávok s produktmi"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-msgid "Order Payment Pending"
-msgstr "Platba objednávky čaká"
+#~ msgid "Order Payment Pending"
+#~ msgstr "Platba objednávky čaká"
 
 #: src/components/routes/organizer/Reports/PlatformFeesReport/index.tsx:59
 msgid "Order Ref"
@@ -6000,8 +6004,6 @@ msgstr "Referencia objednávky"
 msgid "Order Refunded"
 msgstr "Objednávka vrátená"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
 #: src/components/routes/event/orders.tsx:45
 msgid "Order Status"
 msgstr "Stav objednávky"
@@ -6019,7 +6021,6 @@ msgstr "Súhrn objednávky"
 msgid "Order timeout"
 msgstr "Časový limit objednávky"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
 #: src/components/modals/RefundOrderModal/index.tsx:78
 msgid "Order Total"
 msgstr "Celková suma objednávky"
@@ -6028,15 +6029,15 @@ msgstr "Celková suma objednávky"
 msgid "Order Updated"
 msgstr "Objednávka aktualizovaná"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:464
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:472
 msgid "Order updated successfully"
 msgstr "Objednávka bola úspešne aktualizovaná"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-msgid "Order URL"
-msgstr "URL objednávky"
+#~ msgid "Order URL"
+#~ msgstr "URL objednávky"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:328
+#: src/components/routes/product-widget/CollectInformation/index.tsx:352
 msgid "Order was cancelled"
 msgstr "Objednávka bola zrušená"
 
@@ -6075,19 +6076,19 @@ msgstr "Organické účty"
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organization"
-msgstr "Organizácia"
+#~ msgid "Organization"
+#~ msgstr "Organizácia"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
 msgid "Organization Address"
 msgstr "Adresa organizácie"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:226
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
 msgid "Organization Details"
 msgstr "Podrobnosti organizácie"
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:243
 msgid "Organization Name"
 msgstr "Názov organizácie"
 
@@ -6100,7 +6101,7 @@ msgstr "Názov organizácie"
 #: src/components/routes/admin/Dashboard/index.tsx:257
 #: src/components/routes/admin/Dashboard/index.tsx:306
 #: src/components/routes/admin/Dashboard/index.tsx:352
-#: src/components/routes/events/Dashboard/index.tsx:194
+#: src/components/routes/events/Dashboard/index.tsx:195
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:332
 msgid "Organizer"
 msgstr "Organizátor"
@@ -6121,20 +6122,18 @@ msgstr "Organizátor bol úspešne odstránený"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organizer Email"
-msgstr "E-mail organizátora"
+#~ msgid "Organizer Email"
+#~ msgstr "E-mail organizátora"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organizer email address"
-msgstr "E-mailová adresa organizátora"
+#~ msgid "Organizer email address"
+#~ msgstr "E-mailová adresa organizátora"
 
 #: src/components/modals/CreateEventModal/index.tsx:49
 msgid "Organizer is required"
 msgstr "Organizátor je povinný"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:44
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:72
 msgid "Organizer Name"
 msgstr "Meno organizátora"
@@ -6175,7 +6174,6 @@ msgstr "Bude použitá šablóna organizátora/predvolená šablóna"
 msgid "Organizers can only manage events and products. They cannot manage users, account settings or billing information."
 msgstr "Organizátori môžu spravovať iba udalosti a produkty. Nemôžu spravovať používateľov, nastavenia účtu ani fakturačné informácie."
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:98
 #: src/components/common/OrdersTable/index.tsx:394
 #: src/constants/eventCategories.ts:22
 msgid "Other"
@@ -6205,7 +6203,7 @@ msgstr "Stránka"
 msgid "Page no longer available"
 msgstr "Stránka už nie je dostupná"
 
-#: src/components/common/ErrorDisplay/index.tsx:14
+#: src/components/common/ErrorDisplay/index.tsx:15
 msgid "Page not found"
 msgstr "Stránka nenájdená"
 
@@ -6233,7 +6231,7 @@ msgstr "Platené účty"
 msgid "Paid Product"
 msgstr "Platený produkt"
 
-#: src/components/layouts/AuthLayout/index.tsx:27
+#: src/components/layouts/AuthLayout/index.tsx:28
 msgid "Paid, free, tiered pricing, and donation-based tickets"
 msgstr "Platené, bezplatné, stupňované a darovné lístky"
 
@@ -6259,18 +6257,18 @@ msgstr "Preniesť poplatok na kupujúceho"
 msgid "Pass to Buyer"
 msgstr "Preniesť na kupujúceho"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:127
+#: src/components/routes/auth/AcceptInvitation/index.tsx:128
 #: src/components/routes/auth/Login/index.tsx:98
-#: src/components/routes/auth/Register/index.tsx:112
-#: src/components/routes/profile/ManageProfile/index.tsx:119
+#: src/components/routes/auth/Register/index.tsx:113
+#: src/components/routes/profile/ManageProfile/index.tsx:120
 msgid "Password"
 msgstr "Heslo"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:31
+#: src/components/routes/auth/AcceptInvitation/index.tsx:32
 msgid "Password must be a minimum  of 8 characters"
 msgstr "Heslo musí mať minimálne 8 znakov"
 
-#: src/components/routes/auth/Register/index.tsx:36
+#: src/components/routes/auth/Register/index.tsx:37
 msgid "Password must be at least 8 characters"
 msgstr "Heslo musí mať aspoň 8 znakov"
 
@@ -6278,8 +6276,8 @@ msgstr "Heslo musí mať aspoň 8 znakov"
 msgid "Password reset successfully. Please login with your new password."
 msgstr "Heslo bolo úspešne obnovené. Prihláste sa novým heslom."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:32
-#: src/components/routes/auth/Register/index.tsx:37
+#: src/components/routes/auth/AcceptInvitation/index.tsx:33
+#: src/components/routes/auth/Register/index.tsx:38
 msgid "Passwords are not the same"
 msgstr "Heslá sa nezhodujú"
 
@@ -6313,13 +6311,17 @@ msgstr "patrik@acme.com"
 msgid "Paused"
 msgstr "Pozastavené"
 
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:168
 msgid "Pay"
 msgstr "Zaplatiť"
 
 #: src/components/common/AttendeeTicket/index.tsx:155
 msgid "Pay to unlock"
 msgstr "Zaplatiť na odomknutie"
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:93
+msgid "Pay with Selcom"
+msgstr ""
 
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
 #: src/components/routes/admin/FailedJobs/index.tsx:273
@@ -6336,7 +6338,7 @@ msgstr "Platba"
 msgid "Payment & Invoicing"
 msgstr "Platba a fakturácia"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:104
 msgid "Payment & Invoicing Settings"
 msgstr "Nastavenia platby a fakturácie"
 
@@ -6348,7 +6350,7 @@ msgstr "Platba a plán"
 msgid "Payment Date"
 msgstr "Dátum platby"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:216
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
 msgid "Payment Due Period"
 msgstr "Lehota splatnosti"
 
@@ -6362,17 +6364,17 @@ msgstr "Platba zlyhala"
 msgid "Payment Instructions"
 msgstr "Pokyny k platbe"
 
-#: src/components/routes/product-widget/Payment/index.tsx:114
+#: src/components/routes/product-widget/Payment/index.tsx:141
 msgid "Payment method"
 msgstr "Spôsob platby"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:105
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:111
 msgid "Payment Methods"
 msgstr "Spôsoby platby"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:474
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:486
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:620
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:475
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:487
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:621
 msgid "Payment Processing"
 msgstr "Spracovanie platby"
 
@@ -6389,7 +6391,7 @@ msgstr "Platba prijatá"
 msgid "Payment Received"
 msgstr "Platba prijatá"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:816
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:817
 msgid "Payment Settings"
 msgstr "Nastavenia platby"
 
@@ -6401,7 +6403,7 @@ msgstr "Stav platby"
 msgid "Payment succeeded!"
 msgstr "Platba prebehla úspešne!"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Payment Terms"
 msgstr "Platobné podmienky"
 
@@ -6409,7 +6411,7 @@ msgstr "Platobné podmienky"
 msgid "Payments not available"
 msgstr "Platby nie sú dostupné"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:87
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:88
 msgid "Payments will continue to flow without interruption"
 msgstr "Platby budú naďalej plynúť bez prerušenia"
 
@@ -6475,7 +6477,7 @@ msgstr "Natrvalo odstrániť túto udalosť a všetky jej súvisiace dáta."
 msgid "Permanently delete this organizer and all its events."
 msgstr "Natrvalo odstrániť tohto organizátora a všetky jeho udalosti."
 
-#: src/components/routes/profile/ManageProfile/index.tsx:147
+#: src/components/routes/profile/ManageProfile/index.tsx:148
 msgid "Personal Information"
 msgstr "Osobné informácie"
 
@@ -6491,7 +6493,7 @@ msgstr "Pinterest"
 msgid "Place this in the <head> of your website."
 msgstr "Umiestnite toto do sekcie <head> vašej webovej stránky."
 
-#: src/components/common/PoweredByFooter/index.tsx:48
+#: src/components/common/PoweredByFooter/index.tsx:56
 msgid "Planning an event?"
 msgstr "Plánujete udalosť?"
 
@@ -6504,7 +6506,7 @@ msgstr "Poplatok platformy"
 msgid "Platform fee of {0} deducted from your payout"
 msgstr "Poplatok platformy {0} odpočítaný z vašej výplaty"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:248
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:249
 #: src/components/routes/event/Settings/index.tsx:98
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:46
 #: src/components/routes/organizer/Reports/index.tsx:41
@@ -6533,16 +6535,16 @@ msgstr "Skontrolujte, či sú zadané informácie správne"
 msgid "Please check your email and password and try again"
 msgstr "Skontrolujte e-mail a heslo a skúste znovu"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:33
-#: src/components/routes/auth/Register/index.tsx:38
+#: src/components/routes/auth/AcceptInvitation/index.tsx:34
+#: src/components/routes/auth/Register/index.tsx:39
 msgid "Please check your email is valid"
 msgstr "Skontrolujte, či je váš e-mail platný"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:170
+#: src/components/routes/profile/ManageProfile/index.tsx:171
 msgid "Please check your email to confirm your email address"
 msgstr "Skontrolujte e-mail na potvrdenie e-mailovej adresy"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:354
+#: src/components/routes/product-widget/SelectProducts/index.tsx:368
 msgid "Please continue in the new tab"
 msgstr "Pokračujte na novej karte"
 
@@ -6554,6 +6556,10 @@ msgstr "Vytvorte produkt"
 msgid "Please create a ticket"
 msgstr "Vytvorte lístok"
 
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:81
+msgid "Please don't close this page."
+msgstr ""
+
 #: src/components/modals/JoinWaitlistModal/index.tsx:47
 msgid "Please enter a valid email address"
 msgstr "Zadajte platnú e-mailovú adresu"
@@ -6562,12 +6568,16 @@ msgstr "Zadajte platnú e-mailovú adresu"
 msgid "Please enter a valid image URL that points to an image."
 msgstr "Zadajte platnú URL adresu obrázka."
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:39
+msgid "Please enter a valid Tanzanian mobile number, e.g. 0754 123 456 or 255754123456"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:34
 #: src/components/modals/CreateWebhookModal/index.tsx:34
 msgid "Please enter a valid URL"
 msgstr "Zadajte platnú URL adresu"
 
-#: src/components/routes/welcome/index.tsx:70
+#: src/components/routes/welcome/index.tsx:71
 msgid "Please enter the 5-digit code"
 msgstr "Zadajte 5-ciferný kód"
 
@@ -6599,7 +6609,7 @@ msgstr "Vyberte rozsah dátumov"
 msgid "Please select an image."
 msgstr "Vyberte obrázok."
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:285
+#: src/components/routes/product-widget/SelectProducts/index.tsx:299
 msgid "Please select at least one product"
 msgstr "Vyberte aspoň jeden produkt"
 
@@ -6609,11 +6619,11 @@ msgstr "Vyberte aspoň jeden produkt"
 msgid "Please try again."
 msgstr "Skúste to znovu."
 
-#: src/components/routes/profile/ManageProfile/index.tsx:160
+#: src/components/routes/profile/ManageProfile/index.tsx:161
 msgid "Please verify your email address to access all features"
 msgstr "Overte svoju e-mailovú adresu pre prístup ku všetkým funkciám"
 
-#: src/components/routes/welcome/index.tsx:124
+#: src/components/routes/welcome/index.tsx:125
 msgid "Please wait before requesting another code"
 msgstr "Počkajte pred požiadaním o ďalší kód"
 
@@ -6652,12 +6662,16 @@ msgstr "Správa po pokladni"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
-msgid "Post Checkout Message"
-msgstr "Správa po pokladni"
+#~ msgid "Post Checkout Message"
+#~ msgstr "Správa po pokladni"
 
 #: src/components/common/PoweredByFooter/index.tsx:60
-msgid "Powered by"
-msgstr "Poháňané"
+#~ msgid "Powered by"
+#~ msgstr "Poháňané"
+
+#: src/components/common/PoweredByFooter/index.tsx:68
+msgid "Powered by {appName}, based on <0>Hi.Events</0>"
+msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:90
 msgid "Pre Checkout message"
@@ -6696,8 +6710,8 @@ msgid "Price not set"
 msgstr "Cena nie je nastavená"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-msgid "Price of the ticket"
-msgstr "Cena lístka"
+#~ msgid "Price of the ticket"
+#~ msgstr "Cena lístka"
 
 #: src/components/forms/ProductForm/index.tsx:343
 msgid "Price Tiers"
@@ -6715,7 +6729,7 @@ msgstr "Primárna farba"
 msgid "Primary Text Color"
 msgstr "Primárna farba textu"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:626
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:634
 msgid "Print All Tickets"
 msgstr "Vytlačiť všetky lístky"
 
@@ -6830,15 +6844,15 @@ msgstr "Predané produkty"
 msgid "Products sorted successfully"
 msgstr "Produkty boli úspešne zoradené"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:116
+#: src/components/routes/profile/ManageProfile/index.tsx:117
 msgid "Profile"
 msgstr "Profil"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:69
+#: src/components/routes/profile/ManageProfile/index.tsx:70
 msgid "Profile updated successfully"
 msgstr "Profil bol úspešne aktualizovaný"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:226
+#: src/components/routes/product-widget/SelectProducts/index.tsx:240
 msgid "Promo {promo_code} code applied"
 msgstr "Promo kód {promo_code} bol uplatnený"
 
@@ -6908,7 +6922,7 @@ msgstr "Zakúpené"
 msgid "QR Code"
 msgstr "QR kód"
 
-#: src/components/layouts/AuthLayout/index.tsx:31
+#: src/components/layouts/AuthLayout/index.tsx:32
 msgid "QR Code Check-in"
 msgstr "Odbavenie QR kódom"
 
@@ -6963,10 +6977,10 @@ msgstr "Prepínač"
 msgid "Rate"
 msgstr "Sadzba"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:445
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:480
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:505
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:529
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:453
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:488
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:513
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:537
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Prekročený limit požiadaviek. Skúste to neskôr."
 
@@ -6974,17 +6988,17 @@ msgstr "Prekročený limit požiadaviek. Skúste to neskôr."
 msgid "Re-offer Spot"
 msgstr "Znovu ponúknuť miesto"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:224
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:225
 msgid "Ready to upgrade? This takes only a few minutes."
 msgstr "Pripravení na upgrade? Trvá to len niekoľko minút."
 
-#: src/components/layouts/AuthLayout/index.tsx:41
+#: src/components/layouts/AuthLayout/index.tsx:42
 msgid "Real-Time Analytics"
 msgstr "Analytika v reálnom čase"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:157
-#: src/components/routes/auth/Register/index.tsx:133
-#: src/components/routes/profile/ManageProfile/index.tsx:209
+#: src/components/routes/auth/AcceptInvitation/index.tsx:158
+#: src/components/routes/auth/Register/index.tsx:134
+#: src/components/routes/profile/ManageProfile/index.tsx:210
 msgid "Receive product updates from {0}."
 msgstr "Dostávajte aktualizácie produktov od {0}."
 
@@ -7033,12 +7047,16 @@ msgstr "Reddit"
 
 #: src/components/common/StripeConnectButton/index.tsx:59
 #: src/components/common/StripeConnectButton/index.tsx:74
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:326
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:339
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:579
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:597
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:327
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:340
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:580
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:598
 msgid "Redirecting to Stripe..."
 msgstr "Presmerovanie na Stripe..."
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:126
+msgid "Redirecting you to Selcom's secure checkout..."
+msgstr ""
 
 #: src/components/routes/admin/Attribution/index.tsx:73
 msgid "Referral Accounts"
@@ -7099,11 +7117,11 @@ msgstr "Vrátené: {0}"
 msgid "Refunds"
 msgstr "Vrátenia"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:178
+#: src/components/routes/profile/ManageProfile/index.tsx:179
 msgid "Regional Settings"
 msgstr "Regionálne nastavenia"
 
-#: src/components/routes/auth/Register/index.tsx:137
+#: src/components/routes/auth/Register/index.tsx:138
 msgid "Register"
 msgstr "Registrovať"
 
@@ -7116,14 +7134,14 @@ msgstr "Registračné otázky"
 msgid "Remaining Uses"
 msgstr "Zostatok použití"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:568
+#: src/components/routes/product-widget/SelectProducts/index.tsx:582
 msgid "remove"
 msgstr "odstrániť"
 
 #: src/components/common/Editor/Controls/InsertImageControl/index.tsx:146
 #: src/components/common/WaitlistTable/index.tsx:78
 #: src/components/common/WaitlistTable/index.tsx:111
-#: src/components/routes/product-widget/SelectProducts/index.tsx:569
+#: src/components/routes/product-widget/SelectProducts/index.tsx:583
 msgid "Remove"
 msgstr "Odstrániť"
 
@@ -7142,7 +7160,7 @@ msgstr "Reporty"
 msgid "Request a new link"
 msgstr "Požiadať o nový odkaz"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:169
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:184
 msgid "Require Billing Address"
 msgstr "Vyžadovať fakturačnú adresu"
 
@@ -7150,7 +7168,7 @@ msgstr "Vyžadovať fakturačnú adresu"
 msgid "Required"
 msgstr "Povinné"
 
-#: src/components/routes/welcome/index.tsx:206
+#: src/components/routes/welcome/index.tsx:207
 msgid "Resend code"
 msgstr "Znovu odoslať kód"
 
@@ -7166,11 +7184,11 @@ msgstr "Znovu odoslať potvrdzovací e-mail"
 msgid "Resend email"
 msgstr "Znovu odoslať e-mail"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:162
+#: src/components/routes/profile/ManageProfile/index.tsx:163
 msgid "Resend email confirmation"
 msgstr "Znovu odoslať potvrdenie e-mailu"
 
-#: src/components/routes/welcome/index.tsx:205
+#: src/components/routes/welcome/index.tsx:206
 msgid "Resend in {resendCooldown}s"
 msgstr "Znovu odoslať za {resendCooldown} s"
 
@@ -7190,7 +7208,7 @@ msgstr "Znovu odoslať lístok"
 msgid "Resend ticket email"
 msgstr "Znovu odoslať e-mail s lístkom"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:162
+#: src/components/routes/profile/ManageProfile/index.tsx:163
 msgid "Resending..."
 msgstr "Opätovné odosielanie..."
 
@@ -7379,7 +7397,7 @@ msgstr "San Francisco"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:166
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:102
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:265
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:280
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:85
 #: src/components/routes/event/Settings/Sections/WaitlistSettings/index.tsx:76
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:116
@@ -7464,7 +7482,7 @@ msgstr "Vyhľadávať podľa názvu účtu alebo e-mailu..."
 msgid "Search by attendee name, email or order #..."
 msgstr "Vyhľadávať podľa mena účastníka, e-mailu alebo č. objednávky..."
 
-#: src/components/routes/events/Dashboard/index.tsx:150
+#: src/components/routes/events/Dashboard/index.tsx:151
 #: src/components/routes/organizer/Events/index.tsx:47
 msgid "Search by event name..."
 msgstr "Vyhľadávať podľa názvu udalosti..."
@@ -7537,6 +7555,10 @@ msgstr "Sekundárna farba textu"
 msgid "Secure Checkout"
 msgstr "Bezpečná pokladňa"
 
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:91
+msgid "Selcom"
+msgstr ""
+
 #: src/components/common/FilterModal/index.tsx:162
 #: src/components/common/FilterModal/index.tsx:181
 msgid "Select {0}"
@@ -7595,11 +7617,11 @@ msgstr "Vybrať menu"
 msgid "Select end date and time"
 msgstr "Vybrať dátum a čas ukončenia"
 
-#: src/components/routes/welcome/index.tsx:387
+#: src/components/routes/welcome/index.tsx:388
 msgid "Select end time"
 msgstr "Vybrať čas ukončenia"
 
-#: src/components/routes/welcome/index.tsx:341
+#: src/components/routes/welcome/index.tsx:342
 msgid "Select event category"
 msgstr "Vybrať kategóriu udalosti"
 
@@ -7632,7 +7654,7 @@ msgstr "Vybrať typ skenera"
 msgid "Select start date and time"
 msgstr "Vybrať dátum a čas začiatku"
 
-#: src/components/routes/welcome/index.tsx:366
+#: src/components/routes/welcome/index.tsx:367
 msgid "Select start time"
 msgstr "Vybrať čas začiatku"
 
@@ -7663,7 +7685,7 @@ msgid "Select time period"
 msgstr "Vybrať časové obdobie"
 
 #: src/components/forms/OrganizerForm/index.tsx:60
-#: src/components/routes/auth/AcceptInvitation/index.tsx:120
+#: src/components/routes/auth/AcceptInvitation/index.tsx:121
 msgid "Select timezone"
 msgstr "Vybrať časové pásmo"
 
@@ -7808,7 +7830,7 @@ msgstr "Nastavte predvolené nastavenia poplatkov platformy pre nové udalosti v
 msgid "Set default settings for new events created under this organizer."
 msgstr "Nastavte predvolené nastavenia pre nové udalosti vytvorené pod týmto organizátorom."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:222
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr "Nastavte počiatočné číslo pre číslovanie faktúr. Toto nie je možné zmeniť po vygenerovaní faktúr."
 
@@ -7820,7 +7842,7 @@ msgstr "Nastavte zoznamy odbavení pre rôzne vchody, relácie alebo dni."
 msgid "Set up your event"
 msgstr "Nastavte svoju udalosť"
 
-#: src/components/routes/welcome/index.tsx:42
+#: src/components/routes/welcome/index.tsx:43
 msgid "Set up your organization"
 msgstr "Nastavte svoju organizáciu"
 
@@ -7832,12 +7854,6 @@ msgstr "Zverejnite svoju udalosť"
 msgid "Setting updated"
 msgstr "Nastavenie aktualizované"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
 #: src/components/layouts/OrganizerLayout/index.tsx:88
 #: src/components/modals/DuplicateEventModal/index.tsx:26
 msgid "Settings"
@@ -7901,8 +7917,8 @@ msgstr "Zobraziť zaškrtávacie políčko marketingového súhlasu"
 msgid "Show marketing opt-in checkbox by default"
 msgstr "Predvolene zobraziť zaškrtávacie políčko marketingového súhlasu"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:424
-#: src/components/routes/product-widget/SelectProducts/index.tsx:523
+#: src/components/routes/product-widget/SelectProducts/index.tsx:438
+#: src/components/routes/product-widget/SelectProducts/index.tsx:537
 msgid "Show more"
 msgstr "Zobraziť viac"
 
@@ -7943,7 +7959,7 @@ msgstr "Novák"
 msgid "Single line text box"
 msgstr "Jednoriadkové textové pole"
 
-#: src/components/routes/welcome/index.tsx:498
+#: src/components/routes/welcome/index.tsx:499
 msgid "Skip this step"
 msgstr "Preskočiť tento krok"
 
@@ -7951,8 +7967,8 @@ msgstr "Preskočiť tento krok"
 msgid "Slovak"
 msgstr "Slovenčina"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:103
-#: src/components/routes/auth/Register/index.tsx:97
+#: src/components/routes/auth/AcceptInvitation/index.tsx:104
+#: src/components/routes/auth/Register/index.tsx:98
 msgid "Smith"
 msgstr "Kováč"
 
@@ -7987,9 +8003,9 @@ msgstr "Vypredané"
 msgid "Sold Out"
 msgstr "Vypredané"
 
-#: src/components/common/ErrorDisplay/index.tsx:15
-#: src/components/routes/auth/AcceptInvitation/index.tsx:48
-#: src/components/routes/product-widget/CollectInformation/index.tsx:387
+#: src/components/common/ErrorDisplay/index.tsx:16
+#: src/components/routes/auth/AcceptInvitation/index.tsx:49
+#: src/components/routes/product-widget/CollectInformation/index.tsx:411
 #: src/components/routes/product-widget/Payment/PaymentMethods/Stripe/index.tsx:64
 msgid "Something went wrong"
 msgstr "Niečo sa pokazilo"
@@ -8019,8 +8035,8 @@ msgstr "Niečo sa pokazilo. Skúste to neskôr."
 #: src/components/layouts/OrganizerLayout/index.tsx:106
 #: src/components/routes/auth/Login/index.tsx:72
 #: src/components/routes/my-tickets/index.tsx:145
-#: src/components/routes/profile/ManageProfile/index.tsx:90
-#: src/components/routes/profile/ManageProfile/index.tsx:104
+#: src/components/routes/profile/ManageProfile/index.tsx:91
+#: src/components/routes/profile/ManageProfile/index.tsx:105
 msgid "Something went wrong. Please try again."
 msgstr "Niečo sa pokazilo. Skúste to znovu."
 
@@ -8028,7 +8044,7 @@ msgstr "Niečo sa pokazilo. Skúste to znovu."
 msgid "Sorry for the inconvenience."
 msgstr "Ospravedlňujeme sa za nepríjemnosti."
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:294
+#: src/components/routes/product-widget/SelectProducts/index.tsx:308
 msgid "Sorry, this promo code is not recognized"
 msgstr "Ľutujeme, tento promo kód nie je rozpoznaný"
 
@@ -8054,7 +8070,7 @@ msgstr "Štandardný produkt s pevnou cenou"
 msgid "Start Date"
 msgstr "Dátum začiatku"
 
-#: src/components/routes/welcome/index.tsx:365
+#: src/components/routes/welcome/index.tsx:366
 msgid "Start date & time"
 msgstr "Dátum a čas začiatku"
 
@@ -8062,20 +8078,20 @@ msgstr "Dátum a čas začiatku"
 msgid "Start Date & Time"
 msgstr "Dátum a čas začiatku"
 
-#: src/components/routes/welcome/index.tsx:234
+#: src/components/routes/welcome/index.tsx:235
 msgid "Start date is required"
 msgstr "Dátum začiatku je povinný"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-msgid "Start time of the event"
-msgstr "Čas začiatku udalosti"
+#~ msgid "Start time of the event"
+#~ msgstr "Čas začiatku udalosti"
 
 #: src/components/common/CheckoutQuestion/index.tsx:165
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:139
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:97
-#: src/components/routes/product-widget/CollectInformation/index.tsx:540
-#: src/components/routes/product-widget/CollectInformation/index.tsx:541
+#: src/components/routes/product-widget/CollectInformation/index.tsx:568
+#: src/components/routes/product-widget/CollectInformation/index.tsx:569
 msgid "State or Region"
 msgstr "Štát alebo región"
 
@@ -8110,7 +8126,7 @@ msgstr "Štatistiky sú založené na dátume vytvorenia účtu"
 msgid "Status"
 msgstr "Stav"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:183
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:184
 msgid "Still handling refunds for your older transactions."
 msgstr "Stále spracovávame vrátenia pre vaše staršie transakcie."
 
@@ -8120,11 +8136,11 @@ msgstr "Zastaviť zosobnenie"
 
 #: src/components/common/OrdersTable/index.tsx:384
 #: src/components/routes/admin/Dashboard/index.tsx:424
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:85
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:86
 msgid "Stripe"
 msgstr "Stripe"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:162
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:163
 msgid "Stripe Connect"
 msgstr "Stripe Connect"
 
@@ -8285,7 +8301,7 @@ msgstr "Objednávka bola úspešne aktualizovaná"
 msgid "Successfully Updated Organizer"
 msgstr "Organizátor bol úspešne aktualizovaný"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:74
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:75
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr "Nastavenia platby a fakturácie boli úspešne aktualizované"
 
@@ -8346,12 +8362,10 @@ msgstr "Súhrn"
 msgid "Summer Music Festival {0}"
 msgstr "Letný hudobný festival {0}"
 
-#: src/components/routes/welcome/index.tsx:354
+#: src/components/routes/welcome/index.tsx:355
 msgid "Summer Music Festival 2025"
 msgstr "Letný hudobný festival 2025"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
 #: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:63
 msgid "Support Email"
 msgstr "E-mail podpory"
@@ -8373,7 +8387,7 @@ msgstr "Predvolené systémové"
 msgid "T-shirt"
 msgstr "Tričko"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:85
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:86
 msgid "Takes just a few minutes"
 msgstr "Trvá len niekoľko minút"
 
@@ -8398,11 +8412,11 @@ msgstr "Dane a poplatky"
 msgid "Tax collected grouped by tax type and event"
 msgstr "Vybraná daň zoskupená podľa typu dane a udalosti"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:243
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:258
 msgid "Tax Details"
 msgstr "Podrobnosti dane"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr "Daňové informácie na spodku všetkých faktúr (napr. číslo DPH, daňová registrácia)"
 
@@ -8442,7 +8456,7 @@ msgstr "Dane nakonfigurované"
 msgid "Taxes, Fees, Visibility, Sale Period, Product Highlight & Order Limits"
 msgstr "Dane, poplatky, viditeľnosť, obdobie predaja, zvýraznenie produktu a limity objednávok"
 
-#: src/components/layouts/AuthLayout/index.tsx:56
+#: src/components/layouts/AuthLayout/index.tsx:57
 msgid "Team Management"
 msgstr "Správa tímu"
 
@@ -8462,7 +8476,7 @@ msgstr "Povedzte ľuďom, čo môžu očakávať na vašej udalosti"
 msgid "Tell us about your event"
 msgstr "Povedzte nám o svojej udalosti"
 
-#: src/components/routes/welcome/index.tsx:45
+#: src/components/routes/welcome/index.tsx:46
 msgid "Tell us about your organization. This information will be displayed on your event pages."
 msgstr "Povedzte nám o svojej organizácii. Tieto informácie sa zobrazia na stránkach vašich udalostí."
 
@@ -8495,12 +8509,12 @@ msgstr "Text môže byť ťažko čitateľný"
 msgid "Thank you for attending!"
 msgstr "Ďakujeme za účasť!"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:91
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:92
 msgid "Thanks for your support as we continue to grow and improve Hi.Events!"
 msgstr "Ďakujeme za vašu podporu, keď naďalej rastieme a zlepšujeme Hi.Events!"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:186
-#: src/components/routes/product-widget/SelectProducts/index.tsx:234
+#: src/components/routes/product-widget/SelectProducts/index.tsx:200
+#: src/components/routes/product-widget/SelectProducts/index.tsx:248
 msgid "That promo code is invalid"
 msgstr "Tento promo kód je neplatný"
 
@@ -8512,7 +8526,7 @@ msgstr "Farba pozadia stránky. Pri použití obrázka obalu sa aplikuje ako pre
 msgid "The check-in list you are looking for does not exist."
 msgstr "Zoznam odbavení, ktorý hľadáte, neexistuje."
 
-#: src/components/routes/welcome/index.tsx:212
+#: src/components/routes/welcome/index.tsx:213
 msgid "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 msgstr "Kód vyprší za 10 minút. Skontrolujte priečinok so spamom, ak e-mail nevidíte."
 
@@ -8521,8 +8535,8 @@ msgid "The currency in which the fixed fee is defined. It will be converted to t
 msgstr "Mena, v ktorej je definovaný pevný poplatok. Bude prevedená na menu objednávky pri pokladni."
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-msgid "The currency of the order"
-msgstr "Mena objednávky"
+#~ msgid "The currency of the order"
+#~ msgstr "Mena objednávky"
 
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:75
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:118
@@ -8540,8 +8554,8 @@ msgstr "E-mailová adresa bola zmenená. Účastník dostane nový lístok na ak
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
-msgid "The event venue"
-msgstr "Miesto konania udalosti"
+#~ msgid "The event venue"
+#~ msgstr "Miesto konania udalosti"
 
 #: src/components/layouts/EventHomepage/EventNotAvailable/index.tsx:10
 #: src/components/layouts/EventHomepage/EventNotAvailable/index.tsx:12
@@ -8550,8 +8564,8 @@ msgstr "Udalosť, ktorú hľadáte, momentálne nie je dostupná. Mohla byť ods
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-msgid "The full event address"
-msgstr "Úplná adresa udalosti"
+#~ msgid "The full event address"
+#~ msgstr "Úplná adresa udalosti"
 
 #: src/components/modals/CancelOrderModal/index.tsx:77
 msgid "The full order amount will be refunded to the customer's original payment method."
@@ -8570,10 +8584,10 @@ msgid "The link you clicked is invalid."
 msgstr "Odkaz, na ktorý ste klikli, je neplatný."
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-msgid "The locale of the customer"
-msgstr "Miestne nastavenie zákazníka"
+#~ msgid "The locale of the customer"
+#~ msgstr "Miestne nastavenie zákazníka"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:508
+#: src/components/routes/product-widget/SelectProducts/index.tsx:522
 msgid "The maximum number of products for {0}is {1}"
 msgstr "Maximálny počet produktov pre {0} je {1}"
 
@@ -8582,7 +8596,7 @@ msgstr "Maximálny počet produktov pre {0} je {1}"
 msgid "The organizer you're looking for could not be found. The page may have been moved, deleted, or the URL might be incorrect."
 msgstr "Organizátor, ktorého hľadáte, sa nenašiel. Stránka mohla byť presunutá, odstránená alebo URL môže byť nesprávna."
 
-#: src/components/common/ErrorDisplay/index.tsx:18
+#: src/components/common/ErrorDisplay/index.tsx:19
 msgid "The page you are looking for does not exist"
 msgstr "Stránka, ktorú hľadáte, neexistuje"
 
@@ -8637,11 +8651,11 @@ msgstr "Divadlo"
 msgid "Theme & Colors"
 msgstr "Téma a farby"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:320
+#: src/components/routes/product-widget/SelectProducts/index.tsx:334
 msgid "There are no products available for this event"
 msgstr "Pre túto udalosť nie sú dostupné žiadne produkty"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:433
+#: src/components/routes/product-widget/SelectProducts/index.tsx:447
 msgid "There are no products available in this category"
 msgstr "V tejto kategórii nie sú dostupné žiadne produkty"
 
@@ -8725,7 +8739,7 @@ msgstr "Táto udalosť sa skončila"
 msgid "This event is not published yet"
 msgstr "Táto udalosť ešte nie je zverejnená"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:152
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr "Tieto informácie sa zobrazia na platobnej stránke, stránke súhrnu objednávky a v potvrdzovacom e-maile objednávky."
 
@@ -8782,7 +8796,7 @@ msgstr "Táto objednávka už bola vrátená."
 msgid "This order has been cancelled."
 msgstr "Táto objednávka bola zrušená."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:316
+#: src/components/routes/product-widget/CollectInformation/index.tsx:340
 msgid "This order has expired. Please start again."
 msgstr "Táto objednávka vypršala. Začnite znovu."
 
@@ -8798,11 +8812,11 @@ msgstr "Táto objednávka je dokončená."
 msgid "This order page is no longer available."
 msgstr "Táto stránka objednávky už nie je dostupná."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:329
+#: src/components/routes/product-widget/CollectInformation/index.tsx:353
 msgid "This order was abandoned. You can start a new order anytime."
 msgstr "Táto objednávka bola opustená. Novú objednávku môžete začať kedykoľvek."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:359
+#: src/components/routes/product-widget/CollectInformation/index.tsx:383
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr "Táto objednávka bola zrušená. Novú objednávku môžete začať kedykoľvek."
 
@@ -8863,9 +8877,6 @@ msgstr "Toto nebude viditeľné pre zákazníkov, ale pomáha vám identifikova�
 msgid "ticket"
 msgstr "lístok"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:276
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:482
 #: src/components/forms/ProductForm/index.tsx:139
@@ -8898,12 +8909,12 @@ msgid "Ticket for"
 msgstr "Lístok pre"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
-msgid "Ticket holder's email"
-msgstr "E-mail držiteľa lístka"
+#~ msgid "Ticket holder's email"
+#~ msgstr "E-mail držiteľa lístka"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-msgid "Ticket holder's name"
-msgstr "Meno držiteľa lístka"
+#~ msgid "Ticket holder's name"
+#~ msgstr "Meno držiteľa lístka"
 
 #: src/components/common/MessageList/index.tsx:30
 msgid "Ticket holders"
@@ -8923,8 +8934,8 @@ msgid "Ticket Logo"
 msgstr "Logo lístka"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-msgid "Ticket Name"
-msgstr "Názov lístka"
+#~ msgid "Ticket Name"
+#~ msgstr "Názov lístka"
 
 #: src/components/routes/product-widget/AttendeeProductAndInformation/index.tsx:22
 msgid "Ticket Not Found"
@@ -8943,10 +8954,10 @@ msgid "Ticket price"
 msgstr "Cena lístka"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-msgid "Ticket Price"
-msgstr "Cena lístka"
+#~ msgid "Ticket Price"
+#~ msgstr "Cena lístka"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:501
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:509
 msgid "Ticket resent successfully"
 msgstr "Lístok bol úspešne znovu odoslaný"
 
@@ -8956,8 +8967,8 @@ msgid "Ticket Type"
 msgstr "Typ lístka"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
-msgid "Ticket URL"
-msgstr "URL lístka"
+#~ msgid "Ticket URL"
+#~ msgstr "URL lístka"
 
 #: src/components/layouts/Event/index.tsx:110
 msgid "Ticketing & Sales"
@@ -9023,11 +9034,11 @@ msgstr "Počet použití"
 #: src/components/forms/OrganizerForm/index.tsx:59
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:82
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:140
-#: src/components/routes/auth/AcceptInvitation/index.tsx:119
+#: src/components/routes/auth/AcceptInvitation/index.tsx:120
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:124
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:125
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:327
-#: src/components/routes/profile/ManageProfile/index.tsx:187
+#: src/components/routes/profile/ManageProfile/index.tsx:188
 msgid "Timezone"
 msgstr "Časové pásmo"
 
@@ -9047,7 +9058,7 @@ msgstr "Na úpravu konfigurácií prejdite do sekcie Konfigurácie v menu správ
 msgid "To increase your limits, contact us at"
 msgstr "Na zvýšenie limitov nás kontaktujte na"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:662
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:663
 msgid "To receive credit card payments, you need to connect your Stripe account. Stripe is our payment processing partner that ensures secure transactions and timely payouts."
 msgstr "Na prijímanie platieb kreditnou kartou musíte pripojiť účet Stripe. Stripe je náš partner pre spracovanie platieb, ktorý zabezpečuje bezpečné transakcie a včasné výplaty."
 
@@ -9074,8 +9085,8 @@ msgid "Total Accounts"
 msgstr "Celkový počet účtov"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
-msgid "Total amount paid"
-msgstr "Celková zaplatená suma"
+#~ msgid "Total amount paid"
+#~ msgstr "Celková zaplatená suma"
 
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:35
 msgid "Total Attendees"
@@ -9145,7 +9156,7 @@ msgstr "Celkový počet zobrazení"
 msgid "Track account growth and performance by attribution source"
 msgstr "Sledovať rast účtu a výkonnosť podľa zdroja priradenia"
 
-#: src/components/layouts/AuthLayout/index.tsx:42
+#: src/components/layouts/AuthLayout/index.tsx:43
 msgid "Track sales, revenue, and attendance with detailed reports"
 msgstr "Sledovať predaje, príjmy a účasť pomocou podrobných správ"
 
@@ -9154,26 +9165,30 @@ msgstr "Sledovať predaje, príjmy a účasť pomocou podrobných správ"
 msgid "Tracking & Analytics"
 msgstr "Sledovanie a analytika"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:264
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:265
 msgid "Transaction Fee:"
 msgstr "Transakčný poplatok:"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
-msgid "True if offline payment"
-msgstr "Pravda ak ide o offline platbu"
+#~ msgid "True if offline payment"
+#~ msgstr "Pravda ak ide o offline platbu"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-msgid "True if payment pending"
-msgstr "Pravda ak platba čaká"
+#~ msgid "True if payment pending"
+#~ msgstr "Pravda ak platba čaká"
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:91
+msgid "Try again"
+msgstr ""
 
 #: src/components/routes/auth/Login/index.tsx:141
 #: src/components/routes/my-tickets/index.tsx:183
 msgid "Try another email"
 msgstr "Skúste iný e-mail"
 
-#: src/components/common/PoweredByFooter/index.tsx:55
+#: src/components/common/PoweredByFooter/index.tsx:63
 msgid "Try Hi.Events Free"
 msgstr "Vyskúšajte Hi.Events zadarmo"
 
@@ -9207,8 +9222,8 @@ msgid "Type \"delete\" to confirm"
 msgstr "Napíšte \"odstrániť\" na potvrdenie"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-msgid "Type of ticket"
-msgstr "Typ lístka"
+#~ msgid "Type of ticket"
+#~ msgstr "Typ lístka"
 
 #: src/components/routes/event/HomepageDesigner/index.tsx:248
 #: src/components/routes/organizer/OrganizerHomepageDesigner/index.tsx:280
@@ -9228,7 +9243,7 @@ msgstr "Nie je možné odhlásenie účastníka"
 msgid "Unable to create product. Please check the your details"
 msgstr "Nie je možné vytvoriť produkt. Skontrolujte svoje údaje"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:171
+#: src/components/routes/product-widget/SelectProducts/index.tsx:185
 msgid "Unable to create product. Please check your details"
 msgstr "Nie je možné vytvoriť produkt. Skontrolujte svoje údaje"
 
@@ -9261,8 +9276,8 @@ msgid "Unique Customers"
 msgstr "Jedinečných zákazníkov"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-msgid "Unique order reference"
-msgstr "Jedinečná referencia objednávky"
+#~ msgid "Unique order reference"
+#~ msgstr "Jedinečná referencia objednávky"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:153
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:111
@@ -9292,7 +9307,7 @@ msgstr "Neznámy účastník"
 msgid "Unlimited"
 msgstr "Neobmedzené"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:471
+#: src/components/routes/product-widget/SelectProducts/index.tsx:485
 msgid "Unlimited available"
 msgstr "Neobmedzene dostupné"
 
@@ -9336,11 +9351,11 @@ msgstr "Aktualizovať partnera"
 msgid "Update event name, description and dates"
 msgstr "Aktualizovať názov udalosti, popis a dátumy"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:214
+#: src/components/routes/profile/ManageProfile/index.tsx:215
 msgid "Update profile"
 msgstr "Aktualizovať profil"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:170
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:171
 msgid "Upgrade Available"
 msgstr "Dostupný upgrade"
 
@@ -9453,7 +9468,7 @@ msgstr "Používatelia môžu zmeniť e-mail v <0>Nastaveniach profilu</0>"
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:83
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:125
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:126
-#: src/components/routes/profile/ManageProfile/index.tsx:188
+#: src/components/routes/profile/ManageProfile/index.tsx:189
 msgid "UTC"
 msgstr "UTC"
 
@@ -9572,7 +9587,7 @@ msgstr "Služba overenia DPH je dočasne nedostupná"
 msgid "Venue Name"
 msgstr "Názov miesta konania"
 
-#: src/components/routes/welcome/index.tsx:160
+#: src/components/routes/welcome/index.tsx:161
 msgid "Verification code"
 msgstr "Overovací kód"
 
@@ -9581,7 +9596,7 @@ msgstr "Overovací kód"
 msgid "Verified"
 msgstr "Overené"
 
-#: src/components/routes/welcome/index.tsx:188
+#: src/components/routes/welcome/index.tsx:189
 msgid "Verify Email"
 msgstr "Overiť e-mail"
 
@@ -9589,7 +9604,7 @@ msgstr "Overiť e-mail"
 msgid "Verify your email"
 msgstr "Overte svoj e-mail"
 
-#: src/components/routes/welcome/index.tsx:188
+#: src/components/routes/welcome/index.tsx:189
 msgid "Verifying..."
 msgstr "Overovanie..."
 
@@ -9662,7 +9677,7 @@ msgid "View Order"
 msgstr "Zobraziť objednávku"
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:96
-#: src/components/routes/product-widget/CollectInformation/index.tsx:351
+#: src/components/routes/product-widget/CollectInformation/index.tsx:375
 msgid "View Order Details"
 msgstr "Zobraziť podrobnosti objednávky"
 
@@ -9697,6 +9712,10 @@ msgstr "VIP zoznam odbavení"
 msgid "VIP Ticket"
 msgstr "VIP lístok"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:111
+msgid "Visa & Mastercard"
+msgstr ""
+
 #: src/components/forms/ProductForm/index.tsx:464
 msgid "Visibility"
 msgstr "Viditeľnosť"
@@ -9716,7 +9735,7 @@ msgstr "VK"
 msgid "Waiting"
 msgstr "Čakanie"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:338
+#: src/components/routes/product-widget/CollectInformation/index.tsx:362
 msgid "Waiting for payment"
 msgstr "Čaká na platbu"
 
@@ -9731,7 +9750,7 @@ msgstr "Čakací zoznam"
 msgid "Waitlist Enabled"
 msgstr "Zoznam čakateľov povolený"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:373
+#: src/components/routes/product-widget/CollectInformation/index.tsx:397
 msgid "Waitlist offer expired"
 msgstr "Ponuka zo zoznamu čakateľov vypršala"
 
@@ -9739,9 +9758,14 @@ msgstr "Ponuka zo zoznamu čakateľov vypršala"
 msgid "Warning: This is the system default configuration. Changes will affect all accounts that don't have a specific configuration assigned."
 msgstr "Upozornenie: Toto je predvolená konfigurácia systému. Zmeny ovplyvnia všetky účty, ktoré nemajú priradenú konkrétnu konfiguráciu."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:89
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:95
 msgid "We could not process your payment. Please try again or contact support."
 msgstr "Nepodarilo sa spracovať vašu platbu. Skúste to znovu alebo kontaktujte podporu."
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:68
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:81
+msgid "We could not start your Selcom payment. Please try again."
+msgstr ""
 
 #: src/components/common/ProductsTable/SortableCategory/index.tsx:53
 msgid "We couldn't delete the category. Please try again."
@@ -9755,7 +9779,7 @@ msgstr "Nenašli sa žiadne objednávky spojené s touto e-mailovou adresou."
 msgid "We couldn't find any tickets matching {0}"
 msgstr "Nenašli sa žiadne lístky zodpovedajúce {0}"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:543
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:551
 msgid "We couldn't find the order you're looking for. The link may have expired or the order details may have changed."
 msgstr "Nenašla sa objednávka, ktorú hľadáte. Odkaz mohol vypršať alebo sa podrobnosti objednávky mohli zmeniť."
 
@@ -9763,7 +9787,7 @@ msgstr "Nenašla sa objednávka, ktorú hľadáte. Odkaz mohol vypršať alebo s
 msgid "We couldn't find the ticket you're looking for. The link may have expired or the ticket details may have changed."
 msgstr "Nenašiel sa lístok, ktorý hľadáte. Odkaz mohol vypršať alebo sa podrobnosti lístka mohli zmeniť."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:376
+#: src/components/routes/product-widget/CollectInformation/index.tsx:400
 msgid "We couldn't find this order. It may have been removed."
 msgstr "Nenašla sa táto objednávka. Mohla byť odstránená."
 
@@ -9775,7 +9799,7 @@ msgstr "Nepodarilo sa načítať dáta. Skúste to znovu."
 msgid "We couldn't reorder the categories. Please try again."
 msgstr "Nepodarilo sa preusporiadať kategórie. Skúste to znovu."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:388
+#: src/components/routes/product-widget/CollectInformation/index.tsx:412
 msgid "We hit a snag loading this page. Please try again."
 msgstr "Nastala chyba pri načítaní tejto stránky. Skúste to znovu."
 
@@ -9796,7 +9820,11 @@ msgstr "Odporúčame rozmery 400px x 400px a maximálnu veľkosť súboru 5 MB"
 msgid "We use cookies to help us understand how the site is used and to improve your experience."
 msgstr "Používame cookies na pochopenie používania stránky a zlepšenie vášho zážitku."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:100
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:88
+msgid "We were unable to confirm your payment."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:106
 msgid "We were unable to confirm your payment. Please try again or contact support."
 msgstr "Nepodarilo sa potvrdiť vašu platbu. Skúste to znovu alebo kontaktujte podporu."
 
@@ -9808,7 +9836,7 @@ msgstr "Nepodarilo sa overiť číslo DPH po viacerých pokusoch. Budeme pokrač
 msgid "We'll notify you by email if a spot becomes available for {productDisplayName}."
 msgstr "Upozorníme vás e-mailom, ak sa uvoľní miesto pre {productDisplayName}."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:428
+#: src/components/routes/product-widget/CollectInformation/index.tsx:452
 msgid "We'll send your tickets to this email"
 msgstr "Pošleme vaše lístky na tento e-mail"
 
@@ -9816,11 +9844,15 @@ msgstr "Pošleme vaše lístky na tento e-mail"
 msgid "We'll validate your VAT number in the background. If there are any issues, we'll let you know."
 msgstr "Overíme číslo DPH na pozadí. Ak nastanú problémy, dáme vám vedieť."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:91
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:80
+msgid "We're confirming your payment with Selcom. This should only take a few moments..."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:97
 msgid "We're processing your order. Please wait..."
 msgstr "Spracovávame vašu objednávku. Čakajte prosím..."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:74
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:75
 msgid "We've officially moved our headquarters to Ireland 🇮🇪. As part of this transition, we're now using Stripe Ireland instead of Stripe Canada. To keep your payouts running smoothly, you'll need to reconnect your Stripe account."
 msgstr "Oficiálne sme presunuli sídlo do Írska 🇮🇪. V rámci tohto prechodu teraz používame Stripe Írsko namiesto Stripe Kanada. Aby vaše výplaty fungovali plynulo, budete musieť znovu pripojiť účet Stripe."
 
@@ -9828,7 +9860,7 @@ msgstr "Oficiálne sme presunuli sídlo do Írska 🇮🇪. V rámci tohto prech
 msgid "We've relocated our headquarters to Ireland. As a result, we need you to reconnect your Stripe account. This quick process takes just a few minutes. Your sales and existing data remain completely unaffected."
 msgstr "Presunuli sme sídlo do Írska. V dôsledku toho potrebujeme, aby ste znovu pripojili účet Stripe. Tento rýchly proces trvá len niekoľko minút. Vaše predaje a existujúce dáta zostávajú úplne nedotknuté."
 
-#: src/components/routes/welcome/index.tsx:146
+#: src/components/routes/welcome/index.tsx:147
 msgid "We've sent a 5-digit verification code to:"
 msgstr "Poslali sme 5-ciferný overovací kód na:"
 
@@ -9884,7 +9916,7 @@ msgstr "Týždeň"
 msgid "Weibo"
 msgstr "Weibo"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:77
+#: src/components/routes/auth/AcceptInvitation/index.tsx:78
 msgid "Welcome aboard! Please login to continue."
 msgstr "Vitajte na palube! Prihláste sa pre pokračovanie."
 
@@ -9896,11 +9928,11 @@ msgstr "Vitajte späť"
 msgid "Welcome back{0} 👋"
 msgstr "Vitajte späť{0} 👋"
 
-#: src/components/routes/welcome/index.tsx:474
+#: src/components/routes/welcome/index.tsx:475
 msgid "Welcome to {0}, {1} 👋"
 msgstr "Vitajte v {0}, {1} 👋"
 
-#: src/components/routes/events/Dashboard/index.tsx:87
+#: src/components/routes/events/Dashboard/index.tsx:88
 msgid "Welcome to {0}, here's a listing of all your events"
 msgstr "Vitajte v {0}, tu je zoznam všetkých vašich udalostí"
 
@@ -9928,7 +9960,7 @@ msgstr "Na ktoré produkty sa má táto kapacita vzťahovať?"
 msgid "What time will you be arriving?"
 msgstr "O koľkej prídete?"
 
-#: src/components/routes/welcome/index.tsx:312
+#: src/components/routes/welcome/index.tsx:313
 msgid "What type of event?"
 msgstr "Aký typ udalosti?"
 
@@ -10028,7 +10060,7 @@ msgstr "Keď zákazníci zakúpia lístky, ich objednávky sa zobrazia tu."
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr "Ak je povolené, kupujúci môžu naraz skopírovať svoje meno a e-mail všetkým účastníkom. Vypnutím odstránite možnosť \"Všetci účastníci\"; kupujúci môžu stále skopírovať údaje prvému účastníkovi, ostatných je potrebné zadať jednotlivo."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:197
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr "Ak je povolené, faktúry budú generované pre objednávky lístkov. Faktúry budú odoslané spolu s potvrdením objednávky. Účastníci si môžu stiahnuť faktúry aj zo stránky potvrdenia objednávky."
 
@@ -10044,7 +10076,7 @@ msgstr "Ak je povolené, nové udalosti zobrazia zaškrtávacie políčko market
 msgid "When enabled, no application fees will be charged on Stripe Connect transactions. Use this for countries where application fees are not supported."
 msgstr "Ak je povolené, na transakcie Stripe Connect nebudú účtované žiadne poplatky aplikácie. Použite pre krajiny, kde poplatky aplikácie nie sú podporované."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:141
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:147
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr "Ak sú povolené offline platby, používatelia budú môcť dokončiť objednávky a dostať lístky. Ich lístky budú jasne uvádzať, že objednávka nie je zaplatená, a nástroj odbavenia upozorní personál odbavenia, ak objednávka vyžaduje platbu."
 
@@ -10089,7 +10121,7 @@ msgstr "Pracuje"
 #: src/components/modals/JoinWaitlistModal/index.tsx:188
 #: src/components/modals/ManageAttendeeModal/index.tsx:231
 #: src/components/modals/ManageOrderModal/index.tsx:175
-#: src/components/routes/auth/Register/index.tsx:137
+#: src/components/routes/auth/Register/index.tsx:138
 msgid "Working..."
 msgstr "Pracuje..."
 
@@ -10193,7 +10225,7 @@ msgstr "Nemôžete vrátiť manuálne vytvorenú objednávku."
 msgid "You have access to multiple accounts. Please choose one to continue."
 msgstr "Máte prístup k viacerým účtom. Vyberte jeden pre pokračovanie."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:58
+#: src/components/routes/auth/AcceptInvitation/index.tsx:59
 msgid "You have already accepted this invitation. Please login to continue."
 msgstr "Túto pozvánku ste už prijali. Prihláste sa pre pokračovanie."
 
@@ -10225,7 +10257,7 @@ msgstr "Pred uložením musíte potvrdiť svoje povinnosti"
 msgid "You must agree to receive messages"
 msgstr "Musíte súhlasiť s prijímaním správ"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:34
+#: src/components/routes/auth/AcceptInvitation/index.tsx:35
 msgid "You must agree to the terms and conditions"
 msgstr "Musíte súhlasiť s podmienkami a ustanoveniami"
 
@@ -10249,7 +10281,7 @@ msgstr "Pred úpravou e-mailových šablón musíte overiť e-mail účtu."
 msgid "You need to verify your account email before you can send messages."
 msgstr "Pred odosielaním správ musíte overiť e-mail účtu."
 
-#: src/components/layouts/AuthLayout/index.tsx:62
+#: src/components/layouts/AuthLayout/index.tsx:63
 msgid "You own 100% of your attendee data, always"
 msgstr "Vždy vlastníte 100 % dát o účastníkoch"
 
@@ -10257,9 +10289,13 @@ msgstr "Vždy vlastníte 100 % dát o účastníkoch"
 msgid "You receive"
 msgstr "Dostanete"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:143
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
 msgstr "Objednávku budete musieť označiť ako zaplatenú manuálne. Môžete to urobiť na stránke správy objednávky."
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:96
+msgid "You'll be taken to Selcom's secure checkout to complete your payment with mobile money or a debit/credit card. Once payment is confirmed you'll be brought back to your order."
+msgstr ""
 
 #: src/components/modals/CreateCheckInListModal/index.tsx:56
 msgid "You'll need a ticket before you can create a check-in list."
@@ -10273,7 +10309,7 @@ msgstr "Pred vytvorením priradenia kapacity potrebujete produkt."
 msgid "You'll need at least one product to get started. Free, paid or let the user decide what to pay."
 msgstr "Na začiatok potrebujete aspoň jeden produkt. Bezplatný, platený alebo nechajte používateľa rozhodnúť."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:182
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:183
 msgid "You're all set! Your payments are being processed smoothly."
 msgstr "Všetko je pripravené! Vaše platby sa spracovávajú plynulo."
 
@@ -10285,7 +10321,7 @@ msgstr "Idete na {0}!"
 msgid "You're on the waitlist!"
 msgstr "Ste v zozname čakateľov!"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:411
+#: src/components/routes/product-widget/CollectInformation/index.tsx:435
 msgid "You've been offered a spot!"
 msgstr "Bolo vám ponúknuté miesto!"
 
@@ -10321,7 +10357,7 @@ msgstr "Váš zoznam odbavení bol úspešne vytvorený. Zdieľajte odkaz nižš
 msgid "Your current order will be lost."
 msgstr "Vaša aktuálna objednávka bude stratená."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:425
+#: src/components/routes/product-widget/CollectInformation/index.tsx:449
 msgid "Your Details"
 msgstr "Vaše údaje"
 
@@ -10329,7 +10365,7 @@ msgstr "Vaše údaje"
 msgid "Your Email"
 msgstr "Váš e-mail"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:128
+#: src/components/routes/profile/ManageProfile/index.tsx:129
 msgid "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 msgstr "Vaša žiadosť o zmenu e-mailu na <0>{0}</0> čaká. Skontrolujte e-mail na potvrdenie"
 
@@ -10341,7 +10377,7 @@ msgstr "Vaša udalosť je živá!"
 msgid "Your event must be live before you can sell tickets to attendees."
 msgstr "Vaša udalosť musí byť živá pred predajom lístkov účastníkom."
 
-#: src/components/layouts/AuthLayout/index.tsx:47
+#: src/components/layouts/AuthLayout/index.tsx:48
 msgid "Your logo, colors, and style on every page"
 msgstr "Vaše logo, farby a štýl na každej stránke"
 
@@ -10369,7 +10405,7 @@ msgstr "Nové heslo musí mať aspoň 8 znakov."
 msgid "Your Order"
 msgstr "Vaša objednávka"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:578
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:586
 msgid "Your order details have been updated. A confirmation email has been sent to the new email address."
 msgstr "Podrobnosti objednávky boli aktualizované. Na novú e-mailovú adresu bol odoslaný potvrdzovací e-mail."
 
@@ -10398,7 +10434,7 @@ msgid "Your organizer address"
 msgstr "Adresa vášho organizátora"
 
 #: src/components/routes/auth/Login/index.tsx:99
-#: src/components/routes/auth/Register/index.tsx:113
+#: src/components/routes/auth/Register/index.tsx:114
 msgid "Your password"
 msgstr "Vaše heslo"
 
@@ -10409,6 +10445,10 @@ msgstr "Vaša platba sa spracováva."
 #: src/components/common/InlineOrderSummary/index.tsx:217
 msgid "Your payment is protected with bank-level encryption"
 msgstr "Vaša platba je chránená šifrovaním na bankovej úrovni"
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:69
+msgid "Your payment was cancelled or could not be completed. Please try again."
+msgstr ""
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:66
 msgid "Your payment was not successful, please try again."
@@ -10426,12 +10466,12 @@ msgstr "Váš plán"
 msgid "Your refund is processing."
 msgstr "Vaše vrátenie sa spracováva."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:179
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:180
 msgid "Your Stripe account is connected and processing payments."
 msgstr "Váš účet Stripe je pripojený a spracováva platby."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:396
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:633
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:397
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:634
 msgid "Your Stripe account is connected and ready to process payments."
 msgstr "Váš účet Stripe je pripojený a pripravený na spracovanie platieb."
 
@@ -10439,7 +10479,7 @@ msgstr "Váš účet Stripe je pripojený a pripravený na spracovanie platieb."
 msgid "Your ticket for"
 msgstr "Váš lístok pre"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:349
+#: src/components/routes/product-widget/CollectInformation/index.tsx:373
 msgid "Your tickets have been confirmed."
 msgstr "Vaše lístky boli potvrdené."
 
@@ -10451,7 +10491,7 @@ msgstr "Vaše číslo DPH je zaradené do frontu na overenie"
 msgid "Your VAT number will be validated when you save"
 msgstr "Vaše číslo DPH bude overené pri uložení"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:375
+#: src/components/routes/product-widget/CollectInformation/index.tsx:399
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr "Vaša ponuka zo zoznamu čakateľov vypršala a nepodarilo sa dokončiť objednávku. Pridajte sa znovu do zoznamu čakateľov, aby ste boli upozornení, keď sa uvoľnia ďalšie miesta."
 
@@ -10459,7 +10499,7 @@ msgstr "Vaša ponuka zo zoznamu čakateľov vypršala a nepodarilo sa dokončiť
 msgid "YouTube"
 msgstr "YouTube"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:549
+#: src/components/routes/product-widget/CollectInformation/index.tsx:577
 msgid "ZIP / Postal Code"
 msgstr "PSČ"
 
@@ -10469,6 +10509,6 @@ msgstr "PSČ"
 msgid "Zip or Postal Code"
 msgstr "PSČ"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:550
+#: src/components/routes/product-widget/CollectInformation/index.tsx:578
 msgid "ZIP or Postal Code"
 msgstr "PSČ"

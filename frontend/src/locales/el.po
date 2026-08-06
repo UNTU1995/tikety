@@ -56,7 +56,7 @@ msgstr "{0} <0>έκανε check-out</0> επιτυχώς"
 msgid "{0} Active Webhooks"
 msgstr "{0} Ενεργά Webhooks"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:476
+#: src/components/routes/product-widget/SelectProducts/index.tsx:490
 msgid "{0} available"
 msgstr "{0} διαθέσιμα"
 
@@ -68,16 +68,16 @@ msgstr "{0} δημιουργήθηκε επιτυχώς"
 msgid "{0} left"
 msgstr "{0} απομένουν"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:81
-#: src/components/layouts/AuthLayout/index.tsx:137
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:82
+#: src/components/layouts/AuthLayout/index.tsx:138
 msgid "{0} logo"
 msgstr "Λογότυπο {0}"
 
-#: src/components/routes/events/Dashboard/index.tsx:141
+#: src/components/routes/events/Dashboard/index.tsx:142
 msgid "{0} organizers"
 msgstr "{0} διοργανωτές"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:597
+#: src/components/routes/product-widget/CollectInformation/index.tsx:625
 msgid "{0} tickets"
 msgstr "{0} εισιτήρια"
 
@@ -110,7 +110,7 @@ msgstr "{hours} ώρες, {minutes} λεπτά και {seconds} δευτερόλ
 msgid "{minutes} minutes and {seconds} seconds"
 msgstr "{minutes} λεπτά και {seconds} δευτερόλεπτα"
 
-#: src/components/routes/welcome/index.tsx:270
+#: src/components/routes/welcome/index.tsx:271
 msgid "{organizerName}'s first event"
 msgstr "Πρώτη εκδήλωση του {organizerName}"
 
@@ -200,7 +200,7 @@ msgstr "1 ημέρα πριν την εκδήλωση"
 msgid "1 hour before event"
 msgstr "1 ώρα πριν την εκδήλωση"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:596
+#: src/components/routes/product-widget/CollectInformation/index.tsx:624
 msgid "1 ticket"
 msgstr "1 εισιτήριο"
 
@@ -263,7 +263,7 @@ msgstr "Ένα μήνυμα που εμφανίζεται όταν δεν υπά
 msgid "A multi line text input"
 msgstr "Πεδίο κειμένου πολλαπλών γραμμών"
 
-#: src/components/routes/welcome/index.tsx:117
+#: src/components/routes/welcome/index.tsx:118
 msgid "A new verification code has been sent to your email"
 msgstr "Νέος κωδικός επαλήθευσης στάλθηκε στο email σας"
 
@@ -312,9 +312,9 @@ msgstr "Εγκαταλειμμένο"
 msgid "About"
 msgstr "Σχετικά"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:434
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:463
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:681
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:435
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:464
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:682
 msgid "About Stripe Connect"
 msgstr "Σχετικά με το Stripe Connect"
 
@@ -335,24 +335,28 @@ msgstr "Χρώμα Τόνου"
 msgid "Accept"
 msgstr "Αποδοχή"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:91
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:97
 msgid "Accept bank transfers, checks, or other offline payment methods"
 msgstr "Αποδοχή τραπεζικών μεταφορών, επιταγών ή άλλων εκτός σύνδεσης μεθόδων πληρωμής"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:86
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:87
 msgid "Accept credit card payments with Stripe"
 msgstr "Αποδοχή πληρωμών με πιστωτική κάρτα μέσω Stripe"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:87
+#: src/components/routes/auth/AcceptInvitation/index.tsx:88
 msgid "Accept invitation"
 msgstr "Αποδοχή πρόσκλησης"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:166
+#: src/components/routes/auth/AcceptInvitation/index.tsx:167
 msgid "Accept Invitation"
 msgstr "Αποδοχή Πρόσκλησης"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:358
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:609
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:92
+msgid "Accept mobile money (M-Pesa, Mixx by Yas, Airtel Money, HaloPesa) and card payments with Selcom"
+msgstr ""
+
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:359
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:610
 msgid "Access Denied"
 msgstr "Πρόσβαση Απαγορευμένη"
 
@@ -366,7 +370,7 @@ msgstr "Πρόσβαση Απαγορευμένη"
 msgid "Account"
 msgstr "Λογαριασμός"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:343
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:344
 msgid "Account already connected!"
 msgstr "Ο λογαριασμός είναι ήδη συνδεδεμένος!"
 
@@ -402,7 +406,7 @@ msgstr "Ο λογαριασμός ενημερώθηκε επιτυχώς"
 msgid "Accounts"
 msgstr "Λογαριασμοί"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:71
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:72
 msgid "Action Required: Reconnect Your Stripe Account"
 msgstr "Απαιτείται Ενέργεια: Επανασύνδεση Λογαριασμού Stripe"
 
@@ -478,7 +482,7 @@ msgstr "Προσθήκη περιγραφής"
 msgid "Add event details and manage event settings."
 msgstr "Προσθέστε λεπτομέρειες εκδήλωσης και διαχειριστείτε τις ρυθμίσεις."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:153
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:159
 msgid "Add instructions for offline payments (e.g., bank transfer details, where to send checks, payment deadlines)"
 msgstr "Προσθήκη οδηγιών για πληρωμές εκτός σύνδεσης (π.χ. στοιχεία τραπεζικής μεταφοράς, πού να στείλετε επιταγές, προθεσμίες πληρωμής)"
 
@@ -565,8 +569,8 @@ msgstr "Διεύθυνση γραμμή 1"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:122
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:80
-#: src/components/routes/product-widget/CollectInformation/index.tsx:520
-#: src/components/routes/product-widget/CollectInformation/index.tsx:521
+#: src/components/routes/product-widget/CollectInformation/index.tsx:548
+#: src/components/routes/product-widget/CollectInformation/index.tsx:549
 msgid "Address Line 1"
 msgstr "Διεύθυνση Γραμμή 1"
 
@@ -576,8 +580,8 @@ msgstr "Διεύθυνση γραμμή 2"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:127
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:85
-#: src/components/routes/product-widget/CollectInformation/index.tsx:525
-#: src/components/routes/product-widget/CollectInformation/index.tsx:526
+#: src/components/routes/product-widget/CollectInformation/index.tsx:553
+#: src/components/routes/product-widget/CollectInformation/index.tsx:554
 msgid "Address Line 2"
 msgstr "Διεύθυνση Γραμμή 2"
 
@@ -646,12 +650,16 @@ msgstr "Οι συνεργάτες εξήχθησαν"
 msgid "Affiliates help you track sales generated by partners and influencers. Create affiliate codes and share them to monitor performance."
 msgstr "Οι συνεργάτες σας βοηθούν να παρακολουθείτε τις πωλήσεις από εταίρους και influencers. Δημιουργήστε κωδικούς και μοιραστείτε τους για παρακολούθηση της απόδοσης."
 
-#: src/components/routes/events/Dashboard/index.tsx:77
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:47
+msgid "Airtel Money"
+msgstr ""
+
+#: src/components/routes/events/Dashboard/index.tsx:78
 msgid "All Archived Events"
 msgstr "Όλες οι Αρχειοθετημένες Εκδηλώσεις"
 
 #: src/components/common/MessageList/index.tsx:29
-#: src/components/routes/product-widget/CollectInformation/index.tsx:502
+#: src/components/routes/product-widget/CollectInformation/index.tsx:530
 msgid "All attendees"
 msgstr "Όλοι οι συμμετέχοντες"
 
@@ -663,11 +671,11 @@ msgstr "Όλοι οι συμμετέχοντες αυτής της εκδήλω�
 msgid "All Currencies"
 msgstr "Όλα τα Νομίσματα"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:185
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:186
 msgid "All done! You're now using our upgraded payment system."
 msgstr "Όλα έτοιμα! Χρησιμοποιείτε πλέον το αναβαθμισμένο σύστημα πληρωμών μας."
 
-#: src/components/routes/events/Dashboard/index.tsx:75
+#: src/components/routes/events/Dashboard/index.tsx:76
 msgid "All Ended Events"
 msgstr "Όλες οι Τελειωμένες Εκδηλώσεις"
 
@@ -691,11 +699,11 @@ msgstr "Όλα τα Προϊόντα"
 msgid "All Statuses"
 msgstr "Όλες οι Καταστάσεις"
 
-#: src/components/routes/events/Dashboard/index.tsx:73
+#: src/components/routes/events/Dashboard/index.tsx:74
 msgid "All Upcoming Events"
 msgstr "Όλες οι Επερχόμενες Εκδηλώσεις"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:157
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:172
 msgid "Allow attendees associated with unpaid orders to check in"
 msgstr "Να επιτρέπεται το check-in σε συμμετέχοντες με μη πληρωμένες παραγγελίες"
 
@@ -721,16 +729,16 @@ msgstr "Να επιτρέπεται η ευρετηρίαση από μηχαν�
 msgid "Allow search engines to index this event"
 msgstr "Να επιτρέπεται στις μηχανές αναζήτησης να ευρετηριάζουν αυτή την εκδήλωση"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:205
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:417
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:206
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:418
 msgid "Almost there! Finish connecting your Stripe account to start accepting payments."
 msgstr "Σχεδόν έτοιμο! Ολοκληρώστε τη σύνδεση του λογαριασμού Stripe για να ξεκινήσετε να δέχεστε πληρωμές."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:90
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:96
 msgid "Almost there! We're just waiting for your payment to be processed. This should only take a few seconds."
 msgstr "Σχεδόν έτοιμο! Αναμένουμε την επεξεργασία της πληρωμής σας. Αυτό θα διαρκέσει μόνο λίγα δευτερόλεπτα."
 
-#: src/components/routes/auth/Register/index.tsx:75
+#: src/components/routes/auth/Register/index.tsx:76
 msgid "Already have an account? <0>{0}</0>"
 msgstr "Έχετε ήδη λογαριασμό; <0>{0}</0>"
 
@@ -777,7 +785,7 @@ msgstr "Ένα email για συσχέτιση με αυτόν τον συνερ
 msgid "An error occurred while checking export status."
 msgstr "Παρουσιάστηκε σφάλμα κατά τον έλεγχο της κατάστασης εξαγωγής."
 
-#: src/components/common/ErrorDisplay/index.tsx:19
+#: src/components/common/ErrorDisplay/index.tsx:20
 msgid "An error occurred while loading the page"
 msgstr "Παρουσιάστηκε σφάλμα κατά τη φόρτωση της σελίδας"
 
@@ -813,7 +821,7 @@ msgstr "Εμφάνιση"
 msgid "Application Fees Configuration"
 msgstr "Ρύθμιση Χρεώσεων Εφαρμογής"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:564
+#: src/components/routes/product-widget/SelectProducts/index.tsx:578
 msgid "applied"
 msgstr "εφαρμόστηκε"
 
@@ -829,7 +837,7 @@ msgstr "Ισχύει για 1 προϊόν"
 msgid "Apply"
 msgstr "Εφαρμογή"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:592
+#: src/components/routes/product-widget/SelectProducts/index.tsx:606
 msgid "Apply Promo Code"
 msgstr "Εφαρμογή Κωδικού Προσφοράς"
 
@@ -968,11 +976,11 @@ msgstr "Είστε σίγουροι ότι θέλετε να δημοσιεύσ�
 msgid "Are you sure you want to remove this entry from the waitlist?"
 msgstr "Είστε σίγουροι ότι θέλετε να αφαιρέσετε αυτή την εγγραφή από τη λίστα αναμονής;"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:515
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:523
 msgid "Are you sure you want to resend the order confirmation to {0}?"
 msgstr "Είστε σίγουροι ότι θέλετε να αποστείλετε ξανά την επιβεβαίωση παραγγελίας στο {0};"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:490
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:498
 msgid "Are you sure you want to resend the ticket to {0}?"
 msgstr "Είστε σίγουροι ότι θέλετε να αποστείλετε ξανά το εισιτήριο στο {0};"
 
@@ -1055,10 +1063,8 @@ msgid "Attendance and check-in rates across all events"
 msgstr "Αριθμός παρουσιών και ρυθμοί check-in σε όλες τις εκδηλώσεις"
 
 #: src/components/common/AttendeeTicket/index.tsx:114
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
 #: src/components/common/QuestionsTable/index.tsx:461
-#: src/components/routes/product-widget/CollectInformation/index.tsx:628
+#: src/components/routes/product-widget/CollectInformation/index.tsx:656
 msgid "Attendee"
 msgstr "Συμμετέχων"
 
@@ -1084,8 +1090,8 @@ msgid "Attendee details copied from order"
 msgstr "Τα στοιχεία συμμετέχοντα αντιγράφηκαν από την παραγγελία"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
-msgid "Attendee Email"
-msgstr "Email Συμμετέχοντα"
+#~ msgid "Attendee Email"
+#~ msgstr "Email Συμμετέχοντα"
 
 #: src/components/common/QuestionsTable/index.tsx:416
 msgid "Attendee Information"
@@ -1096,8 +1102,8 @@ msgid "Attendee information collection"
 msgstr "Συλλογή πληροφοριών συμμετέχοντα"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-msgid "Attendee Name"
-msgstr "Όνομα Συμμετέχοντα"
+#~ msgid "Attendee Name"
+#~ msgstr "Όνομα Συμμετέχοντα"
 
 #: src/components/layouts/CheckIn/index.tsx:228
 msgid "Attendee not found"
@@ -1121,7 +1127,7 @@ msgstr "Εισιτήριο Συμμετέχοντα"
 msgid "Attendee Updated"
 msgstr "Ενημέρωση Συμμετέχοντα"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:438
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:446
 msgid "Attendee updated successfully"
 msgstr "Ο συμμετέχων ενημερώθηκε επιτυχώς"
 
@@ -1205,7 +1211,7 @@ msgstr "Διαθέσιμο"
 msgid "Available to Refund"
 msgstr "Διαθέσιμο για Επιστροφή"
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:49
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:52
 msgid "Available Tokens"
 msgstr "Διαθέσιμα Tokens"
 
@@ -1250,9 +1256,9 @@ msgid "Back to Accounts"
 msgstr "Επιστροφή στους Λογαριασμούς"
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:108
-#: src/components/routes/product-widget/CollectInformation/index.tsx:331
-#: src/components/routes/product-widget/CollectInformation/index.tsx:361
-#: src/components/routes/product-widget/CollectInformation/index.tsx:390
+#: src/components/routes/product-widget/CollectInformation/index.tsx:355
+#: src/components/routes/product-widget/CollectInformation/index.tsx:385
+#: src/components/routes/product-widget/CollectInformation/index.tsx:414
 msgid "Back to Event"
 msgstr "Επιστροφή στην Εκδήλωση"
 
@@ -1289,7 +1295,7 @@ msgstr "Τύπος Φόντου"
 msgid "Basic Information"
 msgstr "Βασικές Πληροφορίες"
 
-#: src/components/layouts/AuthLayout/index.tsx:52
+#: src/components/layouts/AuthLayout/index.tsx:53
 msgid "Beautiful checkout experience on any device"
 msgstr "Όμορφη εμπειρία αγοράς σε κάθε συσκευή"
 
@@ -1297,12 +1303,12 @@ msgstr "Όμορφη εμπειρία αγοράς σε κάθε συσκευή"
 msgid "Before your event can go live, there are a few things you need to do. Complete all the steps below to get started."
 msgstr "Πριν η εκδήλωσή σας δημοσιευτεί, πρέπει να ολοκληρώσετε μερικά βήματα. Συμπληρώστε όλα τα βήματα παρακάτω για να ξεκινήσετε."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:514
+#: src/components/routes/product-widget/CollectInformation/index.tsx:542
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:288
 msgid "Billing Address"
 msgstr "Διεύθυνση Χρέωσης"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:167
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
 msgid "Billing Settings"
 msgstr "Ρυθμίσεις Χρέωσης"
 
@@ -1359,12 +1365,12 @@ msgstr "Οι αγοραστές βλέπουν καθαρή τιμή. Το τέ�
 msgid "By adding tracking pixels, you acknowledge that you and this platform are joint controllers of the data collected. You are responsible for ensuring you have a lawful basis for this processing under applicable privacy laws (GDPR, CCPA, etc.)."
 msgstr "Με την προσθήκη pixels παρακολούθησης, αναγνωρίζετε ότι εσείς και αυτή η πλατφόρμα είστε από κοινού υπεύθυνοι επεξεργασίας των δεδομένων που συλλέγονται. Είστε υπεύθυνοι για τη διασφάλιση ότι έχετε νόμιμη βάση για αυτή την επεξεργασία βάσει των ισχυόντων νόμων περί απορρήτου (ΓΚΠΔ, CCPA κ.λπ.)."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:717
-#: src/components/routes/product-widget/Payment/index.tsx:152
+#: src/components/routes/product-widget/CollectInformation/index.tsx:749
+#: src/components/routes/product-widget/Payment/index.tsx:174
 msgid "By continuing, you agree to the <0>{0} Terms of Service</0>"
 msgstr "Συνεχίζοντας, αποδέχεστε τους <0>Όρους Χρήσης {0}</0>"
 
-#: src/components/routes/auth/Register/index.tsx:141
+#: src/components/routes/auth/Register/index.tsx:142
 msgid "By registering you agree to our <0>Terms of Service</0> and <1>Privacy Policy</1>."
 msgstr "Με την εγγραφή σας συμφωνείτε με τους <0>Όρους Χρήσης</0> και την <1>Πολιτική Απορρήτου</1>."
 
@@ -1419,7 +1425,7 @@ msgstr "Ακύρωση"
 msgid "Cancel all products and release them back to the pool"
 msgstr "Ακύρωση όλων των προϊόντων και επιστροφή τους στη δεξαμενή"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:136
+#: src/components/routes/profile/ManageProfile/index.tsx:137
 msgid "Cancel email change"
 msgstr "Ακύρωση αλλαγής email"
 
@@ -1486,6 +1492,10 @@ msgstr "Αναθέσεις Χωρητικότητας"
 msgid "Capacity Management"
 msgstr "Διαχείριση Χωρητικότητας"
 
+#: src/components/routes/product-widget/Payment/index.tsx:48
+msgid "Card"
+msgstr ""
+
 #: src/components/modals/CreateProductCategoryModal/index.tsx:56
 msgid "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 msgstr "Οι κατηγορίες σας επιτρέπουν να ομαδοποιείτε προϊόντα. Για παράδειγμα, μπορεί να έχετε κατηγορία για \"Εισιτήρια\" και άλλη για \"Εμπορεύματα\"."
@@ -1507,7 +1517,7 @@ msgstr "Κατηγορία"
 msgid "Category Created Successfully"
 msgstr "Η Κατηγορία Δημιουργήθηκε Επιτυχώς"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:238
+#: src/components/routes/profile/ManageProfile/index.tsx:239
 msgid "Change password"
 msgstr "Αλλαγή κωδικού"
 
@@ -1544,7 +1554,7 @@ msgid "Check out this event!"
 msgstr "Δείτε αυτή την εκδήλωση!"
 
 #: src/components/routes/auth/ForgotPassword/index.tsx:42
-#: src/components/routes/welcome/index.tsx:143
+#: src/components/routes/welcome/index.tsx:144
 msgid "Check your email"
 msgstr "Ελέγξτε το email σας"
 
@@ -1661,7 +1671,7 @@ msgstr "Επιλέξτε γραμματοσειρά που ταιριάζει σ
 msgid "Choose an account"
 msgstr "Επιλέξτε λογαριασμό"
 
-#: src/components/routes/events/Dashboard/index.tsx:233
+#: src/components/routes/events/Dashboard/index.tsx:234
 msgid "Choose an Organizer"
 msgstr "Επιλέξτε Διοργανωτή"
 
@@ -1684,8 +1694,8 @@ msgstr "Επιλέξτε ποιος πληρώνει το τέλος πλατφ�
 #: src/components/common/CheckoutQuestion/index.tsx:162
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:134
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:92
-#: src/components/routes/product-widget/CollectInformation/index.tsx:534
-#: src/components/routes/product-widget/CollectInformation/index.tsx:535
+#: src/components/routes/product-widget/CollectInformation/index.tsx:562
+#: src/components/routes/product-widget/CollectInformation/index.tsx:563
 msgid "City"
 msgstr "Πόλη"
 
@@ -1701,7 +1711,7 @@ msgstr "Κλικ για αντιγραφή"
 msgid "Click to view notes"
 msgstr "Κλικ για προβολή σημειώσεων"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:597
+#: src/components/routes/product-widget/SelectProducts/index.tsx:611
 msgid "close"
 msgstr "κλείσιμο"
 
@@ -1710,7 +1720,7 @@ msgstr "κλείσιμο"
 #: src/components/modals/JoinWaitlistModal/index.tsx:103
 #: src/components/modals/JoinWaitlistModal/index.tsx:130
 #: src/components/modals/RefundOrderModal/index.tsx:169
-#: src/components/routes/product-widget/SelectProducts/index.tsx:598
+#: src/components/routes/product-widget/SelectProducts/index.tsx:612
 msgid "Close"
 msgstr "Κλείσιμο"
 
@@ -1718,7 +1728,7 @@ msgstr "Κλείσιμο"
 msgid "Close modal"
 msgstr "Κλείσιμο παραθύρου"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:98
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:99
 msgid "Close sidebar"
 msgstr "Κλείσιμο πλαϊνής μπάρας"
 
@@ -1797,7 +1807,7 @@ msgstr "Στήλες"
 msgid "Comedy"
 msgstr "Κωμωδία"
 
-#: src/components/layouts/AppLayout/Sidebar/index.tsx:68
+#: src/components/layouts/AppLayout/Sidebar/index.tsx:69
 msgid "Coming Soon"
 msgstr "Έρχεται Σύντομα"
 
@@ -1806,16 +1816,16 @@ msgstr "Έρχεται Σύντομα"
 msgid "Comma seperated keywords that describe the event. These will be used by search engines to help categorize and index the event"
 msgstr "Λέξεις-κλειδιά χωρισμένες με κόμμα που περιγράφουν την εκδήλωση. Θα χρησιμοποιηθούν από μηχανές αναζήτησης για κατηγοριοποίηση και ευρετηρίαση"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:204
+#: src/components/routes/profile/ManageProfile/index.tsx:205
 msgid "Communication Preferences"
 msgstr "Προτιμήσεις Επικοινωνίας"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:713
+#: src/components/routes/product-widget/CollectInformation/index.tsx:745
 msgid "Complete Order"
 msgstr "Ολοκλήρωση Παραγγελίας"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:341
-#: src/components/routes/product-widget/Payment/index.tsx:148
+#: src/components/routes/product-widget/CollectInformation/index.tsx:365
+#: src/components/routes/product-widget/Payment/index.tsx:170
 msgid "Complete Payment"
 msgstr "Ολοκλήρωση Πληρωμής"
 
@@ -1824,7 +1834,7 @@ msgstr "Ολοκλήρωση Πληρωμής"
 msgid "Complete Stripe Setup"
 msgstr "Ολοκλήρωση Ρύθμισης Stripe"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:115
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:116
 msgid "Complete the setup below to continue"
 msgstr "Ολοκληρώστε τη ρύθμιση παρακάτω για να συνεχίσετε"
 
@@ -1832,15 +1842,15 @@ msgstr "Ολοκληρώστε τη ρύθμιση παρακάτω για να 
 msgid "Complete these steps to start selling tickets for your event."
 msgstr "Ολοκληρώστε αυτά τα βήματα για να ξεκινήσετε την πώληση εισιτηρίων για την εκδήλωσή σας."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:414
+#: src/components/routes/product-widget/CollectInformation/index.tsx:438
 msgid "Complete your order to secure your tickets. This offer is time-limited, so don't wait too long."
 msgstr "Ολοκληρώστε την παραγγελία σας για να εξασφαλίσετε τα εισιτήριά σας. Αυτή η προσφορά είναι χρονικά περιορισμένη, μην αναβάλλετε."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:339
+#: src/components/routes/product-widget/CollectInformation/index.tsx:363
 msgid "Complete your payment to secure your tickets."
 msgstr "Ολοκληρώστε την πληρωμή σας για να εξασφαλίσετε τα εισιτήριά σας."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:88
+#: src/components/routes/auth/AcceptInvitation/index.tsx:89
 msgid "Complete your profile to join the team."
 msgstr "Ολοκληρώστε το προφίλ σας για να συμμετάσχετε στην ομάδα."
 
@@ -1920,10 +1930,10 @@ msgstr "Ρυθμισμένη Έκπτωση"
 msgid "Confirm"
 msgstr "Επιβεβαίωση"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:459
-#: src/components/routes/product-widget/CollectInformation/index.tsx:460
-#: src/components/routes/product-widget/CollectInformation/index.tsx:672
-#: src/components/routes/product-widget/CollectInformation/index.tsx:673
+#: src/components/routes/product-widget/CollectInformation/index.tsx:486
+#: src/components/routes/product-widget/CollectInformation/index.tsx:487
+#: src/components/routes/product-widget/CollectInformation/index.tsx:703
+#: src/components/routes/product-widget/CollectInformation/index.tsx:704
 msgid "Confirm Email Address"
 msgstr "Επιβεβαίωση Διεύθυνσης Email"
 
@@ -1936,17 +1946,17 @@ msgstr "Επιβεβαίωση Αλλαγής Email"
 msgid "Confirm new password"
 msgstr "Επιβεβαίωση νέου κωδικού"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:236
+#: src/components/routes/profile/ManageProfile/index.tsx:237
 msgid "Confirm New Password"
 msgstr "Επιβεβαίωση Νέου Κωδικού"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:134
-#: src/components/routes/auth/Register/index.tsx:119
+#: src/components/routes/auth/AcceptInvitation/index.tsx:135
+#: src/components/routes/auth/Register/index.tsx:120
 msgid "Confirm password"
 msgstr "Επιβεβαίωση κωδικού"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:133
-#: src/components/routes/auth/Register/index.tsx:118
+#: src/components/routes/auth/AcceptInvitation/index.tsx:134
+#: src/components/routes/auth/Register/index.tsx:119
 #: src/components/routes/auth/ResetPassword/index.tsx:70
 msgid "Confirm Password"
 msgstr "Επιβεβαίωση Κωδικού"
@@ -1975,11 +1985,11 @@ msgstr "Συγχαρητήρια για τη δημιουργία εκδήλωσ
 msgid "Congratulations! Your event is now visible to the public."
 msgstr "Συγχαρητήρια! Η εκδήλωσή σας είναι τώρα ορατή στο κοινό."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:235
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:236
 msgid "Connect & Upgrade"
 msgstr "Σύνδεση & Αναβάθμιση"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:653
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:654
 msgid "Connect Documentation"
 msgstr "Τεκμηρίωση Σύνδεσης"
 
@@ -2005,9 +2015,9 @@ msgid "Connect to Stripe"
 msgstr "Σύνδεση στο Stripe"
 
 #: src/components/common/StripeConnectButton/index.tsx:85
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:235
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:454
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:671
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:236
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:455
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:672
 #: src/components/routes/event/GettingStarted/index.tsx:159
 msgid "Connect with Stripe"
 msgstr "Σύνδεση με Stripe"
@@ -2016,15 +2026,15 @@ msgstr "Σύνδεση με Stripe"
 msgid "Connect your Stripe account to accept payments for tickets and products."
 msgstr "Συνδέστε τον λογαριασμό Stripe για να δέχεστε πληρωμές για εισιτήρια και προϊόντα."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:223
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:224
 msgid "Connect your Stripe account to accept payments."
 msgstr "Συνδέστε τον λογαριασμό Stripe για να δέχεστε πληρωμές."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:446
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:447
 msgid "Connect your Stripe account to start accepting payments for your events."
 msgstr "Συνδέστε τον λογαριασμό Stripe για να ξεκινήσετε να δέχεστε πληρωμές για τις εκδηλώσεις σας."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:221
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:222
 msgid "Connect your Stripe account to start accepting payments."
 msgstr "Συνδέστε τον λογαριασμό Stripe για να ξεκινήσετε να δέχεστε πληρωμές."
 
@@ -2032,8 +2042,8 @@ msgstr "Συνδέστε τον λογαριασμό Stripe για να ξεκι
 msgid "Connect your Stripe account to start receiving payments."
 msgstr "Συνδέστε τον λογαριασμό Stripe για να ξεκινήσετε να λαμβάνετε πληρωμές."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:392
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:629
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:393
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:630
 msgid "Connected to Stripe"
 msgstr "Συνδεδεμένο με Stripe"
 
@@ -2057,12 +2067,12 @@ msgstr "Email Επικοινωνίας"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-msgid "Contact email for support"
-msgstr "Email επικοινωνίας για υποστήριξη"
+#~ msgid "Contact email for support"
+#~ msgstr "Email επικοινωνίας για υποστήριξη"
 
 #: src/components/common/WidgetEditor/index.tsx:29
 #: src/components/common/WidgetEditor/index.tsx:222
-#: src/components/routes/product-widget/SelectProducts/index.tsx:550
+#: src/components/routes/product-widget/SelectProducts/index.tsx:564
 msgid "Continue"
 msgstr "Συνέχεια"
 
@@ -2077,11 +2087,11 @@ msgstr "Συνέχεια ρύθμισης"
 
 #: src/components/forms/OrganizerForm/index.tsx:125
 #: src/components/modals/CreateEventModal/index.tsx:265
-#: src/components/routes/welcome/index.tsx:411
+#: src/components/routes/welcome/index.tsx:412
 msgid "Continue Setup"
 msgstr "Συνέχεια Ρύθμισης"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:386
+#: src/components/routes/product-widget/SelectProducts/index.tsx:400
 msgid "Continue to Checkout"
 msgstr "Συνέχεια στην Ολοκλήρωση Αγοράς"
 
@@ -2089,11 +2099,11 @@ msgstr "Συνέχεια στην Ολοκλήρωση Αγοράς"
 msgid "Continue to event creation"
 msgstr "Συνέχεια στη δημιουργία εκδήλωσης"
 
-#: src/components/routes/welcome/index.tsx:409
+#: src/components/routes/welcome/index.tsx:410
 msgid "Continue to next step"
 msgstr "Συνέχεια στο επόμενο βήμα"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:713
+#: src/components/routes/product-widget/CollectInformation/index.tsx:745
 msgid "Continue to Payment"
 msgstr "Συνέχεια στην Πληρωμή"
 
@@ -2109,7 +2119,7 @@ msgstr "Έλεγχος τρόπου διαχείρισης τελών πλατφ
 msgid "Copied"
 msgstr "Αντιγράφηκε"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:637
+#: src/components/routes/product-widget/CollectInformation/index.tsx:665
 msgid "Copied from above"
 msgstr "Αντιγράφηκε από παραπάνω"
 
@@ -2149,7 +2159,7 @@ msgstr "Αντιγραφή Κωδικού"
 msgid "Copy customer link"
 msgstr "Αντιγραφή συνδέσμου πελάτη"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:478
+#: src/components/routes/product-widget/CollectInformation/index.tsx:506
 msgid "Copy details to first attendee"
 msgstr "Αντιγραφή στοιχείων στον πρώτο συμμετέχοντα"
 
@@ -2167,7 +2177,7 @@ msgstr "Αντιγραφή συνδέσμου"
 msgid "Copy Link"
 msgstr "Αντιγραφή Συνδέσμου"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:488
+#: src/components/routes/product-widget/CollectInformation/index.tsx:516
 msgid "Copy my details to:"
 msgstr "Αντιγραφή στοιχείων μου σε:"
 
@@ -2187,7 +2197,7 @@ msgstr "Αντιγραφή URL"
 #: src/components/common/CheckoutQuestion/index.tsx:174
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:152
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:110
-#: src/components/routes/product-widget/CollectInformation/index.tsx:555
+#: src/components/routes/product-widget/CollectInformation/index.tsx:583
 msgid "Country"
 msgstr "Χώρα"
 
@@ -2225,7 +2235,7 @@ msgstr "Δημιουργία Προτύπου {0}"
 msgid "Create a custom widget to sell tickets on your site."
 msgstr "Δημιουργήστε προσαρμοσμένο widget για πώληση εισιτηρίων στον ιστότοπό σας."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:128
+#: src/components/routes/auth/AcceptInvitation/index.tsx:129
 msgid "Create a password"
 msgstr "Δημιουργία κωδικού"
 
@@ -2313,7 +2323,7 @@ msgstr "Δημιουργία εκπτώσεων, κωδικών πρόσβαση
 msgid "Create Event"
 msgstr "Δημιουργία Εκδήλωσης"
 
-#: src/components/routes/events/Dashboard/index.tsx:172
+#: src/components/routes/events/Dashboard/index.tsx:173
 msgid "Create new"
 msgstr "Δημιουργία νέου"
 
@@ -2370,7 +2380,7 @@ msgstr "Δημιουργία Webhook"
 msgid "Create Your Event"
 msgstr "Δημιουργήστε την Εκδήλωσή σας"
 
-#: src/components/routes/welcome/index.tsx:303
+#: src/components/routes/welcome/index.tsx:304
 msgid "Create your first event"
 msgstr "Δημιουργήστε την πρώτη σας εκδήλωση"
 
@@ -2389,7 +2399,7 @@ msgstr "Δημιουργήστε τη δική σας εκδήλωση"
 msgid "Created"
 msgstr "Δημιουργήθηκε"
 
-#: src/components/routes/welcome/index.tsx:411
+#: src/components/routes/welcome/index.tsx:412
 msgid "Creating Event..."
 msgstr "Δημιουργία Εκδήλωσης..."
 
@@ -2397,7 +2407,7 @@ msgstr "Δημιουργία Εκδήλωσης..."
 msgid "Creating Organizer..."
 msgstr "Δημιουργία Διοργανωτή..."
 
-#: src/components/routes/welcome/index.tsx:409
+#: src/components/routes/welcome/index.tsx:410
 msgid "Creating your event, please wait"
 msgstr "Δημιουργία εκδήλωσης, παρακαλώ περιμένετε"
 
@@ -2421,11 +2431,11 @@ msgstr "Η ετικέτα CTA είναι υποχρεωτική"
 msgid "Currency"
 msgstr "Νόμισμα"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:228
+#: src/components/routes/profile/ManageProfile/index.tsx:229
 msgid "Current Password"
 msgstr "Τρέχων Κωδικός"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:164
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:165
 msgid "Current payment processor"
 msgstr "Τρέχων επεξεργαστής πληρωμών"
 
@@ -2441,7 +2451,7 @@ msgstr "Η επαλήθευση του τρέχοντος αριθμού ΦΠΑ 
 msgid "Currently available for purchase"
 msgstr "Διαθέσιμο για αγορά αυτή τη στιγμή"
 
-#: src/components/layouts/AuthLayout/index.tsx:46
+#: src/components/layouts/AuthLayout/index.tsx:47
 msgid "Custom Branding"
 msgstr "Προσαρμοσμένη Επωνυμία"
 
@@ -2455,8 +2465,8 @@ msgstr "Προσαρμοσμένο URL Χάρτη"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
-msgid "Custom message after checkout"
-msgstr "Προσαρμοσμένο μήνυμα μετά το checkout"
+#~ msgid "Custom message after checkout"
+#~ msgstr "Προσαρμοσμένο μήνυμα μετά το checkout"
 
 #: src/components/common/QuestionsTable/index.tsx:432
 msgid "Custom Questions"
@@ -2485,16 +2495,16 @@ msgid "Customer will receive an email confirming the refund"
 msgstr "Ο πελάτης θα λάβει email επιβεβαίωσης επιστροφής"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-msgid "Customer's email address"
-msgstr "Διεύθυνση email πελάτη"
+#~ msgid "Customer's email address"
+#~ msgstr "Διεύθυνση email πελάτη"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-msgid "Customer's first name"
-msgstr "Όνομα πελάτη"
+#~ msgid "Customer's first name"
+#~ msgstr "Όνομα πελάτη"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-msgid "Customer's last name"
-msgstr "Επώνυμο πελάτη"
+#~ msgid "Customer's last name"
+#~ msgstr "Επώνυμο πελάτη"
 
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:108
 msgid "Customers"
@@ -2588,7 +2598,7 @@ msgstr "Σκοτεινό"
 msgid "Dashboard"
 msgstr "Πίνακας Ελέγχου"
 
-#: src/components/layouts/AuthLayout/index.tsx:61
+#: src/components/layouts/AuthLayout/index.tsx:62
 msgid "Data Ownership"
 msgstr "Ιδιοκτησία Δεδομένων"
 
@@ -2606,12 +2616,12 @@ msgstr "Ημερομηνία & Ώρα"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
-msgid "Date of the event"
-msgstr "Ημερομηνία εκδήλωσης"
+#~ msgid "Date of the event"
+#~ msgstr "Ημερομηνία εκδήλωσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
-msgid "Date order was placed"
-msgstr "Ημερομηνία υποβολής παραγγελίας"
+#~ msgid "Date order was placed"
+#~ msgstr "Ημερομηνία υποβολής παραγγελίας"
 
 #: src/components/forms/CapaciyAssigmentForm/index.tsx:38
 msgid "Day one capacity"
@@ -2732,7 +2742,7 @@ msgstr "Στοιχεία Σχεδιασμού"
 msgid "Details"
 msgstr "Λεπτομέρειες"
 
-#: src/components/routes/welcome/index.tsx:194
+#: src/components/routes/welcome/index.tsx:195
 msgid "Didn't receive the code?"
 msgstr "Δεν λάβατε τον κωδικό;"
 
@@ -2760,7 +2770,7 @@ msgstr "Έκπτωση σε {0}"
 msgid "Discount Type"
 msgstr "Τύπος Έκπτωσης"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:403
+#: src/components/routes/product-widget/SelectProducts/index.tsx:417
 msgid "Dismiss this message"
 msgstr "Απόρριψη αυτού του μηνύματος"
 
@@ -2768,11 +2778,11 @@ msgstr "Απόρριψη αυτού του μηνύματος"
 msgid "Display a checkbox allowing customers to opt-in to receive marketing communications from this event organizer."
 msgstr "Εμφάνιση πλαισίου ελέγχου που επιτρέπει στους πελάτες να επιλέξουν λήψη μηνυμάτων μάρκετινγκ από αυτόν τον διοργανωτή."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:190
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:205
 msgid "Document Label"
 msgstr "Ετικέτα Εγγράφου"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:692
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:693
 msgid "Documentation"
 msgstr "Τεκμηρίωση"
 
@@ -3029,6 +3039,10 @@ msgstr "Επεξεργαστής"
 msgid "Education"
 msgstr "Εκπαίδευση"
 
+#: src/components/common/PoweredByFooter/index.tsx:52
+msgid "Effortlessly manage events and sell tickets online with Hi.Events"
+msgstr ""
+
 #: src/components/forms/TaxAndFeeForm/index.tsx:74
 msgid "eg. 2.50 for $2.50"
 msgstr "π.χ. 2.50 για 2,50€"
@@ -3054,15 +3068,15 @@ msgstr "Επιλέξιμες Λίστες Check-In"
 #: src/components/modals/JoinWaitlistModal/index.tsx:171
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:128
 #: src/components/routes/admin/Dashboard/index.tsx:401
-#: src/components/routes/auth/AcceptInvitation/index.tsx:112
+#: src/components/routes/auth/AcceptInvitation/index.tsx:113
 #: src/components/routes/auth/ForgotPassword/index.tsx:65
 #: src/components/routes/auth/Login/index.tsx:93
-#: src/components/routes/auth/Register/index.tsx:104
+#: src/components/routes/auth/Register/index.tsx:105
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:78
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:68
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:68
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:252
-#: src/components/routes/profile/ManageProfile/index.tsx:156
+#: src/components/routes/profile/ManageProfile/index.tsx:157
 msgid "Email"
 msgstr "Email"
 
@@ -3080,10 +3094,10 @@ msgstr "Email & Πρότυπα"
 msgid "Email address"
 msgstr "Διεύθυνση email"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:451
-#: src/components/routes/product-widget/CollectInformation/index.tsx:452
-#: src/components/routes/product-widget/CollectInformation/index.tsx:663
-#: src/components/routes/product-widget/CollectInformation/index.tsx:664
+#: src/components/routes/product-widget/CollectInformation/index.tsx:477
+#: src/components/routes/product-widget/CollectInformation/index.tsx:478
+#: src/components/routes/product-widget/CollectInformation/index.tsx:693
+#: src/components/routes/product-widget/CollectInformation/index.tsx:694
 msgid "Email Address"
 msgstr "Διεύθυνση Email"
 
@@ -3092,8 +3106,8 @@ msgstr "Διεύθυνση Email"
 msgid "Email address copied to clipboard"
 msgstr "Η διεύθυνση email αντιγράφηκε στο πρόχειρο"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:112
-#: src/components/routes/product-widget/CollectInformation/index.tsx:119
+#: src/components/routes/product-widget/CollectInformation/index.tsx:116
+#: src/components/routes/product-widget/CollectInformation/index.tsx:123
 msgid "Email addresses do not match"
 msgstr "Οι διευθύνσεις email δεν ταιριάζουν"
 
@@ -3101,21 +3115,21 @@ msgstr "Οι διευθύνσεις email δεν ταιριάζουν"
 msgid "Email Body"
 msgstr "Σώμα Email"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:87
+#: src/components/routes/profile/ManageProfile/index.tsx:88
 msgid "Email change cancelled successfully"
 msgstr "Η αλλαγή email ακυρώθηκε επιτυχώς"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:126
+#: src/components/routes/profile/ManageProfile/index.tsx:127
 msgid "Email change pending"
 msgstr "Αλλαγή email σε εκκρεμότητα"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:169
+#: src/components/routes/profile/ManageProfile/index.tsx:170
 msgid "Email confirmation resent"
 msgstr "Επαναποστολή επιβεβαίωσης email"
 
 #: src/components/layouts/Event/index.tsx:74
 #: src/components/layouts/OrganizerLayout/index.tsx:102
-#: src/components/routes/profile/ManageProfile/index.tsx:100
+#: src/components/routes/profile/ManageProfile/index.tsx:101
 msgid "Email confirmation resent successfully"
 msgstr "Η επιβεβαίωση email εστάλη ξανά επιτυχώς"
 
@@ -3129,7 +3143,7 @@ msgstr "Μήνυμα υποσέλιδου email"
 msgid "Email is required"
 msgstr "Το email είναι υποχρεωτικό"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:159
+#: src/components/routes/profile/ManageProfile/index.tsx:160
 msgid "Email not verified"
 msgstr "Το email δεν έχει επαληθευτεί"
 
@@ -3146,7 +3160,7 @@ msgstr "Πρότυπα Email"
 msgid "Email Verification Required"
 msgstr "Απαιτείται Επαλήθευση Email"
 
-#: src/components/routes/welcome/index.tsx:98
+#: src/components/routes/welcome/index.tsx:99
 msgid "Email verified successfully!"
 msgstr "Το email επαληθεύτηκε επιτυχώς!"
 
@@ -3171,7 +3185,7 @@ msgstr "Ενεργοποίηση αυτοεξυπηρέτησης συμμετέ
 msgid "Enable attendee self-service by default"
 msgstr "Ενεργοποίηση αυτοεξυπηρέτησης συμμετέχοντα ως προεπιλογή"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:181
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:196
 msgid "Enable Invoicing"
 msgstr "Ενεργοποίηση Τιμολόγησης"
 
@@ -3202,11 +3216,11 @@ msgid "End Date & Time (optional)"
 msgstr "Ημερομηνία & Ώρα Λήξης (προαιρετικό)"
 
 #: src/components/modals/CreateEventModal/index.tsx:44
-#: src/components/routes/welcome/index.tsx:237
+#: src/components/routes/welcome/index.tsx:238
 msgid "End date must be after start date"
 msgstr "Η ημερομηνία λήξης πρέπει να είναι μετά την ημερομηνία έναρξης"
 
-#: src/components/routes/welcome/index.tsx:386
+#: src/components/routes/welcome/index.tsx:387
 msgid "End time (optional)"
 msgstr "Ώρα λήξης (προαιρετικό)"
 
@@ -3271,6 +3285,10 @@ msgstr "Εισάγετε επώνυμο"
 msgid "Enter new password"
 msgstr "Εισάγετε νέο κωδικό"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:118
+msgid "Enter the number you'll pay from, e.g. 0754 123 456 or 255754123456. You can also enter it on the Selcom checkout page."
+msgstr ""
+
 #: src/components/modals/EditAccountVatSettingsModal/index.tsx:124
 msgid "Enter the VAT number including country code"
 msgstr "Εισάγετε τον αριθμό ΦΠΑ συμπεριλαμβάνοντας τον κωδικό χώρας"
@@ -3332,26 +3350,12 @@ msgid "EUR"
 msgstr "EUR"
 
 #: src/components/common/AdminOrdersTable/index.tsx:72
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
 #: src/components/routes/admin/Dashboard/index.tsx:256
 #: src/components/routes/admin/Dashboard/index.tsx:305
 #: src/components/routes/admin/Messages/index.tsx:163
 #: src/components/routes/admin/Messages/index.tsx:277
 #: src/components/routes/event/EventDashboard/index.tsx:299
-#: src/components/routes/events/Dashboard/index.tsx:184
+#: src/components/routes/events/Dashboard/index.tsx:185
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:19
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:41
 #: src/components/routes/organizer/Reports/PlatformFeesReport/index.tsx:43
@@ -3383,8 +3387,6 @@ msgstr "Εκδήλωση Δημιουργήθηκε"
 msgid "Event custom template"
 msgstr "Προσαρμοσμένο πρότυπο εκδήλωσης"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:35
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:69
 #: src/components/routes/my-tickets/index.tsx:62
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:29
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:307
@@ -3405,20 +3407,18 @@ msgstr "Προεπιλογές Εκδήλωσης"
 msgid "Event deleted successfully"
 msgstr "Η εκδήλωση διαγράφηκε επιτυχώς"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
 #: src/components/modals/CreateEventModal/index.tsx:198
 msgid "Event Description"
 msgstr "Περιγραφή Εκδήλωσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:38
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:72
-msgid "Event details"
-msgstr "Λεπτομέρειες εκδήλωσης"
+#~ msgid "Event details"
+#~ msgstr "Λεπτομέρειες εκδήλωσης"
 
 #: src/components/routes/event/Settings/index.tsx:40
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:68
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:606
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:614
 msgid "Event Details"
 msgstr "Λεπτομέρειες Εκδήλωσης"
 
@@ -3427,26 +3427,26 @@ msgid "Event duplicated successfully"
 msgstr "Η εκδήλωση αντιγράφηκε επιτυχώς"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
-msgid "Event Full Address"
-msgstr "Πλήρης Διεύθυνση Εκδήλωσης"
+#~ msgid "Event Full Address"
+#~ msgstr "Πλήρης Διεύθυνση Εκδήλωσης"
 
 #: src/components/layouts/Checkout/index.tsx:205
 msgid "Event Homepage"
 msgstr "Αρχική Σελίδα Εκδήλωσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-msgid "Event Location"
-msgstr "Τοποθεσία Εκδήλωσης"
+#~ msgid "Event Location"
+#~ msgstr "Τοποθεσία Εκδήλωσης"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:85
 msgid "Event location & venue details"
 msgstr "Τοποθεσία εκδήλωσης & λεπτομέρειες χώρου"
 
-#: src/components/layouts/AuthLayout/index.tsx:84
+#: src/components/layouts/AuthLayout/index.tsx:85
 msgid "Event Management Platform"
 msgstr "Πλατφόρμα Διαχείρισης Εκδηλώσεων"
 
-#: src/components/routes/welcome/index.tsx:353
+#: src/components/routes/welcome/index.tsx:354
 msgid "Event name"
 msgstr "Όνομα εκδήλωσης"
 
@@ -3454,7 +3454,7 @@ msgstr "Όνομα εκδήλωσης"
 msgid "Event Name"
 msgstr "Όνομα Εκδήλωσης"
 
-#: src/components/routes/welcome/index.tsx:233
+#: src/components/routes/welcome/index.tsx:234
 msgid "Event name is required"
 msgstr "Το όνομα εκδήλωσης είναι υποχρεωτικό"
 
@@ -3469,8 +3469,8 @@ msgstr "Η Εκδήλωση Δεν Είναι Διαθέσιμη"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:44
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
-msgid "Event organizer name"
-msgstr "Όνομα διοργανωτή εκδήλωσης"
+#~ msgid "Event organizer name"
+#~ msgstr "Όνομα διοργανωτή εκδήλωσης"
 
 #: src/components/layouts/Event/index.tsx:246
 msgid "Event Page"
@@ -3503,22 +3503,20 @@ msgstr "Η κατάσταση εκδήλωσης ενημερώθηκε"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-msgid "Event Time"
-msgstr "Ώρα Εκδήλωσης"
+#~ msgid "Event Time"
+#~ msgstr "Ώρα Εκδήλωσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-msgid "Event timezone"
-msgstr "Ζώνη ώρας εκδήλωσης"
+#~ msgid "Event timezone"
+#~ msgstr "Ζώνη ώρας εκδήλωσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:39
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:73
-msgid "Event Timezone"
-msgstr "Ζώνη Ώρας Εκδήλωσης"
+#~ msgid "Event Timezone"
+#~ msgstr "Ζώνη Ώρας Εκδήλωσης"
 
 #: src/components/common/AdminEventsTable/index.tsx:84
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
 msgid "Event Title"
 msgstr "Τίτλος Εκδήλωσης"
 
@@ -3538,8 +3536,8 @@ msgstr "Εκδήλωση Ενημερώθηκε"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
-msgid "Event Venue"
-msgstr "Χώρος Εκδήλωσης"
+#~ msgid "Event Venue"
+#~ msgstr "Χώρος Εκδήλωσης"
 
 #: src/components/common/AdminAccountsTable/index.tsx:82
 #: src/components/layouts/Admin/index.tsx:16
@@ -3767,11 +3765,11 @@ msgstr "Αποτυχία αφαίρεσης από λίστα αναμονής"
 msgid "Failed to reorder questions"
 msgstr "Αποτυχία αναδιάταξης ερωτήσεων"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:531
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:539
 msgid "Failed to resend order confirmation"
 msgstr "Αποτυχία επαναποστολής επιβεβαίωσης παραγγελίας"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:507
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:515
 msgid "Failed to resend ticket"
 msgstr "Αποτυχία επαναποστολής εισιτηρίου"
 
@@ -3779,7 +3777,7 @@ msgstr "Αποτυχία επαναποστολής εισιτηρίου"
 msgid "Failed to resend ticket email"
 msgstr "Αποτυχία επαναποστολής email εισιτηρίου"
 
-#: src/components/routes/welcome/index.tsx:126
+#: src/components/routes/welcome/index.tsx:127
 msgid "Failed to resend verification code"
 msgstr "Αποτυχία επαναποστολής κωδικού επαλήθευσης"
 
@@ -3836,7 +3834,7 @@ msgstr "Αποτυχία ενημέρωσης συνεργάτη"
 msgid "Failed to update answer."
 msgstr "Αποτυχία ενημέρωσης απάντησης."
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:447
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:455
 msgid "Failed to update attendee"
 msgstr "Αποτυχία ενημέρωσης συμμετέχοντα"
 
@@ -3852,7 +3850,7 @@ msgstr "Αποτυχία ενημέρωσης κατάστασης εκδήλω�
 msgid "Failed to update messaging tier"
 msgstr "Αποτυχία ενημέρωσης βαθμίδας μηνυμάτων"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:482
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:490
 msgid "Failed to update order"
 msgstr "Αποτυχία ενημέρωσης παραγγελίας"
 
@@ -3876,7 +3874,7 @@ msgstr "Αποτυχία μεταφόρτωσης εικόνας."
 msgid "Failed to upload image. Please try again."
 msgstr "Αποτυχία μεταφόρτωσης εικόνας. Παρακαλώ δοκιμάστε ξανά."
 
-#: src/components/routes/welcome/index.tsx:103
+#: src/components/routes/welcome/index.tsx:104
 msgid "Failed to verify email"
 msgstr "Αποτυχία επαλήθευσης email"
 
@@ -3905,7 +3903,7 @@ msgstr "Διαχείριση Τελών"
 msgid "Fees"
 msgstr "Χρεώσεις"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:291
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:292
 msgid "Fees are subject to change. You will be notified of any changes to your fee structure."
 msgstr "Τα τέλη υπόκεινται σε αλλαγές. Θα ειδοποιηθείτε για οποιαδήποτε αλλαγή στη δομή τελών σας."
 
@@ -3921,8 +3919,8 @@ msgstr "Φεστιβάλ"
 msgid "File is too large. Maximum size is 5MB."
 msgstr "Το αρχείο είναι πολύ μεγάλο. Μέγιστο μέγεθος 5MB."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:470
-#: src/components/routes/product-widget/CollectInformation/index.tsx:490
+#: src/components/routes/product-widget/CollectInformation/index.tsx:498
+#: src/components/routes/product-widget/CollectInformation/index.tsx:518
 msgid "Fill in your details above first"
 msgstr "Συμπληρώστε πρώτα τα στοιχεία σας παραπάνω"
 
@@ -3947,12 +3945,12 @@ msgstr "Φίλτρα"
 msgid "Filters ({activeFilterCount})"
 msgstr "Φίλτρα ({activeFilterCount})"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:214
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:215
 msgid "Finish Setup"
 msgstr "Ολοκλήρωση Ρύθμισης"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:425
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:672
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:426
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:673
 msgid "Finish Stripe Setup"
 msgstr "Ολοκλήρωση Ρύθμισης Stripe"
 
@@ -3968,19 +3966,19 @@ msgstr "Πρώτες 7 ημέρες από την έναρξη εκδήλωση�
 msgid "First 90 days from event start"
 msgstr "Πρώτες 90 ημέρες από την έναρξη εκδήλωσης"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:501
+#: src/components/routes/product-widget/CollectInformation/index.tsx:529
 msgid "First attendee"
 msgstr "Πρώτος συμμετέχων"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:221
 msgid "First Invoice Number"
 msgstr "Πρώτος Αριθμός Τιμολογίου"
 
 #: src/components/modals/CreateAttendeeModal/index.tsx:129
 #: src/components/modals/ManageAttendeeModal/index.tsx:110
 #: src/components/modals/ManageOrderModal/index.tsx:144
-#: src/components/routes/product-widget/CollectInformation/index.tsx:436
-#: src/components/routes/product-widget/CollectInformation/index.tsx:648
+#: src/components/routes/product-widget/CollectInformation/index.tsx:460
+#: src/components/routes/product-widget/CollectInformation/index.tsx:676
 msgid "First name"
 msgstr "Όνομα"
 
@@ -3988,13 +3986,13 @@ msgstr "Όνομα"
 #: src/components/modals/EditUserModal/index.tsx:71
 #: src/components/modals/InviteUserModal/index.tsx:57
 #: src/components/modals/JoinWaitlistModal/index.tsx:161
-#: src/components/routes/auth/AcceptInvitation/index.tsx:97
-#: src/components/routes/auth/Register/index.tsx:90
-#: src/components/routes/product-widget/CollectInformation/index.tsx:435
-#: src/components/routes/product-widget/CollectInformation/index.tsx:647
+#: src/components/routes/auth/AcceptInvitation/index.tsx:98
+#: src/components/routes/auth/Register/index.tsx:91
+#: src/components/routes/product-widget/CollectInformation/index.tsx:459
+#: src/components/routes/product-widget/CollectInformation/index.tsx:675
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:53
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:53
-#: src/components/routes/profile/ManageProfile/index.tsx:152
+#: src/components/routes/profile/ManageProfile/index.tsx:153
 msgid "First Name"
 msgstr "Όνομα"
 
@@ -4004,7 +4002,7 @@ msgstr "Όνομα"
 msgid "First name is required"
 msgstr "Το όνομα είναι υποχρεωτικό"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:30
+#: src/components/routes/auth/AcceptInvitation/index.tsx:31
 msgid "First name must be between 1 and 50 characters"
 msgstr "Το όνομα πρέπει να έχει μεταξύ 1 και 50 χαρακτήρες"
 
@@ -4040,7 +4038,7 @@ msgstr "Σταθερό τέλος που χρεώνεται ανά συναλλ�
 msgid "Fixed fee must be 0 or greater"
 msgstr "Το σταθερό τέλος πρέπει να είναι 0 ή μεγαλύτερο"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:276
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:277
 msgid "Fixed Fee:"
 msgstr "Σταθερό Τέλος:"
 
@@ -4048,7 +4046,7 @@ msgstr "Σταθερό Τέλος:"
 msgid "Flash is not available on this device"
 msgstr "Το Flash δεν είναι διαθέσιμο σε αυτή τη συσκευή"
 
-#: src/components/layouts/AuthLayout/index.tsx:26
+#: src/components/layouts/AuthLayout/index.tsx:27
 msgid "Flexible Ticketing"
 msgstr "Ευέλικτα Εισιτήρια"
 
@@ -4132,11 +4130,11 @@ msgstr "Γερμανικά"
 msgid "Get Directions"
 msgstr "Οδηγίες"
 
-#: src/components/layouts/AuthLayout/index.tsx:37
+#: src/components/layouts/AuthLayout/index.tsx:38
 msgid "Get paid immediately via Stripe Connect"
 msgstr "Λάβετε πληρωμή αμέσως μέσω Stripe Connect"
 
-#: src/components/routes/auth/Register/index.tsx:73
+#: src/components/routes/auth/Register/index.tsx:74
 msgid "Get started"
 msgstr "Ξεκινήστε"
 
@@ -4161,11 +4159,11 @@ msgstr "GitHub"
 msgid "Go back to profile"
 msgstr "Επιστροφή στο προφίλ"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:378
+#: src/components/routes/product-widget/CollectInformation/index.tsx:402
 msgid "Go to Event Page"
 msgstr "Μετάβαση στη Σελίδα Εκδήλωσης"
 
-#: src/components/common/ErrorDisplay/index.tsx:67
+#: src/components/common/ErrorDisplay/index.tsx:68
 msgid "Go to home page"
 msgstr "Μετάβαση στην αρχική σελίδα"
 
@@ -4204,11 +4202,15 @@ msgstr "Μεικτές Πωλήσεις"
 msgid "Guest Management"
 msgstr "Διαχείριση Επισκεπτών"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:617
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:625
 msgid "Guests"
 msgstr "Επισκέπτες"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:559
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:48
+msgid "HaloPesa"
+msgstr ""
+
+#: src/components/routes/product-widget/SelectProducts/index.tsx:573
 msgid "Have a promo code?"
 msgstr "Έχετε κωδικό προσφοράς;"
 
@@ -4237,7 +4239,7 @@ msgstr "Εδώ είναι το React component που μπορείτε να χρ
 msgid "Here is your affiliate link"
 msgstr "Εδώ είναι ο σύνδεσμός σας ως συνεργάτης"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:84
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:85
 msgid "Here's what to expect:"
 msgstr "Να τι να περιμένετε:"
 
@@ -4271,8 +4273,8 @@ msgstr "Κρυφό από δημόσια προβολή"
 msgid "Hidden questions are only visible to the event organizer and not to the customer."
 msgstr "Οι κρυφές ερωτήσεις είναι ορατές μόνο στον διοργανωτή εκδήλωσης και όχι στον πελάτη."
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:424
-#: src/components/routes/product-widget/SelectProducts/index.tsx:524
+#: src/components/routes/product-widget/SelectProducts/index.tsx:438
+#: src/components/routes/product-widget/SelectProducts/index.tsx:538
 msgid "Hide"
 msgstr "Απόκρυψη"
 
@@ -4387,8 +4389,8 @@ msgstr "Πόσες φορές μπορεί να χρησιμοποιηθεί α�
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-msgid "How to pay offline"
-msgstr "Πώς να πληρώσετε εκτός σύνδεσης"
+#~ msgid "How to pay offline"
+#~ msgstr "Πώς να πληρώσετε εκτός σύνδεσης"
 
 #: src/components/common/Editor/index.tsx:92
 msgid "HTML character limit exceeded: {htmlLength}/{maxLength}"
@@ -4418,7 +4420,7 @@ msgstr "Αναγνωρίζω τις ευθύνες μου ως υπεύθυνο�
 msgid "I agree to receive email notifications related to this event"
 msgstr "Συμφωνώ να λαμβάνω ειδοποιήσεις email σχετικά με αυτή την εκδήλωση"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:142
+#: src/components/routes/auth/AcceptInvitation/index.tsx:143
 msgid "I agree to the <0>terms and conditions</0>"
 msgstr "Συμφωνώ με τους <0>όρους και προϋποθέσεις</0>"
 
@@ -4426,7 +4428,7 @@ msgstr "Συμφωνώ με τους <0>όρους και προϋποθέσει
 msgid "I confirm this is a transactional message related to this event"
 msgstr "Επιβεβαιώνω ότι πρόκειται για συναλλακτικό μήνυμα σχετικό με αυτή την εκδήλωση"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:363
+#: src/components/routes/product-widget/SelectProducts/index.tsx:377
 msgid "If a new tab did not open automatically, please click the button below to continue to checkout."
 msgstr "Εάν δεν άνοιξε αυτόματα νέα καρτέλα, κάντε κλικ στο κουμπί παρακάτω για να συνεχίσετε στην ολοκλήρωση αγοράς."
 
@@ -4438,7 +4440,7 @@ msgstr "Εάν είναι κενό, η διεύθυνση θα χρησιμοπ�
 msgid "If checked, this category will be hidden from the public."
 msgstr "Εάν επιλεγεί, αυτή η κατηγορία θα είναι κρυφή από το κοινό."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:173
 msgid "If enabled, check-in staff can either mark attendees as checked in or mark the order as paid and check in the attendees. If disabled, attendees associated with unpaid orders cannot be checked in."
 msgstr "Εάν είναι ενεργό, το προσωπικό check-in μπορεί να επισημάνει τους συμμετέχοντες ως παρόντες ή να επισημάνει την παραγγελία ως πληρωμένη. Εάν είναι απενεργοποιημένο, οι συμμετέχοντες με μη πληρωμένες παραγγελίες δεν μπορούν να κάνουν check-in."
 
@@ -4450,9 +4452,13 @@ msgstr "Εάν είναι ενεργό, ο διοργανωτής θα λάβε�
 msgid "If registered, provide your VAT number for validation"
 msgstr "Εάν είστε εγγεγραμμένοι, παρέχετε τον αριθμό ΦΠΑ σας για επαλήθευση"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:132
+#: src/components/routes/profile/ManageProfile/index.tsx:133
 msgid "If you did not request this change, please immediately change your password."
 msgstr "Εάν δεν ζητήσατε αυτή την αλλαγή, αλλάξτε αμέσως τον κωδικό σας."
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:89
+msgid "If you have already paid, your order will be updated automatically. Otherwise, please try again or contact support."
+msgstr ""
 
 #: src/components/routes/auth/ForgotPassword/index.tsx:44
 msgid "If you have an account with us, you will receive an email with instructions on how to reset your password."
@@ -4559,21 +4565,21 @@ msgstr "Μεμονωμένοι συμμετέχοντες"
 msgid "Insert Image"
 msgstr "Εισαγωγή Εικόνας"
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:40
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:41
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:43
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:44
 msgid "Insert Liquid Token"
 msgstr "Εισαγωγή Token Liquid"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:110
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:111
-msgid "Insert Variable"
-msgstr "Εισαγωγή Μεταβλητής"
+#~ msgid "Insert Variable"
+#~ msgstr "Εισαγωγή Μεταβλητής"
 
 #: src/components/routes/organizer/Settings/Sections/SocialLinks/index.tsx:53
 msgid "Instagram"
 msgstr "Instagram"
 
-#: src/components/layouts/AuthLayout/index.tsx:36
+#: src/components/layouts/AuthLayout/index.tsx:37
 msgid "Instant Payouts"
 msgstr "Άμεσες Πληρωμές"
 
@@ -4630,7 +4636,7 @@ msgstr "Πρόσκληση Μέλους Ομάδας"
 msgid "Invite Team Members"
 msgstr "Πρόσκληση Μελών Ομάδας"
 
-#: src/components/layouts/AuthLayout/index.tsx:57
+#: src/components/layouts/AuthLayout/index.tsx:58
 msgid "Invite unlimited team members with custom roles"
 msgstr "Πρόσκληση απεριόριστων μελών ομάδας με προσαρμοσμένους ρόλους"
 
@@ -4655,15 +4661,15 @@ msgstr "Τιμολόγιο"
 msgid "Invoice downloaded successfully"
 msgstr "Το τιμολόγιο λήφθηκε επιτυχώς"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:252
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:267
 msgid "Invoice Notes"
 msgstr "Σημειώσεις Τιμολογίου"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:197
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:212
 msgid "Invoice Numbering"
 msgstr "Αρίθμηση Τιμολογίων"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:177
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:192
 msgid "Invoice Settings"
 msgstr "Ρυθμίσεις Τιμολογίων"
 
@@ -4679,7 +4685,7 @@ msgstr "Είναι αυτός ο λογαριασμός εγγεγραμμένο
 msgid "Italian"
 msgstr "Ιταλικά"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:628
+#: src/components/routes/product-widget/CollectInformation/index.tsx:656
 msgid "Item"
 msgstr "Στοιχείο"
 
@@ -4711,8 +4717,8 @@ msgstr "Όνομα Εργασίας"
 msgid "Job queued for retry"
 msgstr "Η εργασία τέθηκε σε ουρά για επανάληψη"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:98
-#: src/components/routes/auth/Register/index.tsx:91
+#: src/components/routes/auth/AcceptInvitation/index.tsx:99
+#: src/components/routes/auth/Register/index.tsx:92
 msgid "John"
 msgstr "Γιώργης"
 
@@ -4738,7 +4744,7 @@ msgstr "Εγγραφή στη Λίστα Αναμονής για {productDisplay
 msgid "Joined"
 msgstr "Εντάχθηκε"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:120
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:121
 msgid "Just click the button below to reconnect your Stripe account."
 msgstr "Απλώς κάντε κλικ στο κουμπί παρακάτω για να επανασυνδέσετε τον λογαριασμό Stripe."
 
@@ -4746,7 +4752,7 @@ msgstr "Απλώς κάντε κλικ στο κουμπί παρακάτω γι
 msgid "Just looking for your tickets?"
 msgstr "Αναζητάτε μόνο τα εισιτήριά σας;"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:568
+#: src/components/routes/product-widget/CollectInformation/index.tsx:596
 msgid "Keep me updated on news and events from {0}"
 msgstr "Ενημερώστε με για νέα και εκδηλώσεις από {0}"
 
@@ -4756,7 +4762,7 @@ msgstr "Ετικέτα"
 
 #: src/components/common/AttendeeDetails/index.tsx:38
 #: src/components/modals/CreateAttendeeModal/index.tsx:155
-#: src/components/routes/profile/ManageProfile/index.tsx:196
+#: src/components/routes/profile/ManageProfile/index.tsx:197
 msgid "Language"
 msgstr "Γλώσσα"
 
@@ -4819,15 +4825,15 @@ msgstr "Επώνυμο"
 #: src/components/modals/EditUserModal/index.tsx:72
 #: src/components/modals/InviteUserModal/index.tsx:58
 #: src/components/modals/JoinWaitlistModal/index.tsx:166
-#: src/components/routes/auth/AcceptInvitation/index.tsx:102
-#: src/components/routes/auth/Register/index.tsx:96
-#: src/components/routes/product-widget/CollectInformation/index.tsx:441
-#: src/components/routes/product-widget/CollectInformation/index.tsx:442
-#: src/components/routes/product-widget/CollectInformation/index.tsx:653
-#: src/components/routes/product-widget/CollectInformation/index.tsx:654
+#: src/components/routes/auth/AcceptInvitation/index.tsx:103
+#: src/components/routes/auth/Register/index.tsx:97
+#: src/components/routes/product-widget/CollectInformation/index.tsx:466
+#: src/components/routes/product-widget/CollectInformation/index.tsx:467
+#: src/components/routes/product-widget/CollectInformation/index.tsx:682
+#: src/components/routes/product-widget/CollectInformation/index.tsx:683
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:60
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:60
-#: src/components/routes/profile/ManageProfile/index.tsx:154
+#: src/components/routes/profile/ManageProfile/index.tsx:155
 msgid "Last Name"
 msgstr "Επώνυμο"
 
@@ -4850,7 +4856,7 @@ msgstr "Τελευταία Ενεργοποίηση"
 msgid "Last Used"
 msgstr "Τελευταία Χρήση"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:191
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:206
 msgid "Leave blank to use the default word \"Invoice\""
 msgstr "Αφήστε κενό για χρήση της προεπιλεγμένης λέξης \"Τιμολόγιο\""
 
@@ -4867,12 +4873,12 @@ msgid "Link Expired or Invalid"
 msgstr "Ο Σύνδεσμος Έληξε ή Δεν Είναι Έγκυρος"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-msgid "Link to order details"
-msgstr "Σύνδεσμος σε λεπτομέρειες παραγγελίας"
+#~ msgid "Link to order details"
+#~ msgstr "Σύνδεσμος σε λεπτομέρειες παραγγελίας"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
-msgid "Link to ticket"
-msgstr "Σύνδεσμος σε εισιτήριο"
+#~ msgid "Link to ticket"
+#~ msgstr "Σύνδεσμος σε εισιτήριο"
 
 #: src/components/routes/event/EventDashboard/index.tsx:238
 msgid "Link your Stripe account to receive funds from ticket sales."
@@ -4905,8 +4911,8 @@ msgstr "Δημοσιευμένες Εκδηλώσεις"
 msgid "Loading preview..."
 msgstr "Φόρτωση προεπισκόπησης..."
 
-#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:25
 #: src/components/common/Editor/Controls/LiquidTokenControl.tsx:26
+#: src/components/common/Editor/Controls/LiquidTokenControl.tsx:27
 msgid "Loading tokens..."
 msgstr "Φόρτωση tokens..."
 
@@ -4936,7 +4942,7 @@ msgid "Location"
 msgstr "Τοποθεσία"
 
 #: src/components/routes/auth/Login/index.tsx:104
-#: src/components/routes/auth/Register/index.tsx:78
+#: src/components/routes/auth/Register/index.tsx:79
 msgid "Log in"
 msgstr "Σύνδεση"
 
@@ -4978,7 +4984,11 @@ msgstr "Αναζήτηση Εισιτηρίων μου"
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam placerat elementum..."
 msgstr "Παράδειγμα κειμένου..."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:170
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:45
+msgid "M-Pesa"
+msgstr ""
+
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:185
 msgid "Make billing address mandatory during checkout"
 msgstr "Υποχρεωτική διεύθυνση χρέωσης κατά το checkout"
 
@@ -5012,11 +5022,11 @@ msgstr "Διαχείριση εκδήλωσης"
 msgid "Manage order"
 msgstr "Διαχείριση παραγγελίας"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:99
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:105
 msgid "Manage payment and invoicing settings for this event."
 msgstr "Διαχείριση ρυθμίσεων πληρωμής και τιμολόγησης για αυτή την εκδήλωση."
 
-#: src/components/routes/profile/ManageProfile/index.tsx:111
+#: src/components/routes/profile/ManageProfile/index.tsx:112
 msgid "Manage Profile"
 msgstr "Διαχείριση Προφίλ"
 
@@ -5036,7 +5046,7 @@ msgstr "Διαχείριση στοιχείων λογαριασμού και π
 msgid "Manage your event's waitlist, view stats, and offer tickets to attendees."
 msgstr "Διαχείριση λίστας αναμονής εκδήλωσης, προβολή στατιστικών και προσφορά εισιτηρίων σε συμμετέχοντες."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:817
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:818
 msgid "Manage your payment processing and view platform fees"
 msgstr "Διαχείριση επεξεργασίας πληρωμών και προβολή τελών πλατφόρμας"
 
@@ -5179,11 +5189,23 @@ msgstr "Διάφορα"
 msgid "Miscellaneous Settings"
 msgstr "Διάφορες Ρυθμίσεις"
 
-#: src/components/layouts/AuthLayout/index.tsx:51
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:46
+msgid "Mixx by Yas (Tigo Pesa)"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/index.tsx:49
+msgid "Mobile Money"
+msgstr ""
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:117
+msgid "Mobile money number (optional)"
+msgstr ""
+
+#: src/components/layouts/AuthLayout/index.tsx:52
 msgid "Mobile Optimized"
 msgstr "Βελτιστοποιημένο για Κινητά"
 
-#: src/components/layouts/AuthLayout/index.tsx:32
+#: src/components/layouts/AuthLayout/index.tsx:33
 msgid "Mobile scanner with offline support and real-time tracking"
 msgstr "Σαρωτής κινητού με υποστήριξη εκτός σύνδεσης και παρακολούθηση σε πραγματικό χρόνο"
 
@@ -5271,8 +5293,8 @@ msgstr "Το όνομα πρέπει να έχει λιγότερους από 2
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:34
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:68
-msgid "Name of the event"
-msgstr "Όνομα εκδήλωσης"
+#~ msgid "Name of the event"
+#~ msgstr "Όνομα εκδήλωσης"
 
 #: src/components/common/QuestionAndAnswerList/index.tsx:181
 #: src/components/common/QuestionAndAnswerList/index.tsx:289
@@ -5292,7 +5314,7 @@ msgid "Never"
 msgstr "Ποτέ"
 
 #: src/components/routes/auth/ResetPassword/index.tsx:64
-#: src/components/routes/profile/ManageProfile/index.tsx:232
+#: src/components/routes/profile/ManageProfile/index.tsx:233
 msgid "New Password"
 msgstr "Νέος Κωδικός"
 
@@ -5422,7 +5444,7 @@ msgstr "Δεν υπάρχουν αποτυχημένες εργασίες"
 msgid "No filters available"
 msgstr "Δεν υπάρχουν διαθέσιμα φίλτρα"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:86
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:87
 msgid "No impact on your current or past transactions"
 msgstr "Χωρίς επίπτωση στις τρέχουσες ή παρελθοντικές συναλλαγές σας"
 
@@ -5479,7 +5501,7 @@ msgstr "Δεν υπάρχουν Πληρωμένες Παραγγελίες"
 msgid "No past events"
 msgstr "Δεν υπάρχουν παλαιότερες εκδηλώσεις"
 
-#: src/components/routes/product-widget/Payment/index.tsx:87
+#: src/components/routes/product-widget/Payment/index.tsx:108
 msgid "No payment methods are currently available. Please contact the event organizer for assistance."
 msgstr "Δεν υπάρχουν διαθέσιμες μέθοδοι πληρωμής αυτή τη στιγμή. Επικοινωνήστε με τον διοργανωτή για βοήθεια."
 
@@ -5610,7 +5632,7 @@ msgid "Non-VAT registered businesses or individuals: Irish VAT at 23% applies"
 msgstr "Επιχειρήσεις ή άτομα μη εγγεγραμμένα για ΦΠΑ: Εφαρμόζεται ιρλανδικός ΦΠΑ 23%"
 
 #: src/components/common/PromoCodeTable/index.tsx:82
-#: src/components/routes/product-widget/CollectInformation/index.tsx:500
+#: src/components/routes/product-widget/CollectInformation/index.tsx:528
 msgid "None"
 msgstr "Κανένα"
 
@@ -5645,11 +5667,11 @@ msgstr "Ρυθμίσεις Ειδοποιήσεων"
 msgid "Notify organizer of new orders"
 msgstr "Ειδοποίηση διοργανωτή για νέες παραγγελίες"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:217
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:232
 msgid "Number of days allowed for payment (leave blank to omit payment terms from invoices)"
 msgstr "Αριθμός ημερών για πληρωμή (αφήστε κενό για παράλειψη όρων πληρωμής από τιμολόγια)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:199
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
 msgid "Number Prefix"
 msgstr "Πρόθεμα Αριθμού"
 
@@ -5693,38 +5715,36 @@ msgid "Office or venue name"
 msgstr "Όνομα γραφείου ή χώρου"
 
 #: src/components/common/OrdersTable/index.tsx:389
-#: src/components/routes/product-widget/Payment/index.tsx:131
+#: src/components/routes/product-widget/Payment/index.tsx:50
 msgid "Offline"
 msgstr "Εκτός Σύνδεσης"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
 msgstr "Οι παραγγελίες εκτός σύνδεσης δεν αντικατοπτρίζονται στα στατιστικά εκδήλωσης μέχρι να επισημανθούν ως πληρωμένες."
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
-msgid "Offline Payment"
-msgstr "Πληρωμή Εκτός Σύνδεσης"
+#~ msgid "Offline Payment"
+#~ msgstr "Πληρωμή Εκτός Σύνδεσης"
 
-#: src/components/routes/product-widget/Payment/index.tsx:77
+#: src/components/routes/product-widget/Payment/index.tsx:98
 msgid "Offline payment failed. Please try again or contact the event organizer."
 msgstr "Η πληρωμή εκτός σύνδεσης απέτυχε. Παρακαλώ δοκιμάστε ξανά ή επικοινωνήστε με τον διοργανωτή."
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:151
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:157
 msgid "Offline Payment Instructions"
 msgstr "Οδηγίες Πληρωμής Εκτός Σύνδεσης"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:90
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:96
 msgid "Offline Payments"
 msgstr "Πληρωμές Εκτός Σύνδεσης"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:139
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
 msgid "Offline Payments Information"
 msgstr "Πληροφορίες Πληρωμών Εκτός Σύνδεσης"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:134
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:140
 msgid "Offline Payments Settings"
 msgstr "Ρυθμίσεις Πληρωμών Εκτός Σύνδεσης"
 
@@ -5738,7 +5758,7 @@ msgstr "Σε Πώληση"
 msgid "On sale {0}"
 msgstr "Σε πώληση {0}"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:553
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:554
 msgid "Once you complete the upgrade, your old account will only be used for refunds."
 msgstr "Μόλις ολοκληρώσετε την αναβάθμιση, ο παλαιός λογαριασμός θα χρησιμοποιείται μόνο για επιστροφές."
 
@@ -5760,7 +5780,6 @@ msgid "Ongoing"
 msgstr "Σε Εξέλιξη"
 
 #: src/components/common/EventCard/index.tsx:93
-#: src/components/routes/product-widget/Payment/index.tsx:123
 msgid "Online"
 msgstr "Διαδικτυακό"
 
@@ -5802,9 +5821,9 @@ msgstr "Άνοιγμα Σελίδας Check-In"
 msgid "Open sidebar"
 msgstr "Άνοιγμα πλαϊνής μπάρας"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:196
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:405
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:642
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:197
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:406
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:643
 msgid "Open Stripe Dashboard"
 msgstr "Άνοιγμα Πίνακα Stripe"
 
@@ -5812,11 +5831,11 @@ msgstr "Άνοιγμα Πίνακα Stripe"
 msgid "Option {i}"
 msgstr "Επιλογή {i}"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:253
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:268
 msgid "Optional additional information to appear on all invoices (e.g., payment terms, late payment fees, return policy)"
 msgstr "Προαιρετικές πρόσθετες πληροφορίες για εμφάνιση σε όλα τα τιμολόγια (π.χ., όροι πληρωμής, τέλη καθυστέρησης, πολιτική επιστροφής)"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:200
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Optional prefix for invoice numbers (e.g., INV-)"
 msgstr "Προαιρετικό πρόθεμα αριθμών τιμολογίου (π.χ., ΤΙΜ-)"
 
@@ -5836,20 +5855,6 @@ msgstr "Επιλογές"
 msgid "or"
 msgstr "ή"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
 #: src/components/common/QuestionsTable/index.tsx:294
 #: src/components/common/QuestionsTable/index.tsx:447
 #: src/components/routes/my-tickets/index.tsx:53
@@ -5860,7 +5865,7 @@ msgstr "Παραγγελία"
 msgid "Order & Ticket"
 msgstr "Παραγγελία & Εισιτήριο"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:358
+#: src/components/routes/product-widget/CollectInformation/index.tsx:382
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:354
 msgid "Order cancelled"
 msgstr "Παραγγελία ακυρώθηκε"
@@ -5869,7 +5874,7 @@ msgstr "Παραγγελία ακυρώθηκε"
 msgid "Order Cancelled"
 msgstr "Παραγγελία Ακυρώθηκε"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:348
+#: src/components/routes/product-widget/CollectInformation/index.tsx:372
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:364
 msgid "Order complete"
 msgstr "Παραγγελία ολοκληρώθηκε"
@@ -5879,7 +5884,7 @@ msgstr "Παραγγελία ολοκληρώθηκε"
 msgid "Order Confirmation"
 msgstr "Επιβεβαίωση Παραγγελίας"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:525
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:533
 msgid "Order confirmation resent successfully"
 msgstr "Η επιβεβαίωση παραγγελίας εστάλη ξανά επιτυχώς"
 
@@ -5888,10 +5893,9 @@ msgid "Order Created"
 msgstr "Παραγγελία Δημιουργήθηκε"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-msgid "Order Currency"
-msgstr "Νόμισμα Παραγγελίας"
+#~ msgid "Order Currency"
+#~ msgstr "Νόμισμα Παραγγελίας"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:23
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:268
 msgid "Order Date"
 msgstr "Ημερομηνία Παραγγελίας"
@@ -5899,17 +5903,17 @@ msgstr "Ημερομηνία Παραγγελίας"
 #: src/components/common/OrdersTable/index.tsx:277
 #: src/components/modals/ManageAttendeeModal/index.tsx:166
 #: src/components/modals/ManageOrderModal/index.tsx:86
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:592
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:600
 msgid "Order Details"
 msgstr "Λεπτομέρειες Παραγγελίας"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:26
-msgid "Order Email"
-msgstr "Email Παραγγελίας"
+#~ msgid "Order Email"
+#~ msgstr "Email Παραγγελίας"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:24
-msgid "Order First Name"
-msgstr "Όνομα Παραγγελίας"
+#~ msgid "Order First Name"
+#~ msgstr "Όνομα Παραγγελίας"
 
 #: src/components/modals/CancelOrderModal/index.tsx:40
 msgid "Order has been canceled and refunded. The order owner has been notified."
@@ -5929,12 +5933,12 @@ msgid "Order ID"
 msgstr "ID Παραγγελίας"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
-msgid "Order Is Awaiting Offline Payment"
-msgstr "Η Παραγγελία Αναμένει Πληρωμή Εκτός Σύνδεσης"
+#~ msgid "Order Is Awaiting Offline Payment"
+#~ msgstr "Η Παραγγελία Αναμένει Πληρωμή Εκτός Σύνδεσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:25
-msgid "Order Last Name"
-msgstr "Επώνυμο Παραγγελίας"
+#~ msgid "Order Last Name"
+#~ msgstr "Επώνυμο Παραγγελίας"
 
 #: src/components/forms/ProductForm/index.tsx:436
 msgid "Order Limits"
@@ -5945,8 +5949,8 @@ msgid "Order limits set"
 msgstr "Τα όρια παραγγελίας ορίστηκαν"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-msgid "Order Locale"
-msgstr "Γλώσσα Παραγγελίας"
+#~ msgid "Order Locale"
+#~ msgstr "Γλώσσα Παραγγελίας"
 
 #: src/components/common/OrdersTable/index.tsx:78
 msgid "Order marked as paid"
@@ -5956,11 +5960,11 @@ msgstr "Η παραγγελία επισημάνθηκε ως πληρωμένη
 msgid "Order Marked as Paid"
 msgstr "Παραγγελία Επισημάνθηκε ως Πληρωμένη"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:373
+#: src/components/routes/product-widget/CollectInformation/index.tsx:397
 msgid "Order not found"
 msgstr "Η παραγγελία δεν βρέθηκε"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:542
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:550
 msgid "Order Not Found"
 msgstr "Παραγγελία Δεν Βρέθηκε"
 
@@ -5969,8 +5973,8 @@ msgid "Order Notes"
 msgstr "Σημειώσεις Παραγγελίας"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-msgid "Order Number"
-msgstr "Αριθμός Παραγγελίας"
+#~ msgid "Order Number"
+#~ msgstr "Αριθμός Παραγγελίας"
 
 #: src/components/common/MessageList/index.tsx:31
 msgid "Order owner"
@@ -5985,8 +5989,8 @@ msgid "Order owners with products"
 msgstr "Κάτοχοι παραγγελίας με προϊόντα"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-msgid "Order Payment Pending"
-msgstr "Πληρωμή Παραγγελίας σε Εκκρεμότητα"
+#~ msgid "Order Payment Pending"
+#~ msgstr "Πληρωμή Παραγγελίας σε Εκκρεμότητα"
 
 #: src/components/routes/organizer/Reports/PlatformFeesReport/index.tsx:59
 msgid "Order Ref"
@@ -6000,8 +6004,6 @@ msgstr "Αναφορά Παραγγελίας"
 msgid "Order Refunded"
 msgstr "Παραγγελία Επιστράφηκε"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:64
 #: src/components/routes/event/orders.tsx:45
 msgid "Order Status"
 msgstr "Κατάσταση Παραγγελίας"
@@ -6019,7 +6021,6 @@ msgstr "Σύνοψη Παραγγελίας"
 msgid "Order timeout"
 msgstr "Λήξη χρόνου παραγγελίας"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
 #: src/components/modals/RefundOrderModal/index.tsx:78
 msgid "Order Total"
 msgstr "Σύνολο Παραγγελίας"
@@ -6028,15 +6029,15 @@ msgstr "Σύνολο Παραγγελίας"
 msgid "Order Updated"
 msgstr "Παραγγελία Ενημερώθηκε"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:464
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:472
 msgid "Order updated successfully"
 msgstr "Η παραγγελία ενημερώθηκε επιτυχώς"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:27
-msgid "Order URL"
-msgstr "URL Παραγγελίας"
+#~ msgid "Order URL"
+#~ msgstr "URL Παραγγελίας"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:328
+#: src/components/routes/product-widget/CollectInformation/index.tsx:352
 msgid "Order was cancelled"
 msgstr "Η παραγγελία ακυρώθηκε"
 
@@ -6075,19 +6076,19 @@ msgstr "Οργανικοί Λογαριασμοί"
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organization"
-msgstr "Οργανισμός"
+#~ msgid "Organization"
+#~ msgstr "Οργανισμός"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:235
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:250
 msgid "Organization Address"
 msgstr "Διεύθυνση Οργανισμού"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:226
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:241
 msgid "Organization Details"
 msgstr "Στοιχεία Οργανισμού"
 
 #: src/components/forms/OrganizerForm/index.tsx:28
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:228
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:243
 msgid "Organization Name"
 msgstr "Όνομα Οργανισμού"
 
@@ -6100,7 +6101,7 @@ msgstr "Όνομα Οργανισμού"
 #: src/components/routes/admin/Dashboard/index.tsx:257
 #: src/components/routes/admin/Dashboard/index.tsx:306
 #: src/components/routes/admin/Dashboard/index.tsx:352
-#: src/components/routes/events/Dashboard/index.tsx:194
+#: src/components/routes/events/Dashboard/index.tsx:195
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:332
 msgid "Organizer"
 msgstr "Διοργανωτής"
@@ -6121,20 +6122,18 @@ msgstr "Ο διοργανωτής διαγράφηκε επιτυχώς"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organizer Email"
-msgstr "Email Διοργανωτή"
+#~ msgid "Organizer Email"
+#~ msgstr "Email Διοργανωτή"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:45
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:78
-msgid "Organizer email address"
-msgstr "Διεύθυνση email διοργανωτή"
+#~ msgid "Organizer email address"
+#~ msgstr "Διεύθυνση email διοργανωτή"
 
 #: src/components/modals/CreateEventModal/index.tsx:49
 msgid "Organizer is required"
 msgstr "Ο διοργανωτής είναι υποχρεωτικός"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:44
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:77
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:72
 msgid "Organizer Name"
 msgstr "Όνομα Διοργανωτή"
@@ -6175,7 +6174,6 @@ msgstr "Θα χρησιμοποιηθεί το πρότυπο διοργανωτ
 msgid "Organizers can only manage events and products. They cannot manage users, account settings or billing information."
 msgstr "Οι διοργανωτές μπορούν να διαχειρίζονται μόνο εκδηλώσεις και προϊόντα. Δεν μπορούν να διαχειρίζονται χρήστες, ρυθμίσεις λογαριασμού ή στοιχεία χρέωσης."
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:98
 #: src/components/common/OrdersTable/index.tsx:394
 #: src/constants/eventCategories.ts:22
 msgid "Other"
@@ -6205,7 +6203,7 @@ msgstr "Σελίδα"
 msgid "Page no longer available"
 msgstr "Η σελίδα δεν είναι πλέον διαθέσιμη"
 
-#: src/components/common/ErrorDisplay/index.tsx:14
+#: src/components/common/ErrorDisplay/index.tsx:15
 msgid "Page not found"
 msgstr "Η σελίδα δεν βρέθηκε"
 
@@ -6233,7 +6231,7 @@ msgstr "Πληρωμένοι Λογαριασμοί"
 msgid "Paid Product"
 msgstr "Πληρωμένο Προϊόν"
 
-#: src/components/layouts/AuthLayout/index.tsx:27
+#: src/components/layouts/AuthLayout/index.tsx:28
 msgid "Paid, free, tiered pricing, and donation-based tickets"
 msgstr "Πληρωμένα, δωρεάν, με βαθμίδες τιμολόγησης και βασισμένα σε δωρεά εισιτήρια"
 
@@ -6259,18 +6257,18 @@ msgstr "Μεταβίβαση τέλους στον αγοραστή"
 msgid "Pass to Buyer"
 msgstr "Μεταβίβαση στον Αγοραστή"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:127
+#: src/components/routes/auth/AcceptInvitation/index.tsx:128
 #: src/components/routes/auth/Login/index.tsx:98
-#: src/components/routes/auth/Register/index.tsx:112
-#: src/components/routes/profile/ManageProfile/index.tsx:119
+#: src/components/routes/auth/Register/index.tsx:113
+#: src/components/routes/profile/ManageProfile/index.tsx:120
 msgid "Password"
 msgstr "Κωδικός"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:31
+#: src/components/routes/auth/AcceptInvitation/index.tsx:32
 msgid "Password must be a minimum  of 8 characters"
 msgstr "Ο κωδικός πρέπει να έχει τουλάχιστον 8 χαρακτήρες"
 
-#: src/components/routes/auth/Register/index.tsx:36
+#: src/components/routes/auth/Register/index.tsx:37
 msgid "Password must be at least 8 characters"
 msgstr "Ο κωδικός πρέπει να έχει τουλάχιστον 8 χαρακτήρες"
 
@@ -6278,8 +6276,8 @@ msgstr "Ο κωδικός πρέπει να έχει τουλάχιστον 8 χ
 msgid "Password reset successfully. Please login with your new password."
 msgstr "Ο κωδικός επαναφέρθηκε επιτυχώς. Παρακαλώ συνδεθείτε με τον νέο σας κωδικό."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:32
-#: src/components/routes/auth/Register/index.tsx:37
+#: src/components/routes/auth/AcceptInvitation/index.tsx:33
+#: src/components/routes/auth/Register/index.tsx:38
 msgid "Passwords are not the same"
 msgstr "Οι κωδικοί δεν ταιριάζουν"
 
@@ -6313,13 +6311,17 @@ msgstr "panagiotis@papademos.gr"
 msgid "Paused"
 msgstr "Σε Παύση"
 
-#: src/components/routes/product-widget/Payment/index.tsx:146
+#: src/components/routes/product-widget/Payment/index.tsx:168
 msgid "Pay"
 msgstr "Πληρωμή"
 
 #: src/components/common/AttendeeTicket/index.tsx:155
 msgid "Pay to unlock"
 msgstr "Πληρωμή για ξεκλείδωμα"
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:93
+msgid "Pay with Selcom"
+msgstr ""
 
 #: src/components/modals/OrganizerWebhookLogsModal/index.tsx:107
 #: src/components/routes/admin/FailedJobs/index.tsx:273
@@ -6336,7 +6338,7 @@ msgstr "Πληρωμή"
 msgid "Payment & Invoicing"
 msgstr "Πληρωμή & Τιμολόγηση"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:98
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:104
 msgid "Payment & Invoicing Settings"
 msgstr "Ρυθμίσεις Πληρωμής & Τιμολόγησης"
 
@@ -6348,7 +6350,7 @@ msgstr "Πληρωμή & Πλάνο"
 msgid "Payment Date"
 msgstr "Ημερομηνία Πληρωμής"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:216
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:231
 msgid "Payment Due Period"
 msgstr "Περίοδος Πληρωμής"
 
@@ -6362,17 +6364,17 @@ msgstr "Η Πληρωμή Απέτυχε"
 msgid "Payment Instructions"
 msgstr "Οδηγίες Πληρωμής"
 
-#: src/components/routes/product-widget/Payment/index.tsx:114
+#: src/components/routes/product-widget/Payment/index.tsx:141
 msgid "Payment method"
 msgstr "Μέθοδος πληρωμής"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:105
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:111
 msgid "Payment Methods"
 msgstr "Μέθοδοι Πληρωμής"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:474
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:486
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:620
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:475
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:487
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:621
 msgid "Payment Processing"
 msgstr "Επεξεργασία Πληρωμής"
 
@@ -6389,7 +6391,7 @@ msgstr "Πληρωμή ελήφθη"
 msgid "Payment Received"
 msgstr "Πληρωμή Ελήφθη"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:816
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:817
 msgid "Payment Settings"
 msgstr "Ρυθμίσεις Πληρωμής"
 
@@ -6401,7 +6403,7 @@ msgstr "Κατάσταση Πληρωμής"
 msgid "Payment succeeded!"
 msgstr "Η πληρωμή επιτεύχθηκε!"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:214
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:229
 msgid "Payment Terms"
 msgstr "Όροι Πληρωμής"
 
@@ -6409,7 +6411,7 @@ msgstr "Όροι Πληρωμής"
 msgid "Payments not available"
 msgstr "Οι πληρωμές δεν είναι διαθέσιμες"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:87
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:88
 msgid "Payments will continue to flow without interruption"
 msgstr "Οι πληρωμές θα συνεχίσουν χωρίς διακοπή"
 
@@ -6475,7 +6477,7 @@ msgstr "Οριστική διαγραφή αυτής της εκδήλωσης �
 msgid "Permanently delete this organizer and all its events."
 msgstr "Οριστική διαγραφή αυτού του διοργανωτή και όλων των εκδηλώσεων του."
 
-#: src/components/routes/profile/ManageProfile/index.tsx:147
+#: src/components/routes/profile/ManageProfile/index.tsx:148
 msgid "Personal Information"
 msgstr "Προσωπικές Πληροφορίες"
 
@@ -6491,7 +6493,7 @@ msgstr "Pinterest"
 msgid "Place this in the <head> of your website."
 msgstr "Τοποθετήστε αυτό στο <head> της ιστοσελίδας σας."
 
-#: src/components/common/PoweredByFooter/index.tsx:48
+#: src/components/common/PoweredByFooter/index.tsx:56
 msgid "Planning an event?"
 msgstr "Σχεδιάζετε εκδήλωση;"
 
@@ -6504,7 +6506,7 @@ msgstr "Τέλος πλατφόρμας"
 msgid "Platform fee of {0} deducted from your payout"
 msgstr "Τέλος πλατφόρμας {0} αφαιρείται από την πληρωμή σας"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:248
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:249
 #: src/components/routes/event/Settings/index.tsx:98
 #: src/components/routes/event/Settings/Sections/PlatformFeesSettings/index.tsx:46
 #: src/components/routes/organizer/Reports/index.tsx:41
@@ -6533,16 +6535,16 @@ msgstr "Παρακαλώ ελέγξτε ότι οι παρεχόμενες πλ�
 msgid "Please check your email and password and try again"
 msgstr "Παρακαλώ ελέγξτε το email και τον κωδικό σας και δοκιμάστε ξανά"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:33
-#: src/components/routes/auth/Register/index.tsx:38
+#: src/components/routes/auth/AcceptInvitation/index.tsx:34
+#: src/components/routes/auth/Register/index.tsx:39
 msgid "Please check your email is valid"
 msgstr "Παρακαλώ ελέγξτε ότι το email είναι έγκυρο"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:170
+#: src/components/routes/profile/ManageProfile/index.tsx:171
 msgid "Please check your email to confirm your email address"
 msgstr "Παρακαλώ ελέγξτε το email σας για επιβεβαίωση της διεύθυνσης"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:354
+#: src/components/routes/product-widget/SelectProducts/index.tsx:368
 msgid "Please continue in the new tab"
 msgstr "Παρακαλώ συνεχίστε στη νέα καρτέλα"
 
@@ -6554,6 +6556,10 @@ msgstr "Παρακαλώ δημιουργήστε ένα προϊόν"
 msgid "Please create a ticket"
 msgstr "Παρακαλώ δημιουργήστε ένα εισιτήριο"
 
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:81
+msgid "Please don't close this page."
+msgstr ""
+
 #: src/components/modals/JoinWaitlistModal/index.tsx:47
 msgid "Please enter a valid email address"
 msgstr "Παρακαλώ εισάγετε έγκυρη διεύθυνση email"
@@ -6562,12 +6568,16 @@ msgstr "Παρακαλώ εισάγετε έγκυρη διεύθυνση email"
 msgid "Please enter a valid image URL that points to an image."
 msgstr "Παρακαλώ εισάγετε έγκυρο URL εικόνας που να δείχνει σε εικόνα."
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:39
+msgid "Please enter a valid Tanzanian mobile number, e.g. 0754 123 456 or 255754123456"
+msgstr ""
+
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:34
 #: src/components/modals/CreateWebhookModal/index.tsx:34
 msgid "Please enter a valid URL"
 msgstr "Παρακαλώ εισάγετε έγκυρο URL"
 
-#: src/components/routes/welcome/index.tsx:70
+#: src/components/routes/welcome/index.tsx:71
 msgid "Please enter the 5-digit code"
 msgstr "Παρακαλώ εισάγετε τον 5ψήφιο κωδικό"
 
@@ -6599,7 +6609,7 @@ msgstr "Παρακαλώ επιλέξτε εύρος ημερομηνιών"
 msgid "Please select an image."
 msgstr "Παρακαλώ επιλέξτε εικόνα."
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:285
+#: src/components/routes/product-widget/SelectProducts/index.tsx:299
 msgid "Please select at least one product"
 msgstr "Παρακαλώ επιλέξτε τουλάχιστον ένα προϊόν"
 
@@ -6609,11 +6619,11 @@ msgstr "Παρακαλώ επιλέξτε τουλάχιστον ένα προϊ
 msgid "Please try again."
 msgstr "Παρακαλώ δοκιμάστε ξανά."
 
-#: src/components/routes/profile/ManageProfile/index.tsx:160
+#: src/components/routes/profile/ManageProfile/index.tsx:161
 msgid "Please verify your email address to access all features"
 msgstr "Παρακαλώ επαληθεύστε τη διεύθυνση email σας για πρόσβαση σε όλες τις λειτουργίες"
 
-#: src/components/routes/welcome/index.tsx:124
+#: src/components/routes/welcome/index.tsx:125
 msgid "Please wait before requesting another code"
 msgstr "Παρακαλώ περιμένετε πριν ζητήσετε άλλον κωδικό"
 
@@ -6652,12 +6662,16 @@ msgstr "Μήνυμα Μετά το Checkout"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
-msgid "Post Checkout Message"
-msgstr "Μήνυμα Μετά το Checkout"
+#~ msgid "Post Checkout Message"
+#~ msgstr "Μήνυμα Μετά το Checkout"
 
 #: src/components/common/PoweredByFooter/index.tsx:60
-msgid "Powered by"
-msgstr "Με την υποστήριξη του"
+#~ msgid "Powered by"
+#~ msgstr "Με την υποστήριξη του"
+
+#: src/components/common/PoweredByFooter/index.tsx:68
+msgid "Powered by {appName}, based on <0>Hi.Events</0>"
+msgstr ""
 
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:90
 msgid "Pre Checkout message"
@@ -6696,8 +6710,8 @@ msgid "Price not set"
 msgstr "Τιμή μη ορισμένη"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-msgid "Price of the ticket"
-msgstr "Τιμή εισιτηρίου"
+#~ msgid "Price of the ticket"
+#~ msgstr "Τιμή εισιτηρίου"
 
 #: src/components/forms/ProductForm/index.tsx:343
 msgid "Price Tiers"
@@ -6715,7 +6729,7 @@ msgstr "Κύριο Χρώμα"
 msgid "Primary Text Color"
 msgstr "Κύριο Χρώμα Κειμένου"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:626
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:634
 msgid "Print All Tickets"
 msgstr "Εκτύπωση Όλων των Εισιτηρίων"
 
@@ -6830,15 +6844,15 @@ msgstr "Προϊόντα που Πωλήθηκαν"
 msgid "Products sorted successfully"
 msgstr "Τα προϊόντα ταξινομήθηκαν επιτυχώς"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:116
+#: src/components/routes/profile/ManageProfile/index.tsx:117
 msgid "Profile"
 msgstr "Προφίλ"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:69
+#: src/components/routes/profile/ManageProfile/index.tsx:70
 msgid "Profile updated successfully"
 msgstr "Το προφίλ ενημερώθηκε επιτυχώς"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:226
+#: src/components/routes/product-widget/SelectProducts/index.tsx:240
 msgid "Promo {promo_code} code applied"
 msgstr "Εφαρμόστηκε κωδικός προσφοράς {promo_code}"
 
@@ -6908,7 +6922,7 @@ msgstr "Αγοράστηκε"
 msgid "QR Code"
 msgstr "QR Code"
 
-#: src/components/layouts/AuthLayout/index.tsx:31
+#: src/components/layouts/AuthLayout/index.tsx:32
 msgid "QR Code Check-in"
 msgstr "Check-in με QR Code"
 
@@ -6963,10 +6977,10 @@ msgstr "Επιλογή Τύπου Radio"
 msgid "Rate"
 msgstr "Ρυθμός"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:445
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:480
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:505
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:529
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:453
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:488
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:513
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:537
 msgid "Rate limit exceeded. Please try again later."
 msgstr "Υπερβάθηκε το όριο αιτημάτων. Δοκιμάστε ξανά αργότερα."
 
@@ -6974,17 +6988,17 @@ msgstr "Υπερβάθηκε το όριο αιτημάτων. Δοκιμάστ�
 msgid "Re-offer Spot"
 msgstr "Νέα Προσφορά Θέσης"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:224
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:225
 msgid "Ready to upgrade? This takes only a few minutes."
 msgstr "Έτοιμοι για αναβάθμιση; Διαρκεί μόνο λίγα λεπτά."
 
-#: src/components/layouts/AuthLayout/index.tsx:41
+#: src/components/layouts/AuthLayout/index.tsx:42
 msgid "Real-Time Analytics"
 msgstr "Αναλυτικά σε Πραγματικό Χρόνο"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:157
-#: src/components/routes/auth/Register/index.tsx:133
-#: src/components/routes/profile/ManageProfile/index.tsx:209
+#: src/components/routes/auth/AcceptInvitation/index.tsx:158
+#: src/components/routes/auth/Register/index.tsx:134
+#: src/components/routes/profile/ManageProfile/index.tsx:210
 msgid "Receive product updates from {0}."
 msgstr "Λήψη ενημερώσεων προϊόντων από {0}."
 
@@ -7033,12 +7047,16 @@ msgstr "Reddit"
 
 #: src/components/common/StripeConnectButton/index.tsx:59
 #: src/components/common/StripeConnectButton/index.tsx:74
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:326
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:339
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:579
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:597
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:327
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:340
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:580
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:598
 msgid "Redirecting to Stripe..."
 msgstr "Ανακατεύθυνση στο Stripe..."
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:126
+msgid "Redirecting you to Selcom's secure checkout..."
+msgstr ""
 
 #: src/components/routes/admin/Attribution/index.tsx:73
 msgid "Referral Accounts"
@@ -7099,11 +7117,11 @@ msgstr "Επιστράφηκε: {0}"
 msgid "Refunds"
 msgstr "Επιστροφές"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:178
+#: src/components/routes/profile/ManageProfile/index.tsx:179
 msgid "Regional Settings"
 msgstr "Περιφερειακές Ρυθμίσεις"
 
-#: src/components/routes/auth/Register/index.tsx:137
+#: src/components/routes/auth/Register/index.tsx:138
 msgid "Register"
 msgstr "Εγγραφή"
 
@@ -7116,14 +7134,14 @@ msgstr "Ερωτήσεις Εγγραφής"
 msgid "Remaining Uses"
 msgstr "Υπόλοιπες Χρήσεις"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:568
+#: src/components/routes/product-widget/SelectProducts/index.tsx:582
 msgid "remove"
 msgstr "αφαίρεση"
 
 #: src/components/common/Editor/Controls/InsertImageControl/index.tsx:146
 #: src/components/common/WaitlistTable/index.tsx:78
 #: src/components/common/WaitlistTable/index.tsx:111
-#: src/components/routes/product-widget/SelectProducts/index.tsx:569
+#: src/components/routes/product-widget/SelectProducts/index.tsx:583
 msgid "Remove"
 msgstr "Αφαίρεση"
 
@@ -7142,7 +7160,7 @@ msgstr "Αναφορές"
 msgid "Request a new link"
 msgstr "Αίτημα νέου συνδέσμου"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:169
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:184
 msgid "Require Billing Address"
 msgstr "Υποχρεωτική Διεύθυνση Χρέωσης"
 
@@ -7150,7 +7168,7 @@ msgstr "Υποχρεωτική Διεύθυνση Χρέωσης"
 msgid "Required"
 msgstr "Υποχρεωτικό"
 
-#: src/components/routes/welcome/index.tsx:206
+#: src/components/routes/welcome/index.tsx:207
 msgid "Resend code"
 msgstr "Επαναποστολή κωδικού"
 
@@ -7166,11 +7184,11 @@ msgstr "Επαναποστολή Email Επιβεβαίωσης"
 msgid "Resend email"
 msgstr "Επαναποστολή email"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:162
+#: src/components/routes/profile/ManageProfile/index.tsx:163
 msgid "Resend email confirmation"
 msgstr "Επαναποστολή επιβεβαίωσης email"
 
-#: src/components/routes/welcome/index.tsx:205
+#: src/components/routes/welcome/index.tsx:206
 msgid "Resend in {resendCooldown}s"
 msgstr "Επαναποστολή σε {resendCooldown}δ"
 
@@ -7190,7 +7208,7 @@ msgstr "Επαναποστολή Εισιτηρίου"
 msgid "Resend ticket email"
 msgstr "Επαναποστολή email εισιτηρίου"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:162
+#: src/components/routes/profile/ManageProfile/index.tsx:163
 msgid "Resending..."
 msgstr "Επαναποστολή..."
 
@@ -7379,7 +7397,7 @@ msgstr "Σαν Φρανσίσκο"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:141
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:166
 #: src/components/routes/event/Settings/Sections/MiscSettings/index.tsx:102
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:265
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:280
 #: src/components/routes/event/Settings/Sections/SeoSettings/index.tsx:85
 #: src/components/routes/event/Settings/Sections/WaitlistSettings/index.tsx:76
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:116
@@ -7464,7 +7482,7 @@ msgstr "Αναζήτηση ανά όνομα λογαριασμού ή email..."
 msgid "Search by attendee name, email or order #..."
 msgstr "Αναζήτηση ανά όνομα συμμετέχοντα, email ή αριθμό παραγγελίας..."
 
-#: src/components/routes/events/Dashboard/index.tsx:150
+#: src/components/routes/events/Dashboard/index.tsx:151
 #: src/components/routes/organizer/Events/index.tsx:47
 msgid "Search by event name..."
 msgstr "Αναζήτηση ανά όνομα εκδήλωσης..."
@@ -7537,6 +7555,10 @@ msgstr "Δευτερεύον Χρώμα Κειμένου"
 msgid "Secure Checkout"
 msgstr "Ασφαλής Ολοκλήρωση Αγοράς"
 
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:91
+msgid "Selcom"
+msgstr ""
+
 #: src/components/common/FilterModal/index.tsx:162
 #: src/components/common/FilterModal/index.tsx:181
 msgid "Select {0}"
@@ -7595,11 +7617,11 @@ msgstr "Επιλογή νομίσματος"
 msgid "Select end date and time"
 msgstr "Επιλογή ημερομηνίας και ώρας λήξης"
 
-#: src/components/routes/welcome/index.tsx:387
+#: src/components/routes/welcome/index.tsx:388
 msgid "Select end time"
 msgstr "Επιλογή ώρας λήξης"
 
-#: src/components/routes/welcome/index.tsx:341
+#: src/components/routes/welcome/index.tsx:342
 msgid "Select event category"
 msgstr "Επιλογή κατηγορίας εκδήλωσης"
 
@@ -7632,7 +7654,7 @@ msgstr "Επιλογή Τύπου Σαρωτή"
 msgid "Select start date and time"
 msgstr "Επιλογή ημερομηνίας και ώρας έναρξης"
 
-#: src/components/routes/welcome/index.tsx:366
+#: src/components/routes/welcome/index.tsx:367
 msgid "Select start time"
 msgstr "Επιλογή ώρας έναρξης"
 
@@ -7663,7 +7685,7 @@ msgid "Select time period"
 msgstr "Επιλογή χρονικής περιόδου"
 
 #: src/components/forms/OrganizerForm/index.tsx:60
-#: src/components/routes/auth/AcceptInvitation/index.tsx:120
+#: src/components/routes/auth/AcceptInvitation/index.tsx:121
 msgid "Select timezone"
 msgstr "Επιλογή ζώνης ώρας"
 
@@ -7808,7 +7830,7 @@ msgstr "Ορίστε προεπιλεγμένες ρυθμίσεις τελών 
 msgid "Set default settings for new events created under this organizer."
 msgstr "Ορίστε προεπιλεγμένες ρυθμίσεις για νέες εκδηλώσεις αυτού του διοργανωτή."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:207
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:222
 msgid "Set the starting number for invoice numbering. This cannot be changed once invoices have been generated."
 msgstr "Ορίστε τον αρχικό αριθμό για την αρίθμηση τιμολογίων. Δεν μπορεί να αλλαχθεί μόλις δημιουργηθούν τιμολόγια."
 
@@ -7820,7 +7842,7 @@ msgstr "Ρυθμίστε λίστες check-in για διαφορετικές �
 msgid "Set up your event"
 msgstr "Ρυθμίστε την εκδήλωσή σας"
 
-#: src/components/routes/welcome/index.tsx:42
+#: src/components/routes/welcome/index.tsx:43
 msgid "Set up your organization"
 msgstr "Ρυθμίστε τον οργανισμό σας"
 
@@ -7832,12 +7854,6 @@ msgstr "Δημοσιεύστε την εκδήλωσή σας"
 msgid "Setting updated"
 msgstr "Η ρύθμιση ενημερώθηκε"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:49
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:50
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:82
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:83
 #: src/components/layouts/OrganizerLayout/index.tsx:88
 #: src/components/modals/DuplicateEventModal/index.tsx:26
 msgid "Settings"
@@ -7901,8 +7917,8 @@ msgstr "Εμφάνιση πλαισίου εξουσιοδότησης μάρκ�
 msgid "Show marketing opt-in checkbox by default"
 msgstr "Εμφάνιση πλαισίου εξουσιοδότησης μάρκετινγκ ως προεπιλογή"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:424
-#: src/components/routes/product-widget/SelectProducts/index.tsx:523
+#: src/components/routes/product-widget/SelectProducts/index.tsx:438
+#: src/components/routes/product-widget/SelectProducts/index.tsx:537
 msgid "Show more"
 msgstr "Εμφάνιση περισσότερων"
 
@@ -7943,7 +7959,7 @@ msgstr "Σίμψον"
 msgid "Single line text box"
 msgstr "Πεδίο κειμένου μίας γραμμής"
 
-#: src/components/routes/welcome/index.tsx:498
+#: src/components/routes/welcome/index.tsx:499
 msgid "Skip this step"
 msgstr "Παράλειψη αυτού του βήματος"
 
@@ -7951,8 +7967,8 @@ msgstr "Παράλειψη αυτού του βήματος"
 msgid "Slovak"
 msgstr "Σλοβακικά"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:103
-#: src/components/routes/auth/Register/index.tsx:97
+#: src/components/routes/auth/AcceptInvitation/index.tsx:104
+#: src/components/routes/auth/Register/index.tsx:98
 msgid "Smith"
 msgstr "Παπαδόπουλος"
 
@@ -7987,9 +8003,9 @@ msgstr "Εξαντλήθηκε"
 msgid "Sold Out"
 msgstr "Εξαντλημένο"
 
-#: src/components/common/ErrorDisplay/index.tsx:15
-#: src/components/routes/auth/AcceptInvitation/index.tsx:48
-#: src/components/routes/product-widget/CollectInformation/index.tsx:387
+#: src/components/common/ErrorDisplay/index.tsx:16
+#: src/components/routes/auth/AcceptInvitation/index.tsx:49
+#: src/components/routes/product-widget/CollectInformation/index.tsx:411
 #: src/components/routes/product-widget/Payment/PaymentMethods/Stripe/index.tsx:64
 msgid "Something went wrong"
 msgstr "Κάτι πήγε στραβά"
@@ -8019,8 +8035,8 @@ msgstr "Κάτι πήγε στραβά. Παρακαλώ δοκιμάστε ξα
 #: src/components/layouts/OrganizerLayout/index.tsx:106
 #: src/components/routes/auth/Login/index.tsx:72
 #: src/components/routes/my-tickets/index.tsx:145
-#: src/components/routes/profile/ManageProfile/index.tsx:90
-#: src/components/routes/profile/ManageProfile/index.tsx:104
+#: src/components/routes/profile/ManageProfile/index.tsx:91
+#: src/components/routes/profile/ManageProfile/index.tsx:105
 msgid "Something went wrong. Please try again."
 msgstr "Κάτι πήγε στραβά. Παρακαλώ δοκιμάστε ξανά."
 
@@ -8028,7 +8044,7 @@ msgstr "Κάτι πήγε στραβά. Παρακαλώ δοκιμάστε ξα
 msgid "Sorry for the inconvenience."
 msgstr "Ζητούμε συγγνώμη για την ταλαιπωρία."
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:294
+#: src/components/routes/product-widget/SelectProducts/index.tsx:308
 msgid "Sorry, this promo code is not recognized"
 msgstr "Λυπούμαστε, αυτός ο κωδικός προσφοράς δεν αναγνωρίζεται"
 
@@ -8054,7 +8070,7 @@ msgstr "Τυπικό προϊόν με σταθερή τιμή"
 msgid "Start Date"
 msgstr "Ημερομηνία Έναρξης"
 
-#: src/components/routes/welcome/index.tsx:365
+#: src/components/routes/welcome/index.tsx:366
 msgid "Start date & time"
 msgstr "Ημερομηνία & ώρα έναρξης"
 
@@ -8062,20 +8078,20 @@ msgstr "Ημερομηνία & ώρα έναρξης"
 msgid "Start Date & Time"
 msgstr "Ημερομηνία & Ώρα Έναρξης"
 
-#: src/components/routes/welcome/index.tsx:234
+#: src/components/routes/welcome/index.tsx:235
 msgid "Start date is required"
 msgstr "Η ημερομηνία έναρξης είναι υποχρεωτική"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:36
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:70
-msgid "Start time of the event"
-msgstr "Ώρα έναρξης εκδήλωσης"
+#~ msgid "Start time of the event"
+#~ msgstr "Ώρα έναρξης εκδήλωσης"
 
 #: src/components/common/CheckoutQuestion/index.tsx:165
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:139
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:97
-#: src/components/routes/product-widget/CollectInformation/index.tsx:540
-#: src/components/routes/product-widget/CollectInformation/index.tsx:541
+#: src/components/routes/product-widget/CollectInformation/index.tsx:568
+#: src/components/routes/product-widget/CollectInformation/index.tsx:569
 msgid "State or Region"
 msgstr "Νομός ή Περιοχή"
 
@@ -8110,7 +8126,7 @@ msgstr "Τα στατιστικά βασίζονται στην ημερομην
 msgid "Status"
 msgstr "Κατάσταση"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:183
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:184
 msgid "Still handling refunds for your older transactions."
 msgstr "Ακόμα διαχείριση επιστροφών για τις παλαιότερες συναλλαγές σας."
 
@@ -8120,11 +8136,11 @@ msgstr "Διακοπή Υποκατάστασης"
 
 #: src/components/common/OrdersTable/index.tsx:384
 #: src/components/routes/admin/Dashboard/index.tsx:424
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:85
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:86
 msgid "Stripe"
 msgstr "Stripe"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:162
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:163
 msgid "Stripe Connect"
 msgstr "Stripe Connect"
 
@@ -8285,7 +8301,7 @@ msgstr "Επιτυχής ενημέρωση παραγγελίας"
 msgid "Successfully Updated Organizer"
 msgstr "Επιτυχής Ενημέρωση Διοργανωτή"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:74
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:75
 msgid "Successfully Updated Payment & Invoicing Settings"
 msgstr "Επιτυχής Ενημέρωση Ρυθμίσεων Πληρωμής & Τιμολόγησης"
 
@@ -8346,12 +8362,10 @@ msgstr "Σύνοψη"
 msgid "Summer Music Festival {0}"
 msgstr "Καλοκαιρινό Μουσικό Φεστιβάλ {0}"
 
-#: src/components/routes/welcome/index.tsx:354
+#: src/components/routes/welcome/index.tsx:355
 msgid "Summer Music Festival 2025"
 msgstr "Καλοκαιρινό Μουσικό Φεστιβάλ 2025"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:48
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:81
 #: src/components/routes/event/Settings/Sections/EmailSettings/GeneralEmailSettings.tsx:63
 msgid "Support Email"
 msgstr "Email Υποστήριξης"
@@ -8373,7 +8387,7 @@ msgstr "Προεπιλογή Συστήματος"
 msgid "T-shirt"
 msgstr "Μπλούζα"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:85
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:86
 msgid "Takes just a few minutes"
 msgstr "Διαρκεί μόνο λίγα λεπτά"
 
@@ -8398,11 +8412,11 @@ msgstr "Φόρος & Τέλη"
 msgid "Tax collected grouped by tax type and event"
 msgstr "Φόρος που συλλέχθηκε ανά τύπο φόρου και εκδήλωση"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:243
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:258
 msgid "Tax Details"
 msgstr "Λεπτομέρειες Φόρου"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:244
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:259
 msgid "Tax information to appear at the bottom of all invoices (e.g., VAT number, tax registration)"
 msgstr "Πληροφορίες φόρου για εμφάνιση στο κάτω μέρος όλων των τιμολογίων (π.χ., αριθμός ΦΠΑ, φορολογική εγγραφή)"
 
@@ -8442,7 +8456,7 @@ msgstr "Οι φόροι ρυθμίστηκαν"
 msgid "Taxes, Fees, Visibility, Sale Period, Product Highlight & Order Limits"
 msgstr "Φόροι, Τέλη, Ορατότητα, Περίοδος Πώλησης, Ανάδειξη Προϊόντος & Όρια Παραγγελίας"
 
-#: src/components/layouts/AuthLayout/index.tsx:56
+#: src/components/layouts/AuthLayout/index.tsx:57
 msgid "Team Management"
 msgstr "Διαχείριση Ομάδας"
 
@@ -8462,7 +8476,7 @@ msgstr "Πείτε στους ανθρώπους τι να περιμένουν 
 msgid "Tell us about your event"
 msgstr "Πείτε μας για την εκδήλωσή σας"
 
-#: src/components/routes/welcome/index.tsx:45
+#: src/components/routes/welcome/index.tsx:46
 msgid "Tell us about your organization. This information will be displayed on your event pages."
 msgstr "Πείτε μας για τον οργανισμό σας. Αυτές οι πληροφορίες θα εμφανίζονται στις σελίδες εκδηλώσεων."
 
@@ -8495,12 +8509,12 @@ msgstr "Το κείμενο μπορεί να είναι δύσκολο να δ�
 msgid "Thank you for attending!"
 msgstr "Σας ευχαριστούμε για τη συμμετοχή σας!"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:91
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:92
 msgid "Thanks for your support as we continue to grow and improve Hi.Events!"
 msgstr "Σας ευχαριστούμε για την υποστήριξη καθώς συνεχίζουμε να αναπτυσσόμαστε και να βελτιώνουμε το Hi.Events!"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:186
-#: src/components/routes/product-widget/SelectProducts/index.tsx:234
+#: src/components/routes/product-widget/SelectProducts/index.tsx:200
+#: src/components/routes/product-widget/SelectProducts/index.tsx:248
 msgid "That promo code is invalid"
 msgstr "Αυτός ο κωδικός προσφοράς δεν είναι έγκυρος"
 
@@ -8512,7 +8526,7 @@ msgstr "Το χρώμα φόντου της σελίδας. Όταν χρησι�
 msgid "The check-in list you are looking for does not exist."
 msgstr "Η λίστα check-in που αναζητάτε δεν υπάρχει."
 
-#: src/components/routes/welcome/index.tsx:212
+#: src/components/routes/welcome/index.tsx:213
 msgid "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 msgstr "Ο κωδικός θα λήξει σε 10 λεπτά. Ελέγξτε τον φάκελο spam εάν δεν βλέπετε το email."
 
@@ -8521,8 +8535,8 @@ msgid "The currency in which the fixed fee is defined. It will be converted to t
 msgstr "Το νόμισμα στο οποίο ορίζεται το σταθερό τέλος. Θα μετατραπεί στο νόμισμα παραγγελίας κατά το checkout."
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:30
-msgid "The currency of the order"
-msgstr "Το νόμισμα της παραγγελίας"
+#~ msgid "The currency of the order"
+#~ msgstr "Το νόμισμα της παραγγελίας"
 
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:75
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:118
@@ -8540,8 +8554,8 @@ msgstr "Η διεύθυνση email άλλαξε. Ο συμμετέχων θα �
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:40
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:74
-msgid "The event venue"
-msgstr "Ο χώρος εκδήλωσης"
+#~ msgid "The event venue"
+#~ msgstr "Ο χώρος εκδήλωσης"
 
 #: src/components/layouts/EventHomepage/EventNotAvailable/index.tsx:10
 #: src/components/layouts/EventHomepage/EventNotAvailable/index.tsx:12
@@ -8550,8 +8564,8 @@ msgstr "Η εκδήλωση που αναζητάτε δεν είναι διαθ
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:37
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:71
-msgid "The full event address"
-msgstr "Η πλήρης διεύθυνση εκδήλωσης"
+#~ msgid "The full event address"
+#~ msgstr "Η πλήρης διεύθυνση εκδήλωσης"
 
 #: src/components/modals/CancelOrderModal/index.tsx:77
 msgid "The full order amount will be refunded to the customer's original payment method."
@@ -8570,10 +8584,10 @@ msgid "The link you clicked is invalid."
 msgstr "Ο σύνδεσμος που κάνατε κλικ δεν είναι έγκυρος."
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:29
-msgid "The locale of the customer"
-msgstr "Η τοπική ρύθμιση του πελάτη"
+#~ msgid "The locale of the customer"
+#~ msgstr "Η τοπική ρύθμιση του πελάτη"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:508
+#: src/components/routes/product-widget/SelectProducts/index.tsx:522
 msgid "The maximum number of products for {0}is {1}"
 msgstr "Ο μέγιστος αριθμός προϊόντων για {0}είναι {1}"
 
@@ -8582,7 +8596,7 @@ msgstr "Ο μέγιστος αριθμός προϊόντων για {0}είνα
 msgid "The organizer you're looking for could not be found. The page may have been moved, deleted, or the URL might be incorrect."
 msgstr "Ο διοργανωτής που αναζητάτε δεν βρέθηκε. Η σελίδα μπορεί να μετακινήθηκε, διαγράφηκε ή το URL μπορεί να είναι λανθασμένο."
 
-#: src/components/common/ErrorDisplay/index.tsx:18
+#: src/components/common/ErrorDisplay/index.tsx:19
 msgid "The page you are looking for does not exist"
 msgstr "Η σελίδα που αναζητάτε δεν υπάρχει"
 
@@ -8637,11 +8651,11 @@ msgstr "Θέατρο"
 msgid "Theme & Colors"
 msgstr "Θέμα & Χρώματα"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:320
+#: src/components/routes/product-widget/SelectProducts/index.tsx:334
 msgid "There are no products available for this event"
 msgstr "Δεν υπάρχουν διαθέσιμα προϊόντα για αυτή την εκδήλωση"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:433
+#: src/components/routes/product-widget/SelectProducts/index.tsx:447
 msgid "There are no products available in this category"
 msgstr "Δεν υπάρχουν διαθέσιμα προϊόντα σε αυτή την κατηγορία"
 
@@ -8725,7 +8739,7 @@ msgstr "Αυτή η εκδήλωση έχει τελειώσει"
 msgid "This event is not published yet"
 msgstr "Αυτή η εκδήλωση δεν έχει δημοσιευτεί ακόμα"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:152
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:158
 msgid "This information will be shown on the payment page, order summary page, and order confirmation email."
 msgstr "Αυτές οι πληροφορίες θα εμφανίζονται στη σελίδα πληρωμής, στη σύνοψη παραγγελίας και στο email επιβεβαίωσης."
 
@@ -8782,7 +8796,7 @@ msgstr "Αυτή η παραγγελία έχει ήδη επιστραφεί."
 msgid "This order has been cancelled."
 msgstr "Αυτή η παραγγελία έχει ακυρωθεί."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:316
+#: src/components/routes/product-widget/CollectInformation/index.tsx:340
 msgid "This order has expired. Please start again."
 msgstr "Αυτή η παραγγελία έχει λήξει. Παρακαλώ ξεκινήστε από την αρχή."
 
@@ -8798,11 +8812,11 @@ msgstr "Αυτή η παραγγελία έχει ολοκληρωθεί."
 msgid "This order page is no longer available."
 msgstr "Αυτή η σελίδα παραγγελίας δεν είναι πλέον διαθέσιμη."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:329
+#: src/components/routes/product-widget/CollectInformation/index.tsx:353
 msgid "This order was abandoned. You can start a new order anytime."
 msgstr "Αυτή η παραγγελία εγκαταλείφθηκε. Μπορείτε να ξεκινήσετε νέα παραγγελία ανά πάσα στιγμή."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:359
+#: src/components/routes/product-widget/CollectInformation/index.tsx:383
 msgid "This order was cancelled. You can start a new order anytime."
 msgstr "Αυτή η παραγγελία ακυρώθηκε. Μπορείτε να ξεκινήσετε νέα παραγγελία ανά πάσα στιγμή."
 
@@ -8863,9 +8877,6 @@ msgstr "Αυτό δεν θα είναι ορατό στους πελάτες, α
 msgid "ticket"
 msgstr "εισιτήριο"
 
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-#: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:276
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:482
 #: src/components/forms/ProductForm/index.tsx:139
@@ -8898,12 +8909,12 @@ msgid "Ticket for"
 msgstr "Εισιτήριο για"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
-msgid "Ticket holder's email"
-msgstr "Email κατόχου εισιτηρίου"
+#~ msgid "Ticket holder's email"
+#~ msgstr "Email κατόχου εισιτηρίου"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:54
-msgid "Ticket holder's name"
-msgstr "Όνομα κατόχου εισιτηρίου"
+#~ msgid "Ticket holder's name"
+#~ msgstr "Όνομα κατόχου εισιτηρίου"
 
 #: src/components/common/MessageList/index.tsx:30
 msgid "Ticket holders"
@@ -8923,8 +8934,8 @@ msgid "Ticket Logo"
 msgstr "Λογότυπο Εισιτηρίου"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-msgid "Ticket Name"
-msgstr "Όνομα Εισιτηρίου"
+#~ msgid "Ticket Name"
+#~ msgstr "Όνομα Εισιτηρίου"
 
 #: src/components/routes/product-widget/AttendeeProductAndInformation/index.tsx:22
 msgid "Ticket Not Found"
@@ -8943,10 +8954,10 @@ msgid "Ticket price"
 msgstr "Τιμή εισιτηρίου"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
-msgid "Ticket Price"
-msgstr "Τιμή Εισιτηρίου"
+#~ msgid "Ticket Price"
+#~ msgstr "Τιμή Εισιτηρίου"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:501
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:509
 msgid "Ticket resent successfully"
 msgstr "Το εισιτήριο εστάλη ξανά επιτυχώς"
 
@@ -8956,8 +8967,8 @@ msgid "Ticket Type"
 msgstr "Τύπος Εισιτηρίου"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:60
-msgid "Ticket URL"
-msgstr "URL Εισιτηρίου"
+#~ msgid "Ticket URL"
+#~ msgstr "URL Εισιτηρίου"
 
 #: src/components/layouts/Event/index.tsx:110
 msgid "Ticketing & Sales"
@@ -9023,11 +9034,11 @@ msgstr "Φορές Χρήσης"
 #: src/components/forms/OrganizerForm/index.tsx:59
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:82
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:140
-#: src/components/routes/auth/AcceptInvitation/index.tsx:119
+#: src/components/routes/auth/AcceptInvitation/index.tsx:120
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:124
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:125
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:327
-#: src/components/routes/profile/ManageProfile/index.tsx:187
+#: src/components/routes/profile/ManageProfile/index.tsx:188
 msgid "Timezone"
 msgstr "Ζώνη Ώρας"
 
@@ -9047,7 +9058,7 @@ msgstr "Για επεξεργασία ρυθμίσεων, μεταβείτε σ�
 msgid "To increase your limits, contact us at"
 msgstr "Για να αυξήσετε τα όριά σας, επικοινωνήστε μαζί μας στο"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:662
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:663
 msgid "To receive credit card payments, you need to connect your Stripe account. Stripe is our payment processing partner that ensures secure transactions and timely payouts."
 msgstr "Για να λαμβάνετε πληρωμές με κάρτα, πρέπει να συνδέσετε τον λογαριασμό Stripe. Το Stripe είναι ο εταίρος επεξεργασίας πληρωμών που διασφαλίζει ασφαλείς συναλλαγές."
 
@@ -9074,8 +9085,8 @@ msgid "Total Accounts"
 msgstr "Σύνολο Λογαριασμών"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:22
-msgid "Total amount paid"
-msgstr "Συνολικό ποσό που καταβλήθηκε"
+#~ msgid "Total amount paid"
+#~ msgstr "Συνολικό ποσό που καταβλήθηκε"
 
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:35
 msgid "Total Attendees"
@@ -9145,7 +9156,7 @@ msgstr "Σύνολο Προβολών"
 msgid "Track account growth and performance by attribution source"
 msgstr "Παρακολούθηση ανάπτυξης λογαριασμού και απόδοσης ανά πηγή"
 
-#: src/components/layouts/AuthLayout/index.tsx:42
+#: src/components/layouts/AuthLayout/index.tsx:43
 msgid "Track sales, revenue, and attendance with detailed reports"
 msgstr "Παρακολούθηση πωλήσεων, εσόδων και παρουσίας με αναλυτικές αναφορές"
 
@@ -9154,26 +9165,30 @@ msgstr "Παρακολούθηση πωλήσεων, εσόδων και παρ�
 msgid "Tracking & Analytics"
 msgstr "Παρακολούθηση & Αναλυτικά"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:264
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:265
 msgid "Transaction Fee:"
 msgstr "Χρέωση Συναλλαγής:"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:31
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:65
-msgid "True if offline payment"
-msgstr "Αληθές αν είναι πληρωμή εκτός σύνδεσης"
+#~ msgid "True if offline payment"
+#~ msgstr "Αληθές αν είναι πληρωμή εκτός σύνδεσης"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:28
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:63
-msgid "True if payment pending"
-msgstr "Αληθές αν η πληρωμή εκκρεμεί"
+#~ msgid "True if payment pending"
+#~ msgstr "Αληθές αν η πληρωμή εκκρεμεί"
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:91
+msgid "Try again"
+msgstr ""
 
 #: src/components/routes/auth/Login/index.tsx:141
 #: src/components/routes/my-tickets/index.tsx:183
 msgid "Try another email"
 msgstr "Δοκιμάστε άλλο email"
 
-#: src/components/common/PoweredByFooter/index.tsx:55
+#: src/components/common/PoweredByFooter/index.tsx:63
 msgid "Try Hi.Events Free"
 msgstr "Δοκιμάστε το Hi.Events Δωρεάν"
 
@@ -9207,8 +9222,8 @@ msgid "Type \"delete\" to confirm"
 msgstr "Πληκτρολογήστε \"delete\" για επιβεβαίωση"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:58
-msgid "Type of ticket"
-msgstr "Τύπος εισιτηρίου"
+#~ msgid "Type of ticket"
+#~ msgstr "Τύπος εισιτηρίου"
 
 #: src/components/routes/event/HomepageDesigner/index.tsx:248
 #: src/components/routes/organizer/OrganizerHomepageDesigner/index.tsx:280
@@ -9228,7 +9243,7 @@ msgstr "Αδύνατο check-out συμμετέχοντα"
 msgid "Unable to create product. Please check the your details"
 msgstr "Αδύνατη δημιουργία προϊόντος. Ελέγξτε τα στοιχεία σας"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:171
+#: src/components/routes/product-widget/SelectProducts/index.tsx:185
 msgid "Unable to create product. Please check your details"
 msgstr "Αδύνατη δημιουργία προϊόντος. Ελέγξτε τα στοιχεία σας"
 
@@ -9261,8 +9276,8 @@ msgid "Unique Customers"
 msgstr "Μοναδικοί Πελάτες"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:21
-msgid "Unique order reference"
-msgstr "Μοναδική αναφορά παραγγελίας"
+#~ msgid "Unique order reference"
+#~ msgstr "Μοναδική αναφορά παραγγελίας"
 
 #: src/components/routes/event/Settings/Sections/LocationSettings/index.tsx:153
 #: src/components/routes/organizer/Settings/Sections/AddressSettings/index.tsx:111
@@ -9292,7 +9307,7 @@ msgstr "Άγνωστος Συμμετέχων"
 msgid "Unlimited"
 msgstr "Απεριόριστο"
 
-#: src/components/routes/product-widget/SelectProducts/index.tsx:471
+#: src/components/routes/product-widget/SelectProducts/index.tsx:485
 msgid "Unlimited available"
 msgstr "Απεριόριστα διαθέσιμα"
 
@@ -9336,11 +9351,11 @@ msgstr "Ενημέρωση Συνεργάτη"
 msgid "Update event name, description and dates"
 msgstr "Ενημέρωση ονόματος εκδήλωσης, περιγραφής και ημερομηνιών"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:214
+#: src/components/routes/profile/ManageProfile/index.tsx:215
 msgid "Update profile"
 msgstr "Ενημέρωση προφίλ"
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:170
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:171
 msgid "Upgrade Available"
 msgstr "Διαθέσιμη Αναβάθμιση"
 
@@ -9453,7 +9468,7 @@ msgstr "Οι χρήστες μπορούν να αλλάξουν email στις 
 #: src/components/routes/account/ManageAccount/sections/AccountSettings/index.tsx:83
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:125
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:126
-#: src/components/routes/profile/ManageProfile/index.tsx:188
+#: src/components/routes/profile/ManageProfile/index.tsx:189
 msgid "UTC"
 msgstr "UTC"
 
@@ -9572,7 +9587,7 @@ msgstr "Η υπηρεσία επαλήθευσης ΦΠΑ δεν είναι πρ
 msgid "Venue Name"
 msgstr "Όνομα Χώρου"
 
-#: src/components/routes/welcome/index.tsx:160
+#: src/components/routes/welcome/index.tsx:161
 msgid "Verification code"
 msgstr "Κωδικός επαλήθευσης"
 
@@ -9581,7 +9596,7 @@ msgstr "Κωδικός επαλήθευσης"
 msgid "Verified"
 msgstr "Επαληθευμένο"
 
-#: src/components/routes/welcome/index.tsx:188
+#: src/components/routes/welcome/index.tsx:189
 msgid "Verify Email"
 msgstr "Επαλήθευση Email"
 
@@ -9589,7 +9604,7 @@ msgstr "Επαλήθευση Email"
 msgid "Verify your email"
 msgstr "Επαληθεύστε το email σας"
 
-#: src/components/routes/welcome/index.tsx:188
+#: src/components/routes/welcome/index.tsx:189
 msgid "Verifying..."
 msgstr "Επαλήθευση..."
 
@@ -9662,7 +9677,7 @@ msgid "View Order"
 msgstr "Προβολή Παραγγελίας"
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:96
-#: src/components/routes/product-widget/CollectInformation/index.tsx:351
+#: src/components/routes/product-widget/CollectInformation/index.tsx:375
 msgid "View Order Details"
 msgstr "Προβολή Λεπτομερειών Παραγγελίας"
 
@@ -9697,6 +9712,10 @@ msgstr "Λίστα check-in VIP"
 msgid "VIP Ticket"
 msgstr "Εισιτήριο VIP"
 
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:111
+msgid "Visa & Mastercard"
+msgstr ""
+
 #: src/components/forms/ProductForm/index.tsx:464
 msgid "Visibility"
 msgstr "Ορατότητα"
@@ -9716,7 +9735,7 @@ msgstr "VK"
 msgid "Waiting"
 msgstr "Αναμονή"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:338
+#: src/components/routes/product-widget/CollectInformation/index.tsx:362
 msgid "Waiting for payment"
 msgstr "Αναμονή πληρωμής"
 
@@ -9731,7 +9750,7 @@ msgstr "Λίστα Αναμονής"
 msgid "Waitlist Enabled"
 msgstr "Λίστα Αναμονής Ενεργή"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:373
+#: src/components/routes/product-widget/CollectInformation/index.tsx:397
 msgid "Waitlist offer expired"
 msgstr "Η προσφορά λίστας αναμονής έληξε"
 
@@ -9739,9 +9758,14 @@ msgstr "Η προσφορά λίστας αναμονής έληξε"
 msgid "Warning: This is the system default configuration. Changes will affect all accounts that don't have a specific configuration assigned."
 msgstr "Προειδοποίηση: Αυτή είναι η προεπιλεγμένη ρύθμιση συστήματος. Οι αλλαγές θα επηρεάσουν όλους τους λογαριασμούς."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:89
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:95
 msgid "We could not process your payment. Please try again or contact support."
 msgstr "Δεν μπορέσαμε να επεξεργαστούμε την πληρωμή σας. Δοκιμάστε ξανά ή επικοινωνήστε με την υποστήριξη."
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:68
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:81
+msgid "We could not start your Selcom payment. Please try again."
+msgstr ""
 
 #: src/components/common/ProductsTable/SortableCategory/index.tsx:53
 msgid "We couldn't delete the category. Please try again."
@@ -9755,7 +9779,7 @@ msgstr "Δεν βρέθηκαν παραγγελίες συνδεδεμένες 
 msgid "We couldn't find any tickets matching {0}"
 msgstr "Δεν βρέθηκαν εισιτήρια που να αντιστοιχούν στο {0}"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:543
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:551
 msgid "We couldn't find the order you're looking for. The link may have expired or the order details may have changed."
 msgstr "Δεν βρέθηκε η παραγγελία. Ο σύνδεσμος μπορεί να έχει λήξει ή τα στοιχεία να άλλαξαν."
 
@@ -9763,7 +9787,7 @@ msgstr "Δεν βρέθηκε η παραγγελία. Ο σύνδεσμος μ�
 msgid "We couldn't find the ticket you're looking for. The link may have expired or the ticket details may have changed."
 msgstr "Δεν βρέθηκε το εισιτήριο. Ο σύνδεσμος μπορεί να έχει λήξει ή τα στοιχεία να άλλαξαν."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:376
+#: src/components/routes/product-widget/CollectInformation/index.tsx:400
 msgid "We couldn't find this order. It may have been removed."
 msgstr "Δεν βρέθηκε αυτή η παραγγελία. Μπορεί να έχει αφαιρεθεί."
 
@@ -9775,7 +9799,7 @@ msgstr "Δεν μπορέσαμε να φορτώσουμε τα δεδομέν�
 msgid "We couldn't reorder the categories. Please try again."
 msgstr "Δεν μπορέσαμε να αναδιατάξουμε τις κατηγορίες. Παρακαλώ δοκιμάστε ξανά."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:388
+#: src/components/routes/product-widget/CollectInformation/index.tsx:412
 msgid "We hit a snag loading this page. Please try again."
 msgstr "Παρουσιάστηκε πρόβλημα κατά τη φόρτωση αυτής της σελίδας. Παρακαλώ δοκιμάστε ξανά."
 
@@ -9796,7 +9820,11 @@ msgstr "Προτείνουμε διαστάσεις 400px x 400px, μέγιστ�
 msgid "We use cookies to help us understand how the site is used and to improve your experience."
 msgstr "Χρησιμοποιούμε cookies για να κατανοήσουμε πώς χρησιμοποιείται ο ιστότοπος και να βελτιώσουμε την εμπειρία σας."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:100
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:88
+msgid "We were unable to confirm your payment."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:106
 msgid "We were unable to confirm your payment. Please try again or contact support."
 msgstr "Δεν μπορέσαμε να επιβεβαιώσουμε την πληρωμή σας. Δοκιμάστε ξανά ή επικοινωνήστε με την υποστήριξη."
 
@@ -9808,7 +9836,7 @@ msgstr "Δεν μπορέσαμε να επαληθεύσουμε τον αρι�
 msgid "We'll notify you by email if a spot becomes available for {productDisplayName}."
 msgstr "Θα σας ειδοποιήσουμε μέσω email εάν διατεθεί θέση για {productDisplayName}."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:428
+#: src/components/routes/product-widget/CollectInformation/index.tsx:452
 msgid "We'll send your tickets to this email"
 msgstr "Θα σας στείλουμε τα εισιτήρια σε αυτό το email"
 
@@ -9816,11 +9844,15 @@ msgstr "Θα σας στείλουμε τα εισιτήρια σε αυτό τ�
 msgid "We'll validate your VAT number in the background. If there are any issues, we'll let you know."
 msgstr "Θα επαληθεύσουμε τον αριθμό ΦΠΑ σε παρασκήνιο. Εάν υπάρχουν προβλήματα, θα σας ενημερώσουμε."
 
-#: src/components/routes/product-widget/PaymentReturn/index.tsx:91
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:80
+msgid "We're confirming your payment with Selcom. This should only take a few moments..."
+msgstr ""
+
+#: src/components/routes/product-widget/PaymentReturn/index.tsx:97
 msgid "We're processing your order. Please wait..."
 msgstr "Επεξεργαζόμαστε την παραγγελία σας. Παρακαλώ περιμένετε..."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:74
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:75
 msgid "We've officially moved our headquarters to Ireland 🇮🇪. As part of this transition, we're now using Stripe Ireland instead of Stripe Canada. To keep your payouts running smoothly, you'll need to reconnect your Stripe account."
 msgstr "Μετακινήσαμε τα κεντρικά μας στην Ιρλανδία 🇮🇪. Στο πλαίσιο αυτής της μετάβασης, χρησιμοποιούμε Stripe Ιρλανδίας. Θα πρέπει να επανασυνδέσετε τον λογαριασμό Stripe σας."
 
@@ -9828,7 +9860,7 @@ msgstr "Μετακινήσαμε τα κεντρικά μας στην Ιρλα�
 msgid "We've relocated our headquarters to Ireland. As a result, we need you to reconnect your Stripe account. This quick process takes just a few minutes. Your sales and existing data remain completely unaffected."
 msgstr "Μετακινήσαμε τα κεντρικά μας στην Ιρλανδία. Ως αποτέλεσμα, πρέπει να επανασυνδέσετε τον λογαριασμό Stripe σας. Αυτή η διαδικασία διαρκεί λίγα λεπτά. Τα δεδομένα σας παραμένουν ανεπηρέαστα."
 
-#: src/components/routes/welcome/index.tsx:146
+#: src/components/routes/welcome/index.tsx:147
 msgid "We've sent a 5-digit verification code to:"
 msgstr "Στείλαμε κωδικό επαλήθευσης 5 ψηφίων στο:"
 
@@ -9884,7 +9916,7 @@ msgstr "Εβδομάδα"
 msgid "Weibo"
 msgstr "Weibo"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:77
+#: src/components/routes/auth/AcceptInvitation/index.tsx:78
 msgid "Welcome aboard! Please login to continue."
 msgstr "Καλώς ήρθατε! Παρακαλώ συνδεθείτε για να συνεχίσετε."
 
@@ -9896,11 +9928,11 @@ msgstr "Καλώς ήρθατε ξανά"
 msgid "Welcome back{0} 👋"
 msgstr "Καλώς ήρθατε πίσω{0} 👋"
 
-#: src/components/routes/welcome/index.tsx:474
+#: src/components/routes/welcome/index.tsx:475
 msgid "Welcome to {0}, {1} 👋"
 msgstr "Καλώς ήρθατε στο {0}, {1} 👋"
 
-#: src/components/routes/events/Dashboard/index.tsx:87
+#: src/components/routes/events/Dashboard/index.tsx:88
 msgid "Welcome to {0}, here's a listing of all your events"
 msgstr "Καλώς ήρθατε στο {0}, εδώ είναι η λίστα όλων των εκδηλώσεών σας"
 
@@ -9928,7 +9960,7 @@ msgstr "Σε ποια προϊόντα πρέπει να ισχύει αυτή �
 msgid "What time will you be arriving?"
 msgstr "Τι ώρα θα φτάσετε;"
 
-#: src/components/routes/welcome/index.tsx:312
+#: src/components/routes/welcome/index.tsx:313
 msgid "What type of event?"
 msgstr "Τι τύπος εκδήλωσης;"
 
@@ -10028,7 +10060,7 @@ msgstr "Όταν οι πελάτες αγοράζουν εισιτήρια, οι
 msgid "When enabled, buyers can copy their own name and email onto all attendees at once. Turn this off to remove the \"All attendees\" option; buyers can still copy to the first attendee, and the rest must be entered individually."
 msgstr "Όταν είναι ενεργοποιημένο, οι αγοραστές μπορούν να αντιγράψουν το όνομα και το email τους σε όλους τους συμμετέχοντες ταυτόχρονα. Απενεργοποιήστε το για να αφαιρέσετε την επιλογή \"Όλοι οι συμμετέχοντες\"· οι αγοραστές μπορούν ακόμα να αντιγράψουν τα στοιχεία στον πρώτο συμμετέχοντα, ενώ οι υπόλοιποι πρέπει να εισαχθούν μεμονωμένα."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:182
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:197
 msgid "When enabled, invoices will be generated for ticket orders. Invoices will sent along with the order confirmation email. Attendees can also download their invoices from the order confirmation page."
 msgstr "Όταν είναι ενεργό, θα δημιουργούνται τιμολόγια για παραγγελίες εισιτηρίων. Τα τιμολόγια αποστέλλονται με το email επιβεβαίωσης."
 
@@ -10044,7 +10076,7 @@ msgstr "Όταν είναι ενεργό, νέες εκδηλώσεις θα ε�
 msgid "When enabled, no application fees will be charged on Stripe Connect transactions. Use this for countries where application fees are not supported."
 msgstr "Όταν είναι ενεργό, δεν θα χρεώνονται χρεώσεις εφαρμογής σε συναλλαγές Stripe Connect."
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:141
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:147
 msgid "When offline payments are enabled, users will be able to complete their orders and receive their tickets. Their tickets will clearly indicate the order is not paid, and the check-in tool will notify the check-in staff if an order requires payment."
 msgstr "Όταν οι πληρωμές εκτός σύνδεσης είναι ενεργές, οι χρήστες μπορούν να ολοκληρώσουν παραγγελίες και να λάβουν εισιτήρια με ένδειξη μη πληρωμένης παραγγελίας."
 
@@ -10089,7 +10121,7 @@ msgstr "Εργασία"
 #: src/components/modals/JoinWaitlistModal/index.tsx:188
 #: src/components/modals/ManageAttendeeModal/index.tsx:231
 #: src/components/modals/ManageOrderModal/index.tsx:175
-#: src/components/routes/auth/Register/index.tsx:137
+#: src/components/routes/auth/Register/index.tsx:138
 msgid "Working..."
 msgstr "Επεξεργασία..."
 
@@ -10193,7 +10225,7 @@ msgstr "Δεν μπορείτε να επιστρέψετε χειροκίνητ
 msgid "You have access to multiple accounts. Please choose one to continue."
 msgstr "Έχετε πρόσβαση σε πολλούς λογαριασμούς. Παρακαλώ επιλέξτε έναν για να συνεχίσετε."
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:58
+#: src/components/routes/auth/AcceptInvitation/index.tsx:59
 msgid "You have already accepted this invitation. Please login to continue."
 msgstr "Έχετε ήδη αποδεχτεί αυτή την πρόσκληση. Παρακαλώ συνδεθείτε για να συνεχίσετε."
 
@@ -10225,7 +10257,7 @@ msgstr "Πρέπει να αναγνωρίσετε τις ευθύνες σας 
 msgid "You must agree to receive messages"
 msgstr "Πρέπει να συμφωνήσετε να λαμβάνετε μηνύματα"
 
-#: src/components/routes/auth/AcceptInvitation/index.tsx:34
+#: src/components/routes/auth/AcceptInvitation/index.tsx:35
 msgid "You must agree to the terms and conditions"
 msgstr "Πρέπει να συμφωνήσετε με τους όρους και προϋποθέσεις"
 
@@ -10249,7 +10281,7 @@ msgstr "Πρέπει να επαληθεύσετε το email λογαριασμ
 msgid "You need to verify your account email before you can send messages."
 msgstr "Πρέπει να επαληθεύσετε το email λογαριασμού πριν στείλετε μηνύματα."
 
-#: src/components/layouts/AuthLayout/index.tsx:62
+#: src/components/layouts/AuthLayout/index.tsx:63
 msgid "You own 100% of your attendee data, always"
 msgstr "Διατηρείτε 100% ιδιοκτησία των δεδομένων συμμετεχόντων, πάντα"
 
@@ -10257,9 +10289,13 @@ msgstr "Διατηρείτε 100% ιδιοκτησία των δεδομένων
 msgid "You receive"
 msgstr "Λαμβάνετε"
 
-#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:143
+#: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:149
 msgid "You will have to mark an order as paid manually. This can be done on the manage order page."
 msgstr "Θα πρέπει να σημάνετε χειροκίνητα παραγγελία ως πληρωμένη. Αυτό μπορεί να γίνει στη σελίδα διαχείρισης παραγγελίας."
+
+#: src/components/routes/product-widget/Payment/PaymentMethods/Selcom/index.tsx:96
+msgid "You'll be taken to Selcom's secure checkout to complete your payment with mobile money or a debit/credit card. Once payment is confirmed you'll be brought back to your order."
+msgstr ""
 
 #: src/components/modals/CreateCheckInListModal/index.tsx:56
 msgid "You'll need a ticket before you can create a check-in list."
@@ -10273,7 +10309,7 @@ msgstr "Χρειάζεστε προϊόν πριν δημιουργήσετε α
 msgid "You'll need at least one product to get started. Free, paid or let the user decide what to pay."
 msgstr "Χρειάζεστε τουλάχιστον ένα προϊόν για να ξεκινήσετε. Δωρεάν, επί πληρωμή ή αφήστε τον χρήστη να αποφασίσει."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:182
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:183
 msgid "You're all set! Your payments are being processed smoothly."
 msgstr "Όλα έτοιμα! Οι πληρωμές σας επεξεργάζονται ομαλά."
 
@@ -10285,7 +10321,7 @@ msgstr "Θα πάτε στο {0}!"
 msgid "You're on the waitlist!"
 msgstr "Είστε στη λίστα αναμονής!"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:411
+#: src/components/routes/product-widget/CollectInformation/index.tsx:435
 msgid "You've been offered a spot!"
 msgstr "Σας προσφέρθηκε μια θέση!"
 
@@ -10321,7 +10357,7 @@ msgstr "Η λίστα check-in δημιουργήθηκε επιτυχώς. Μο
 msgid "Your current order will be lost."
 msgstr "Η τρέχουσα παραγγελία σας θα χαθεί."
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:425
+#: src/components/routes/product-widget/CollectInformation/index.tsx:449
 msgid "Your Details"
 msgstr "Τα Στοιχεία σας"
 
@@ -10329,7 +10365,7 @@ msgstr "Τα Στοιχεία σας"
 msgid "Your Email"
 msgstr "Το Email σας"
 
-#: src/components/routes/profile/ManageProfile/index.tsx:128
+#: src/components/routes/profile/ManageProfile/index.tsx:129
 msgid "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 msgstr "Το αίτημα αλλαγής email σε <0>{0}</0> εκκρεμεί. Ελέγξτε το email σας για επιβεβαίωση"
 
@@ -10341,7 +10377,7 @@ msgstr "Η εκδήλωσή σας είναι δημοσιευμένη!"
 msgid "Your event must be live before you can sell tickets to attendees."
 msgstr "Η εκδήλωσή σας πρέπει να είναι δημοσιευμένη πριν μπορέσετε να πουλήσετε εισιτήρια."
 
-#: src/components/layouts/AuthLayout/index.tsx:47
+#: src/components/layouts/AuthLayout/index.tsx:48
 msgid "Your logo, colors, and style on every page"
 msgstr "Το λογότυπο, τα χρώματα και το στυλ σας σε κάθε σελίδα"
 
@@ -10369,7 +10405,7 @@ msgstr "Ο νέος κωδικός πρέπει να έχει τουλάχιστ
 msgid "Your Order"
 msgstr "Η Παραγγελία σας"
 
-#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:578
+#: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:586
 msgid "Your order details have been updated. A confirmation email has been sent to the new email address."
 msgstr "Τα στοιχεία παραγγελίας ενημερώθηκαν. Στάλθηκε email επιβεβαίωσης στη νέα διεύθυνση."
 
@@ -10398,7 +10434,7 @@ msgid "Your organizer address"
 msgstr "Η διεύθυνση του διοργανωτή σας"
 
 #: src/components/routes/auth/Login/index.tsx:99
-#: src/components/routes/auth/Register/index.tsx:113
+#: src/components/routes/auth/Register/index.tsx:114
 msgid "Your password"
 msgstr "Ο κωδικός σας"
 
@@ -10409,6 +10445,10 @@ msgstr "Η πληρωμή σας επεξεργάζεται."
 #: src/components/common/InlineOrderSummary/index.tsx:217
 msgid "Your payment is protected with bank-level encryption"
 msgstr "Η πληρωμή σας προστατεύεται με κρυπτογράφηση τραπεζικού επιπέδου"
+
+#: src/components/routes/product-widget/PaymentReturn/SelcomPaymentReturn.tsx:69
+msgid "Your payment was cancelled or could not be completed. Please try again."
+msgstr ""
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:66
 msgid "Your payment was not successful, please try again."
@@ -10426,12 +10466,12 @@ msgstr "Το Πλάνο σας"
 msgid "Your refund is processing."
 msgstr "Η επιστροφή σας επεξεργάζεται."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:179
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:180
 msgid "Your Stripe account is connected and processing payments."
 msgstr "Ο λογαριασμός Stripe είναι συνδεδεμένος και επεξεργάζεται πληρωμές."
 
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:396
-#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:633
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:397
+#: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:634
 msgid "Your Stripe account is connected and ready to process payments."
 msgstr "Ο λογαριασμός Stripe είναι συνδεδεμένος και έτοιμος να επεξεργαστεί πληρωμές."
 
@@ -10439,7 +10479,7 @@ msgstr "Ο λογαριασμός Stripe είναι συνδεδεμένος κ�
 msgid "Your ticket for"
 msgstr "Το εισιτήριό σας για"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:349
+#: src/components/routes/product-widget/CollectInformation/index.tsx:373
 msgid "Your tickets have been confirmed."
 msgstr "Τα εισιτήριά σας επιβεβαιώθηκαν."
 
@@ -10451,7 +10491,7 @@ msgstr "Ο αριθμός ΦΠΑ σας είναι σε ουρά για επαλ
 msgid "Your VAT number will be validated when you save"
 msgstr "Ο αριθμός ΦΠΑ σας θα επαληθευτεί όταν αποθηκεύσετε"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:375
+#: src/components/routes/product-widget/CollectInformation/index.tsx:399
 msgid "Your waitlist offer has expired and we were unable to complete your order. Please rejoin the waitlist to be notified when more spots become available."
 msgstr "Η προσφορά λίστας αναμονής έληξε. Παρακαλώ εγγραφείτε ξανά για να ειδοποιηθείτε."
 
@@ -10459,7 +10499,7 @@ msgstr "Η προσφορά λίστας αναμονής έληξε. Παρακ
 msgid "YouTube"
 msgstr "YouTube"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:549
+#: src/components/routes/product-widget/CollectInformation/index.tsx:577
 msgid "ZIP / Postal Code"
 msgstr "ΤΚ / Ταχυδρομικός Κωδικός"
 
@@ -10469,6 +10509,6 @@ msgstr "ΤΚ / Ταχυδρομικός Κωδικός"
 msgid "Zip or Postal Code"
 msgstr "ΤΚ ή Ταχυδρομικός Κωδικός"
 
-#: src/components/routes/product-widget/CollectInformation/index.tsx:550
+#: src/components/routes/product-widget/CollectInformation/index.tsx:578
 msgid "ZIP or Postal Code"
 msgstr "ΤΚ ή Ταχυδρομικός Κωδικός"

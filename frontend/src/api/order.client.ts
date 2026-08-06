@@ -5,6 +5,8 @@ import {
     IdParam,
     Order,
     QueryFilters,
+    SelcomCheckout,
+    SelcomPaymentStatusResponse,
     StripePaymentIntent
 } from "../types.ts";
 import {api} from "./client.ts";
@@ -48,6 +50,10 @@ export interface ProductFormPayload {
     promo_code: string | null,
     affiliate_code?: string | null,
     session_identifier?: string,
+}
+
+export interface CreateSelcomCheckoutPayload {
+    phone?: string | null,
 }
 
 export interface RefundOrderPayload {
@@ -151,6 +157,21 @@ export const orderClientPublic = {
             public_key: string,
             stripe_platform?: string,
         }>(`events/${eventId}/order/${orderShortId}/stripe/payment_intent`);
+        return response.data;
+    },
+
+    createSelcomCheckout: async (eventId: IdParam, orderShortId: IdParam, payload: CreateSelcomCheckoutPayload = {}) => {
+        const response = await publicApi.post<SelcomCheckout>(
+            `events/${eventId}/order/${orderShortId}/selcom/checkout`,
+            payload,
+        );
+        return response.data;
+    },
+
+    getSelcomPaymentStatus: async (eventId: IdParam, orderShortId: IdParam) => {
+        const response = await publicApi.get<SelcomPaymentStatusResponse>(
+            `events/${eventId}/order/${orderShortId}/selcom/status`,
+        );
         return response.data;
     },
 

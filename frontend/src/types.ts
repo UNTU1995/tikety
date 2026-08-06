@@ -184,7 +184,7 @@ export interface Image {
 
 export type ImageType = 'EVENT_COVER' | 'EDITOR_IMAGE' | 'ORGANIZER_LOGO' | 'ORGANIZER_COVER' | 'ORGANIZER_IMAGE' | 'TICKET_LOGO';
 
-export type PaymentProvider = 'STRIPE' | 'OFFLINE';
+export type PaymentProvider = 'STRIPE' | 'SELCOM' | 'OFFLINE';
 
 export type AttendeeDetailsCollectionMethod = 'PER_TICKET' | 'PER_ORDER';
 
@@ -692,6 +692,17 @@ export interface StripePaymentIntent {
     status: string;
     paymentIntentId: string;
     amount: number;
+}
+
+export type SelcomPaymentStatus = 'PENDING' | 'COMPLETED' | 'CANCELLED';
+
+export interface SelcomCheckout {
+    payment_gateway_url: string;
+    selcom_order_id: string;
+}
+
+export interface SelcomPaymentStatusResponse {
+    payment_status: SelcomPaymentStatus;
 }
 
 export interface Question {

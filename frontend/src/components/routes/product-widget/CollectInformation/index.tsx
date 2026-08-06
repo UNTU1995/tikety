@@ -35,6 +35,7 @@ import {trackEvent, AnalyticsEvents} from "../../../../utilites/analytics.ts";
 import {clearWaitlistJoinedForEvent} from "../../../../hooks/useWaitlistJoined.ts";
 import {useCheckoutPrefill, CheckoutPrefill} from "../../../../hooks/useCheckoutPrefill.ts";
 
+import {BRAND_APP_NAME} from "../../../../constants/brand.ts";
 const LoadingSkeleton = () =>
     (
         <CheckoutContent>
@@ -752,7 +753,7 @@ export const CollectInformation = () => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                 >
-                                    {getConfig('VITE_APP_NAME', 'Hi.Events')} Terms of Service
+                                    {getConfig('VITE_APP_NAME', BRAND_APP_NAME)} Terms of Service
                                 </a>
                             </Trans>
                         </p>

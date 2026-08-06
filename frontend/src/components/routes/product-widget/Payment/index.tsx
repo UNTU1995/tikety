@@ -4,9 +4,10 @@ import {useGetEventPublic} from "../../../../queries/useGetEventPublic.ts";
 import {CheckoutContent} from "../../../layouts/Checkout/CheckoutContent";
 import {StripePaymentMethod} from "./PaymentMethods/Stripe";
 import {OfflinePaymentMethod} from "./PaymentMethods/Offline";
-import {Event} from "../../../../types.ts";
+import {SelcomPaymentMethod} from "./PaymentMethods/Selcom";
+import {Event, PaymentProvider} from "../../../../types.ts";
 import {Button, Group, Text} from "@mantine/core";
-import {IconBuildingBank, IconLock, IconWallet} from "@tabler/icons-react";
+import {IconBuildingBank, IconDeviceMobile, IconLock, IconWallet} from "@tabler/icons-react";
 import {formatCurrency} from "../../../../utilites/currency.ts";
 import {t, Trans} from "@lingui/macro";
 import {useGetOrderPublic} from "../../../../queries/useGetOrderPublic.ts";
@@ -28,30 +29,47 @@ const Payment = () => {
     const isLoading = !isOrderFetched;
     const checkoutEvent = order?.event || event;
     const [isPaymentLoading, setIsPaymentLoading] = useState(false);
-    const [activePaymentMethod, setActivePaymentMethod] = useState<'STRIPE' | 'OFFLINE' | null>(null);
-    const [submitHandler, setSubmitHandler] = useState<(() => Promise<void>) | null>(null);
+    const [activePaymentMethod, setActivePaymentMethod] = useState<PaymentProvider | null>(null);
+    const [stripeSubmitHandler, setStripeSubmitHandler] = useState<(() => Promise<void>) | null>(null);
+    const [selcomSubmitHandler, setSelcomSubmitHandler] = useState<(() => Promise<void>) | null>(null);
     const transitionOrderToOfflinePaymentMutation = useTransitionOrderToOfflinePaymentPublic();
 
     const isStripeEnabled = event?.settings?.payment_providers?.includes('STRIPE');
+    const isSelcomEnabled = event?.settings?.payment_providers?.includes('SELCOM');
     const isOfflineEnabled = event?.settings?.payment_providers?.includes('OFFLINE');
+    const hasEnabledPaymentMethod = isStripeEnabled || isSelcomEnabled || isOfflineEnabled;
+
+    const availablePaymentMethodTabs: {
+        value: PaymentProvider,
+        label: string,
+        icon: React.ReactNode,
+        isEnabled?: boolean
+    }[] = [
+        {value: 'STRIPE', label: t`Card`, icon: <IconWallet size={18}/>, isEnabled: isStripeEnabled},
+        {value: 'SELCOM', label: t`Mobile Money`, icon: <IconDeviceMobile size={18}/>, isEnabled: isSelcomEnabled},
+        {value: 'OFFLINE', label: t`Offline`, icon: <IconBuildingBank size={18}/>, isEnabled: isOfflineEnabled},
+    ];
+    const paymentMethodTabs = availablePaymentMethodTabs.filter((tab) => tab.isEnabled);
 
     React.useEffect(() => {
         // Automatically set the first available payment method
         if (isStripeEnabled) {
             setActivePaymentMethod('STRIPE');
+        } else if (isSelcomEnabled) {
+            setActivePaymentMethod('SELCOM');
         } else if (isOfflineEnabled) {
             setActivePaymentMethod('OFFLINE');
         } else {
             setActivePaymentMethod(null); // No methods available
         }
-    }, [isStripeEnabled, isOfflineEnabled]);
+    }, [isStripeEnabled, isSelcomEnabled, isOfflineEnabled]);
 
     React.useEffect(() => {
         // Scroll to top when payment page loads
         window?.scrollTo(0, 0);
     }, []);
 
-    const handleParentSubmit = () => {
+    const handleParentSubmit = (submitHandler: (() => Promise<void>) | null) => {
         if (submitHandler) {
             setIsPaymentLoading(true);
             submitHandler().finally(() => setIsPaymentLoading(false));
@@ -60,7 +78,9 @@ const Payment = () => {
 
     const handleSubmit = async () => {
         if (activePaymentMethod === 'STRIPE') {
-            handleParentSubmit();
+            handleParentSubmit(stripeSubmitHandler);
+        } else if (activePaymentMethod === 'SELCOM') {
+            handleParentSubmit(selcomSubmitHandler);
         } else if (activePaymentMethod === 'OFFLINE') {
             setIsPaymentLoading(true);
 
@@ -81,7 +101,7 @@ const Payment = () => {
         }
     };
 
-    if (!isStripeEnabled && !isOfflineEnabled && isOrderFetched && isEventFetched) {
+    if (!hasEnabledPaymentMethod && isOrderFetched && isEventFetched) {
         return (
             <CheckoutContent>
                 <Card>
@@ -99,7 +119,13 @@ const Payment = () => {
                 )}
                 {isStripeEnabled && (
                     <div style={{display: activePaymentMethod === 'STRIPE' ? 'block' : 'none'}}>
-                        <StripePaymentMethod enabled={true} setSubmitHandler={setSubmitHandler}/>
+                        <StripePaymentMethod enabled={true} setSubmitHandler={setStripeSubmitHandler}/>
+                    </div>
+                )}
+
+                {isSelcomEnabled && (
+                    <div style={{display: activePaymentMethod === 'SELCOM' ? 'block' : 'none'}}>
+                        <SelcomPaymentMethod setSubmitHandler={setSelcomSubmitHandler}/>
                     </div>
                 )}
 
@@ -109,28 +135,23 @@ const Payment = () => {
                     </div>
                 )}
 
-                {(isStripeEnabled && isOfflineEnabled) && (
+                {paymentMethodTabs.length > 1 && (
                     <div className={classes.paymentMethodSelector}>
                         <Text size="sm" c="dimmed" className={classes.paymentMethodLabel}>
                             {t`Payment method`}
                         </Text>
                         <div className={classes.paymentMethodTabs}>
-                            <button
-                                type="button"
-                                className={`${classes.paymentMethodTab} ${activePaymentMethod === 'STRIPE' ? classes.active : ''}`}
-                                onClick={() => setActivePaymentMethod('STRIPE')}
-                            >
-                                <IconWallet size={18}/>
-                                <span>{t`Online`}</span>
-                            </button>
-                            <button
-                                type="button"
-                                className={`${classes.paymentMethodTab} ${activePaymentMethod === 'OFFLINE' ? classes.active : ''}`}
-                                onClick={() => setActivePaymentMethod('OFFLINE')}
-                            >
-                                <IconBuildingBank size={18}/>
-                                <span>{t`Offline`}</span>
-                            </button>
+                            {paymentMethodTabs.map((tab) => (
+                                <button
+                                    key={tab.value}
+                                    type="button"
+                                    className={`${classes.paymentMethodTab} ${activePaymentMethod === tab.value ? classes.active : ''}`}
+                                    onClick={() => setActivePaymentMethod(tab.value)}
+                                >
+                                    {tab.icon}
+                                    <span>{tab.label}</span>
+                                </button>
+                            ))}
                         </div>
                     </div>
                 )}

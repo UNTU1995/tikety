@@ -7,6 +7,7 @@ import {NavLink, useRouteError} from "react-router";
 import {PoweredByFooter} from "../PoweredByFooter";
 import {getConfig} from '../../../utilites/config';
 
+import {BRAND_APP_NAME, BRAND_LOGO_DARK} from "../../../constants/brand.ts";
 export const ErrorDisplay = () => {
     const error = useRouteError() as any;
 
@@ -40,8 +41,8 @@ export const ErrorDisplay = () => {
                 <Container size="md" className={classes.root}>
                     <Stack gap="xl" align="center">
                         <Image
-                            src={getConfig("VITE_APP_LOGO_DARK", "/logos/hi-events-stacked-light.svg")}
-                            alt={getConfig("VITE_APP_NAME", "Hi.Events") + " Logo"}
+                            src={getConfig("VITE_APP_LOGO_DARK", BRAND_LOGO_DARK)}
+                            alt={getConfig("VITE_APP_NAME", BRAND_APP_NAME) + " Logo"}
                             w={rem(140)}
                             h="auto"
                             fit="contain"

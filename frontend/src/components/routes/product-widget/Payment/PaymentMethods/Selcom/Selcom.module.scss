@@ -1,0 +1,33 @@
+.container {
+  margin-bottom: 8px;
+}
+
+.heading {
+  margin-bottom: 12px;
+}
+
+.providerList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.providerItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--checkout-border, #E5E7EB);
+  border-radius: 6px;
+  background: var(--checkout-surface, #FFFFFF);
+  color: var(--checkout-text-secondary, #6B7280);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.phoneField {
+  margin-top: 16px;
+}

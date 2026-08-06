@@ -416,6 +416,14 @@ export const OrderSummaryAndProducts = () => {
         }
     }, [eventId, order?.status]);
 
+    useEffect(() => {
+        // Selcom returns the buyer here directly, but the payment is confirmed asynchronously.
+        // Send them to the payment return page so the payment status can be polled.
+        if (order?.payment_provider === 'SELCOM' && order?.status === 'RESERVED') {
+            navigate(eventCheckoutPath(eventId, orderShortId, 'payment_return'), {replace: true});
+        }
+    }, [order?.status, order?.payment_provider]);
+
     const editAttendeeMutation = useEditAttendeePublic();
     const editOrderMutation = useEditOrderPublic();
     const resendAttendeeTicketMutation = useResendAttendeeTicketPublic();

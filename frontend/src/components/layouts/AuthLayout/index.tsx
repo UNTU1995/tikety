@@ -20,6 +20,7 @@ import {getConfig} from "../../../utilites/config.ts";
 import {isHiEvents} from "../../../utilites/helpers.ts";
 import {showInfo} from "../../../utilites/notifications.tsx";
 
+import {BRAND_APP_NAME, BRAND_LOGO_DARK} from "../../../constants/brand.ts";
 const allFeatures = [
     {
         icon: IconTicket,
@@ -133,8 +134,8 @@ const AuthLayout = () => {
                     <main className={classes.container}>
                         <div className={classes.logo} onClick={handleLogoClick} style={{cursor: 'pointer'}}>
                             <img
-                                src={getConfig("VITE_APP_LOGO_DARK", "/logos/hi-events-stacked-light.svg")}
-                                alt={t`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`}
+                                src={getConfig("VITE_APP_LOGO_DARK", BRAND_LOGO_DARK)}
+                                alt={t`${getConfig("VITE_APP_NAME", BRAND_APP_NAME)} logo`}
                             />
                         </div>
                         <div className={classes.wrapper}>

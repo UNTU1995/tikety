@@ -9,6 +9,7 @@ import {eventCheckoutPath} from "../../../../utilites/urlHelper.ts";
 import {HomepageInfoMessage} from "../../../common/HomepageInfoMessage";
 import {isSsr} from "../../../../utilites/helpers.ts";
 import {trackEvent, AnalyticsEvents} from "../../../../utilites/analytics.ts";
+import {SelcomPaymentReturn} from "./SelcomPaymentReturn.tsx";
 
 /**
  * This component is responsible for handling the return from the payment provider.
@@ -23,7 +24,8 @@ export const PaymentReturn = () => {
     const {data: order} = usePollGetOrderPublic(eventId, orderShortId, shouldPoll, ['event']);
     const navigate = useNavigate();
     const [attemptManualConfirmation, setAttemptManualConfirmation] = useState(false);
-    const paymentIntentQuery = useGetOrderStripePaymentIntentPublic(eventId, orderShortId, attemptManualConfirmation);
+    const isSelcomOrder = order?.payment_provider === 'SELCOM';
+    const paymentIntentQuery = useGetOrderStripePaymentIntentPublic(eventId, orderShortId, attemptManualConfirmation && !isSelcomOrder);
     const [cannotConfirmPayment, setCannotConfirmPayment] = useState(false);
     const hasTrackedPurchase = useRef(false);
 
@@ -77,6 +79,10 @@ export const PaymentReturn = () => {
             navigate(eventCheckoutPath(eventId, orderShortId, 'payment') + '?payment_failed=true');
         }
     }, [order]);
+
+    if (isSelcomOrder) {
+        return <SelcomPaymentReturn order={order}/>;
+    }
 
     return (
         <CheckoutContent>

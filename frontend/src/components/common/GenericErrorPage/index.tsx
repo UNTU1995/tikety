@@ -6,6 +6,7 @@ import {PoweredByFooter} from "../PoweredByFooter";
 import {Helmet} from "react-helmet-async";
 import {getConfig} from "../../../utilites/config.ts";
 
+import {BRAND_APP_NAME, BRAND_LOGO_DARK} from "../../../constants/brand.ts";
 interface GenericErrorPageProps {
     title: string;
     description: string;
@@ -47,8 +48,8 @@ export const GenericErrorPage: React.FC<GenericErrorPageProps> = ({
                     <Stack gap="xl" align="center">
 
                         <Image
-                            src={getConfig("VITE_APP_LOGO_DARK", "/logos/hi-events-stacked-light.svg")}
-                            alt={getConfig("VITE_APP_NAME", "Hi.Events") + " Logo"}
+                            src={getConfig("VITE_APP_LOGO_DARK", BRAND_LOGO_DARK)}
+                            alt={getConfig("VITE_APP_NAME", BRAND_APP_NAME) + " Logo"}
                             w={rem(140)}
                             h="auto"
                             fit="contain"
