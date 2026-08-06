@@ -138,7 +138,7 @@ echo "--- which listener is missing? healthcheck wants nginx:80, php-fpm:9000, S
   supervisorctl -c /etc/supervisord.conf status 2>&1 || true
   echo "--- in-container listeners ---"
   (netstat -tln 2>/dev/null || ss -tln 2>/dev/null) | tail -20
-') || true
+') </dev/null || true
 
 echo "--- app logs (last 250, supervisord output lives past the migrations) ---"
 (cd "$COMPOSE_DIR" && docker compose logs --tail 250 app) || true

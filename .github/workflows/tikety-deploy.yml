@@ -75,10 +75,18 @@ jobs:
             } | base64 -w0
           )"
 
+          # Copy the script and run it from a file, rather than piping it to `bash -s`.
+          # Piping puts the script itself on stdin, so any command inside it that reads
+          # stdin eats the remainder: `docker compose exec -T` silently swallowed the
+          # whole reporting and certificate section, and the run still exited 0.
+          scp -o BatchMode=yes -o ConnectTimeout=20 \
+            deploy/remote-deploy.sh "root@${VPS_HOST}:/tmp/tikety-remote-deploy.sh"
+
           ssh -o BatchMode=yes -o ConnectTimeout=20 "root@${VPS_HOST}" \
             "IMAGE_TAG='${IMAGE_TAG}' WIPE='${WIPE}' ENV_B64='${ENV_B64}' \
-             GHCR_USER='${GHCR_USER}' GHCR_TOKEN='${GHCR_TOKEN}' bash -s" \
-            < deploy/remote-deploy.sh
+             GHCR_USER='${GHCR_USER}' GHCR_TOKEN='${GHCR_TOKEN}' \
+             bash /tmp/tikety-remote-deploy.sh; rc=\$?; rm -f /tmp/tikety-remote-deploy.sh; exit \$rc" \
+            < /dev/null
 
       - name: External verification
         if: always()
