@@ -1,0 +1,144 @@
+# Tikety production stack — Hostinger KVM VPS (dedicated to Tikety).
+#
+# The box was rebuilt clean on 2026-08-06, so Tikety owns ports 80/443 directly
+# and Caddy terminates TLS here. Caddy obtains a Let's Encrypt certificate
+# automatically once TIKETY_DOMAIN resolves to this server's public IP.
+#
+# Start with:  docker compose up -d --build
+name: tikety
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  # nginx + php-fpm + node SSR + queue worker + scheduler, all in one image.
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile.all-in-one
+    image: tikety-app:latest
+    container_name: tikety-app
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      REDIS_PASSWORD: ""
+      # The SSR node process talks to nginx inside its own container.
+      VITE_API_URL_SERVER: http://localhost:80/api
+    expose:
+      - "80"
+    ports:
+      # Loopback only, for `curl http://127.0.0.1:8123/` on the box. Caddy is the public path.
+      - "127.0.0.1:8123:80"
+    volumes:
+      - tikety-storage:/app/backend/storage/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      # supervisord runs three listeners: nginx :80, php-fpm :9000, node SSR :5678.
+      test: ["CMD-SHELL", "nc -z 127.0.0.1 80 && nc -z 127.0.0.1 9000 && nc -z 127.0.0.1 5678"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      # The entrypoint runs `artisan migrate` before supervisord; first boot on 1 vCPU is slow.
+      start_period: 240s
+    stop_grace_period: 30s
+    mem_limit: 2048m
+    memswap_limit: 2560m
+    logging: *default-logging
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: tikety-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      TIKETY_DOMAIN: ${TIKETY_DOMAIN}
+      TLS_EMAIL: ${TLS_EMAIL}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - app
+    mem_limit: 128m
+    logging: *default-logging
+
+  postgres:
+    image: postgres:17-alpine
+    container_name: tikety-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_INITDB_ARGS: "--data-checksums"
+    command:
+      - postgres
+      - -c
+      - shared_buffers=192MB
+      - -c
+      - max_connections=50
+      - -c
+      - work_mem=4MB
+    volumes:
+      - tikety-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    mem_limit: 512m
+    logging: *default-logging
+
+  redis:
+    image: redis:7-alpine
+    container_name: tikety-redis
+    restart: unless-stopped
+    # noeviction, NOT allkeys-lru: this Redis backs QUEUE_CONNECTION=redis, and an
+    # LRU policy would silently drop queued ticket emails under memory pressure.
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --maxmemory
+      - 192mb
+      - --maxmemory-policy
+      - noeviction
+    volumes:
+      - tikety-redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    mem_limit: 256m
+    logging: *default-logging
+
+volumes:
+  tikety-pgdata:
+    name: tikety-pgdata
+  tikety-redisdata:
+    name: tikety-redisdata
+  tikety-storage:
+    name: tikety-storage
+  caddy-data:
+    name: tikety-caddy-data
+  caddy-config:
+    name: tikety-caddy-config
+
+networks:
+  default:
+    name: tikety-internal
