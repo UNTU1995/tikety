@@ -148,12 +148,12 @@ SELCOM_WEBHOOK_SECRET=${SELCOM_WEBHOOK_SECRET}
 STRIPE_PUBLIC_KEY=
 STRIPE_SECRET_KEY=
 STRIPE_WEBHOOK_SECRET=
-# MUST be present, even empty. supervisord starts the SSR process with
+# MUST be present, even when empty. supervisord starts the SSR process with
 # VITE_STRIPE_PUBLISHABLE_KEY="%(ENV_VITE_STRIPE_PUBLISHABLE_KEY)s"
 # (docker/all-in-one/supervisor/supervisord.conf). An undefined name there is not
-# substituted with a blank - supervisord fails the whole program, nothing listens on
-# 5678, and nginx returns 502 for every page because `location /` proxies to it
-# (docker/all-in-one/nginx/nginx.conf). That is exactly how this deployment 502'd twice.
+# substituted with a blank - supervisord fails that program outright, nothing listens
+# on 5678, and nginx 502s every page because its root location proxies there
+# (docker/all-in-one/nginx/nginx.conf). That is how this deployment 502'd twice.
 VITE_STRIPE_PUBLISHABLE_KEY=
 
 # Mail: 'log' writes to the container log. Switch to smtp/ses before going live.
@@ -172,7 +172,20 @@ say "Pulling ${TIKETY_IMAGE:-the default image} and starting the stack"
 cd "$APP_DIR/deploy"
 # Pull, never build. This box has 1 vCPU / 4 GB; the image is built by
 # .github/workflows/tikety-build.yml on a GitHub runner and fetched from GHCR.
-docker compose pull
+#
+# Retried because the pull is genuinely flaky here, not because retries are tidy.
+# This host has a public IPv6 address that is not reliably routable outbound, so
+# Docker sometimes resolves a registry CDN to AAAA and sits there until it times out:
+#   failed to copy: httpReadSeeker: ... dial tcp [2600:9000:...]:443: i/o timeout
+# A wipe leaves nothing cached, so one unlucky layer aborts the whole deployment.
+pulled=0
+for attempt in 1 2 3; do
+  if docker compose pull; then pulled=1; break; fi
+  say "Pull attempt ${attempt}/3 failed — retrying in 20s"
+  sleep 20
+done
+[ "$pulled" -eq 1 ] || die "Could not pull the images after 3 attempts. Check outbound connectivity from this box."
+
 docker compose up -d
 
 say "Waiting for the application to become healthy"
