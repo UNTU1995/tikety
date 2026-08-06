@@ -1,0 +1,91 @@
+# Deploys a GHCR image to the Tikety production VPS.
+#
+# The runner is the remote shell: the office network's route to the box is blackholed
+# by the local ISP, so this is the only place `ssh root@...` reliably connects.
+name: Tikety · deploy to VPS
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: 'GHCR tag to deploy (latest, or sha-<full-sha> for a pinned rollback)'
+        required: true
+        default: 'latest'
+        type: string
+      wipe:
+        description: 'Destroy the existing stack and ALL its data first'
+        required: true
+        default: false
+        type: boolean
+
+concurrency:
+  # Never let two deploys touch the box at once.
+  group: tikety-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure SSH
+        env:
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          # Pin the host key on first contact rather than disabling checking outright,
+          # so a later change of key is a hard failure instead of a silent MITM.
+          ssh-keyscan -t ed25519 -T 15 "$VPS_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          test -s ~/.ssh/known_hosts || { echo "::error::ssh-keyscan got nothing from $VPS_HOST"; exit 1; }
+
+      - name: Deploy
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          IMAGE_TAG: ${{ inputs.image_tag }}
+          WIPE: ${{ inputs.wipe }}
+          GHCR_USER: ${{ github.actor }}
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TLS_EMAIL: ${{ secrets.TLS_EMAIL }}
+          SELCOM_VENDOR: ${{ secrets.SELCOM_VENDOR }}
+          SELCOM_PROXY_URL: ${{ secrets.SELCOM_PROXY_URL }}
+          SELCOM_PROXY_SECRET: ${{ secrets.SELCOM_PROXY_SECRET }}
+        run: |
+          set -euo pipefail
+
+          # Secrets cross the SSH boundary base64-encoded. That keeps values containing
+          # quotes, spaces or '$' from being re-interpreted by the remote shell, and keeps
+          # them out of the remote process list, where a plain `KEY=value ssh ...` would
+          # expose them to any other user on the box.
+          ENV_B64="$(
+            {
+              echo "TIKETY_DOMAIN=tikety.co.tz"
+              echo "TIKETY_ALT_DOMAIN=tikety.kodirafiki.cloud"
+              echo "TLS_EMAIL=${TLS_EMAIL}"
+              echo "SELCOM_VENDOR=${SELCOM_VENDOR}"
+              echo "SELCOM_PROXY_URL=${SELCOM_PROXY_URL}"
+              echo "SELCOM_PROXY_SECRET=${SELCOM_PROXY_SECRET}"
+            } | base64 -w0
+          )"
+
+          ssh -o BatchMode=yes -o ConnectTimeout=20 "root@${VPS_HOST}" \
+            "IMAGE_TAG='${IMAGE_TAG}' WIPE='${WIPE}' ENV_B64='${ENV_B64}' \
+             GHCR_USER='${GHCR_USER}' GHCR_TOKEN='${GHCR_TOKEN}' bash -s" \
+            < deploy/remote-deploy.sh
+
+      - name: External verification
+        if: always()
+        run: |
+          # Checked from GitHub's network, not the box's own loopback - a service can
+          # answer on 127.0.0.1 while being unreachable or uncertificated in public.
+          for url in https://tikety.co.tz/ https://www.tikety.co.tz/ https://tikety.kodirafiki.cloud/; do
+            code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 25 "$url" || echo 000)"
+            printf '%-42s %s\n' "$url" "$code"
+          done

@@ -17,6 +17,25 @@ ENV_FILE="$APP_DIR/deploy/.env"
 say() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
 die() { printf '\n\033[1;31mERROR: %s\033[0m\n' "$*" >&2; exit 1; }
 
+# Resolve one setting from, in order: the environment, an interactive prompt, the
+# default. CI (see remote-deploy.sh) exports the values and sets TIKETY_NONINTERACTIVE,
+# because a workflow has no terminal to answer `read`; a human still gets prompts. Both
+# paths land in the same variable and meet the same validation below.
+#   ask VARNAME "prompt: " [default] [silent]
+ask() {
+  local var="$1" prompt="$2" default="${3:-}" silent="${4:-}"
+  if [ -n "${!var:-}" ] || [ -n "${TIKETY_NONINTERACTIVE:-}" ]; then
+    printf -v "$var" '%s' "${!var:-$default}"
+    return
+  fi
+  if [ -n "$silent" ]; then
+    read -rsp "$prompt" "$var"; echo
+  else
+    read -rp "$prompt" "$var"
+  fi
+  [ -n "${!var:-}" ] || printf -v "$var" '%s' "$default"
+}
+
 [ "$(id -u)" -eq 0 ] || die "Run this as root."
 
 say "Checking prerequisites"
@@ -46,24 +65,22 @@ if [ -f "$ENV_FILE" ]; then
 else
   say "Configuring Tikety"
 
-  read -rp "Canonical public domain [$DEFAULT_DOMAIN]: " TIKETY_DOMAIN
-  TIKETY_DOMAIN="${TIKETY_DOMAIN:-$DEFAULT_DOMAIN}"
+  ask TIKETY_DOMAIN "Canonical public domain [$DEFAULT_DOMAIN]: " "$DEFAULT_DOMAIN"
   [ -n "$TIKETY_DOMAIN" ] || die "A domain is required — Caddy needs it to issue a TLS certificate."
 
   # Served by its own Caddy site block, so it keeps working even while the
   # canonical domain cannot get a certificate yet.
-  read -rp "Additional domain to keep serving [$DEFAULT_ALT_DOMAIN]: " TIKETY_ALT_DOMAIN
-  TIKETY_ALT_DOMAIN="${TIKETY_ALT_DOMAIN:-$DEFAULT_ALT_DOMAIN}"
+  ask TIKETY_ALT_DOMAIN "Additional domain to keep serving [$DEFAULT_ALT_DOMAIN]: " "$DEFAULT_ALT_DOMAIN"
   [ "$TIKETY_ALT_DOMAIN" != "$TIKETY_DOMAIN" ] || die "The additional domain must differ from the canonical domain — Caddy rejects duplicate site addresses."
 
-  read -rp "Email for Let's Encrypt notices: " TLS_EMAIL
+  ask TLS_EMAIL "Email for Let's Encrypt notices: "
 
   echo
   echo "Selcom credentials (from your .env.local). Leave blank to fill in later —"
   echo "Tikety will start, but Selcom checkout will refuse until they are set."
-  read -rp "  SELCOM_VENDOR (e.g. TILL61119990): " SELCOM_VENDOR
-  read -rp "  SELCOM_PROXY_URL: " SELCOM_PROXY_URL
-  read -rsp "  SELCOM_PROXY_SECRET: " SELCOM_PROXY_SECRET; echo
+  ask SELCOM_VENDOR       "  SELCOM_VENDOR (e.g. TILL61119990): "
+  ask SELCOM_PROXY_URL    "  SELCOM_PROXY_URL: "
+  ask SELCOM_PROXY_SECRET "  SELCOM_PROXY_SECRET: " "" silent
 
   # Generated, never prompted — no human ever needs to see these.
   APP_KEY="base64:$(openssl rand -base64 32)"
@@ -132,14 +149,20 @@ EOF
   say "Wrote $ENV_FILE (permissions 600)"
 fi
 
-say "Building and starting the stack (first build takes ~20-40 min on 1 vCPU)"
+say "Pulling ${TIKETY_IMAGE:-the default image} and starting the stack"
 cd "$APP_DIR/deploy"
-docker compose up -d --build
+# Pull, never build. This box has 1 vCPU / 4 GB; the image is built by
+# .github/workflows/tikety-build.yml on a GitHub runner and fetched from GHCR.
+docker compose pull
+docker compose up -d
 
 say "Waiting for the application to become healthy"
-for i in $(seq 1 90); do
+# 10 minutes. The old 30-minute ceiling existed to cover an on-box image build;
+# now that the image is pulled, anything past ~5 minutes means a real failure, and
+# waiting longer only delays the logs that explain it.
+for i in $(seq 1 30); do
   status="$(docker inspect -f '{{.State.Health.Status}}' tikety-app 2>/dev/null || echo starting)"
-  printf '  [%02d/90] app=%s\n' "$i" "$status"
+  printf '  [%02d/30] app=%s\n' "$i" "$status"
   [ "$status" = "healthy" ] && break
   sleep 20
 done

@@ -16,10 +16,13 @@ x-logging: &default-logging
 services:
   # nginx + php-fpm + node SSR + queue worker + scheduler, all in one image.
   app:
-    build:
-      context: ..
-      dockerfile: Dockerfile.all-in-one
-    image: tikety-app:latest
+    # Built by .github/workflows/tikety-build.yml and pulled from GHCR. There is
+    # deliberately NO `build:` stanza: this box has 1 vCPU / 4 GB, and building here
+    # means `yarn install && yarn build` (Vite SSR) plus `composer install` on a single
+    # core - 20-40 minutes, with the Node build liable to be OOM-killed. Without a
+    # build stanza a stray `docker compose up --build` fails fast, instead of quietly
+    # starting an hour-long compile on a production machine.
+    image: ${TIKETY_IMAGE:-ghcr.io/untu1995/tikety-app:latest}
     container_name: tikety-app
     restart: unless-stopped
     env_file: .env
