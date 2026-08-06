@@ -147,6 +147,43 @@ echo "--- caddy (certificate issuance) ---"
 echo "--- host listeners: 8123 must be loopback-only, never 0.0.0.0 ---"
 ss -tlnp 2>/dev/null | grep -E ':(80|443|8123)\b' || true
 
+# ---------------------------------------------------------------------------
+# 7. Clear a stale ACME backoff.
+#
+# Caddy backs off for a long time after repeated certificate failures. When the cause
+# was DNS - as it was here, with the domain delegated to nameservers that served
+# NXDOMAIN - fixing DNS does not wake it up, so the site stays certificate-less long
+# after it could have been issued. Restarting Caddy retries immediately.
+#
+# Guarded on the domain actually resolving to this machine, so a deploy made before
+# DNS is ready does not restart Caddy pointlessly on every run.
+# ---------------------------------------------------------------------------
+CANON="${TIKETY_DOMAIN:-}"
+if [ -n "$CANON" ]; then
+  has_cert() {
+    echo | openssl s_client -connect 127.0.0.1:443 -servername "$1" 2>/dev/null \
+      | grep -q 'BEGIN CERTIFICATE'
+  }
+  if has_cert "$CANON"; then
+    say "$CANON is already served on a certificate"
+  else
+    resolved="$(getent hosts "$CANON" 2>/dev/null | awk '{print $1}' | head -1)"
+    myip="$(curl -4 -s --max-time 10 https://api.ipify.org 2>/dev/null || true)"
+    if [ -n "$resolved" ] && [ "$resolved" = "$myip" ]; then
+      say "$CANON resolves to this host ($myip) but has no certificate — restarting Caddy to clear its ACME backoff"
+      (cd "$COMPOSE_DIR" && docker compose restart caddy) || true
+      for i in $(seq 1 12); do
+        sleep 15
+        if has_cert "$CANON"; then say "certificate issued for $CANON"; break; fi
+        printf '  [%02d/12] waiting for certificate...\n' "$i"
+      done
+      has_cert "$CANON" || say "still no certificate — see the Caddy log above for the ACME error"
+    else
+      say "$CANON does not resolve to this host yet (resolved='${resolved:-none}', this host='${myip:-unknown}') — skipping the Caddy restart"
+    fi
+  fi
+fi
+
 HEALTH="$(docker inspect -f '{{.State.Health.Status}}' tikety-app 2>/dev/null || echo missing)"
 say "tikety-app health: $HEALTH"
 [ "$HEALTH" = "healthy" ] || die "The application did not become healthy. Logs are above."
