@@ -1611,10 +1611,10 @@
   resolved "https://registry.npmjs.org/@tiptap/extension-task-item/-/extension-task-item-2.26.3.tgz"
   integrity sha512-Pe2B/57qNPW1XlH44qdwYeKyBGYKw6TiPXg1pvdhu9zyUglu4J4gbvvn224Z5D9IHlSbPSxr4ss6DNm5S64I/w==
 
-"@tiptap/extension-task-list@^2.12.0":
-  version "2.26.3"
-  resolved "https://registry.npmjs.org/@tiptap/extension-task-list/-/extension-task-list-2.26.3.tgz"
-  integrity sha512-VSQlU9m3uQ9ReJ4CYM6+IOepLdvNHBA6P/ti/bArb0vUseDfkx0KsQINTmxnXLPF+NLQnk1uXVk5/TJg1+OdMg==
+"@tiptap/extension-task-list@^2.27.2":
+  version "2.27.2"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-task-list/-/extension-task-list-2.27.2.tgz#8607e41d8d371278a82edda3b804512adfdaae6e"
+  integrity sha512-5nupAewdzZ9F3599oAcaK0WkDH04wdACAVBPM4zG7InlIpkbho3txB7zWmm64OxfhCMIMGKiXY1q0bw9i0QBGQ==
 
 "@tiptap/extension-text-align@^2.12.0":
   version "2.26.3"
