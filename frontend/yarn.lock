@@ -1522,10 +1522,10 @@
   resolved "https://registry.npmjs.org/@tiptap/extension-code/-/extension-code-2.26.3.tgz"
   integrity sha512-bAkUNzV+tA1J1RYbtbAGTFqkRw9+yRpAd+d3S9jy/dAD+uOe1ZD1EIngyEf2GTonnoy4bpDYtytbCjUt9PozoA==
 
-"@tiptap/extension-color@^2.11.7":
-  version "2.26.3"
-  resolved "https://registry.npmjs.org/@tiptap/extension-color/-/extension-color-2.26.3.tgz"
-  integrity sha512-ijwfLpLWXDi797aKtQLPnMYrIQuC2g/Sqw+1k+tDNCfAgqK1LaALGiqf8j1vAcdE0tHdl37PIjud3Qv0hh6J5w==
+"@tiptap/extension-color@^2.27.2":
+  version "2.27.2"
+  resolved "https://registry.yarnpkg.com/@tiptap/extension-color/-/extension-color-2.27.2.tgz#2716ff99b7ece8ad095283bb62c794df9eabb5dc"
+  integrity sha512-sOKCP8/2V3sRM3FdWgMe1lFE5ewsWNCRafiVoujS1+TTHGCj4jw6W+LiumBUk7cRI8kXW/rqGWVC4RVdknYUCA==
 
 "@tiptap/extension-document@^2.26.3":
   version "2.26.3"
